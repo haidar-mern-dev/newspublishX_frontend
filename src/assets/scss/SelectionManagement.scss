@@ -1,0 +1,110 @@
+@use 'assets/scss/Palette.scss';
+.sectionsPage {
+  flex-grow: 1;
+  .sectionsList {
+    padding: Palette.base-spacing(6);
+    overflow: auto;
+    height: 100%;
+  }
+  h6 {
+    font-weight: bold;
+    font-size: 1.25rem;
+    margin-bottom: Palette.base-spacing(6);
+  }
+  .rightSideList {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid Palette.palette(neutral, 200);
+    margin-bottom: Palette.base-spacing(4);
+    h6 {
+      margin-bottom: 0;
+    }
+  }
+
+  .statusesList {
+    padding: Palette.base-spacing(6);
+    // max-height: 80vh;
+    height: 100%;
+    overflow: auto;
+  }
+
+  .MuiCheckbox-root {
+    margin-right: 20px;
+  }
+  .clickableList {
+    padding: Palette.base-spacing(3);
+    border-radius: Palette.base-spacing(1);
+    font-size: 1rem;
+    .MuiListItemText-root {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .MuiListItemText-secondary {
+      line-height: 1.125rem;
+      font-size: 0.875rem;
+      width: 30px;
+      text-align: center;
+      border-radius: 50px;
+      background-color: Palette.palette(neutral, 50);
+    }
+    .MuiListItemText-root {
+      margin: 0;
+    }
+    &:hover {
+      background-color: Palette.palette(primary, 200);
+      color: Palette.palette(primary, 700);
+    }
+    &.Mui-selected {
+      background-color: Palette.palette(primary, 50);
+      color: Palette.palette(primary, 700);
+    }
+  }
+  .statusName {
+    font-weight: bold;
+    font-size: 1.25rem;
+    margin-bottom: Palette.base-spacing(6);
+    padding: Palette.base-spacing(3);
+    border-bottom: 1px solid Palette.palette(neutral, 900);
+    background-color: Palette.palette(primary, 200);
+  }
+
+  .clickableWithBorder {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: Palette.palette(primary, 50);
+    border: 1px solid Palette.palette(neutral, 200);
+    margin-bottom: Palette.base-spacing(4);
+    border-radius: Palette.base-spacing(1);
+    align-items: start;
+    padding: Palette.base-spacing(3);
+    .MuiListItemText-root {
+      margin: 0;
+    }
+    .MuiCheckbox-root {
+      margin: 0;
+      padding: 0 Palette.base-spacing(3) 0 0;
+      color: Palette.palette(primary, 700);
+    }
+    .MuiListItemText-primary {
+      font-weight: bold;
+    }
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .checkboxContainer {
+    display: flex;
+    align-items: center;
+    gap: Palette.base-spacing(3);
+    width: 100%;
+  }
+
+  .selectContainer {
+    width: 50%;
+  }
+}

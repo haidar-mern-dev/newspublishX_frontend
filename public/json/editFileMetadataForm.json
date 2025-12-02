@@ -1,0 +1,108 @@
+{
+  "title": "Edit Metafield",
+  "sections": [
+    {
+      "id": "file_metadata",
+      "title": "",
+      "fields": [
+        {
+          "id": "status",
+          "type": "select",
+          "name": "status",
+          "label": "Status",
+          "gridSize": 6,
+          "inputProps": {
+            "options": [
+              { "label": "Select Status", "value": "" },
+              { "label": "Approved", "value": "approved" },
+              { "label": "Pending", "value": "pending" },
+              { "label": "Rejected", "value": "rejected" }
+            ]
+          },
+          "value": ""
+        },
+        {
+          "id": "image_type",
+          "type": "select",
+          "name": "image_type",
+          "label": "Image Type",
+          "gridSize": 6,
+          "inputProps": {
+            "options": [
+              { "label": "Normal", "value": "normal" },
+              { "label": "Thumbnail", "value": "thumbnail" }
+            ]
+          }
+        },
+        {
+          "id": "caption",
+          "type": "textarea",
+          "name": "caption",
+          "label": "Caption",
+          "gridSize": 12
+        },
+        {
+          "id": "description",
+          "type": "textarea",
+          "name": "description",
+          "label": "Description",
+          "gridSize": 12
+        },
+        {
+          "id": "alt_text",
+          "type": "textarea",
+          "name": "alt_text",
+          "label": "Image Alt Text",
+          "gridSize": 12
+        },
+        {
+          "id": "source",
+          "type": "textarea",
+          "name": "source",
+          "label": "Image Source",
+          "gridSize": 12
+        },
+        {
+          "id": "apply_to_new",
+          "type": "checkbox",
+          "name": "apply_to_new",
+          "label": "Apply to Newly Uploaded Files",
+          "gridSize": 12
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "type": "reset",
+      "label": "Close",
+      "variant": "outlined",
+      "color": "secondary",
+      "size": "large",
+      "function_name": "handleCancel",
+      "gridSize": 4,
+      "group": "leftButtonsGroup"
+    },
+    {
+      "id": 2,
+      "type": "button",
+      "label": "Discard Changes",
+      "variant": "outlined",
+      "color": "error",
+      "size": "large",
+      "function_name": "handleDiscardChanges",
+      "gridSize": 4
+    },
+    {
+      "id": 3,
+      "type": "submit",
+      "label": "Save",
+      "variant": "contained",
+      "color": "primary",
+      "size": "large",
+      "function_name": "handleSaveClick",
+      "gridSize": 4
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "label": "All",
+    "count": "99+",
+    "order": 1,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1,
+    "children": [
+      {
+        "id": 15,
+        "label": "All",
+        "count": "99+",
+        "order": 1,
+        "type": 1,
+        "privilege": 1,
+        "dashboard_display": 1,
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "label": "Drafts",
+    "count": "4",
+    "order": 2,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1,
+    "children": [
+      {
+        "id": 16,
+        "label": "All",
+        "count": "99+",
+        "order": 1,
+        "type": 1,
+        "privilege": 1,
+        "dashboard_display": 1,
+        "children": []
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "label": "My Sent Articles",
+    "count": "12",
+    "order": 3,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 4,
+    "label": "Published on Website",
+    "count": "4",
+    "order": 4,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 5,
+    "label": "The Layout Print",
+    "count": "7",
+    "order": 5,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 6,
+    "label": "Print for Publishing",
+    "count": "99+",
+    "order": 6,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 7,
+    "label": "For Web Team",
+    "count": "4",
+    "order": 7,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 8,
+    "label": "All",
+    "count": "99+",
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 9,
+    "label": "Drafts",
+    "count": "4",
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 10,
+    "label": "My Sent Articles",
+    "count": "12",
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 11,
+    "label": "Published on Website",
+    "count": "4",
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 12,
+    "label": "The Layout Print",
+    "count": "7",
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 13,
+    "label": "Print for Publishing",
+    "count": "99+",
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 14,
+    "label": "For Web Team",
+    "count": "4",
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  }
+]

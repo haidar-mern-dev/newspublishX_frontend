@@ -1,0 +1,126 @@
+.videoStreamCard {
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 16px;
+  width: 100%;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: none;
+  background: white;
+}
+
+.cardContent {
+  flex: 1;
+}
+
+.thumbnailContainer {
+  width: 180px;
+  height: 180px;
+}
+
+.thumbnail {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.titleLabel {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.25px;
+  color: #424242;
+  margin-bottom: 4px;
+}
+
+.titleValue {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.25px;
+  color: #212121;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  line-height: 20px;
+  max-height: 40px;
+}
+
+.keyValue,
+.keywordsValue {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.25px;
+  color: #212121;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.actionsContainer {
+  display: flex;
+  margin-top: 16px;
+}
+
+.buttonGroup {
+  max-width: 180px;
+  min-width: 180px;
+  margin-top: 16px;
+}
+
+.actionButtons {
+  display: flex;
+  justify-content: space-between;
+  gap: 3px;
+}
+
+.actionButton {
+  max-width: 36px;
+  max-height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 7px;
+}
+
+.deleteButton {
+  max-width: 36px;
+  max-height: 36px;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 7px;
+  color: #d32f2f;
+  border-color: #d32f2f;
+  
+  &:hover {
+    background-color: rgba(211, 47, 47, 0.04);
+    border-color: #d32f2f;
+  }
+}
+
+.footerContainer {
+  width: 100%;
+}
+
+.footerText {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: -0.25px;
+  color: #424242;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.linkButton {
+  margin-left: 12px;
+}
+
+.infoSection {
+  margin-bottom: 12px;
+} 

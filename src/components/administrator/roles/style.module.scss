@@ -1,0 +1,18 @@
+.duplicateRoleContent {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.currentRole {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.duplicateRoleButton{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+}

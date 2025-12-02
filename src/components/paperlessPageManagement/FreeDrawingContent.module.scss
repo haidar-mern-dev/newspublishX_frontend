@@ -1,0 +1,19 @@
+@use '../../assets/scss/custom-variables' as vars;
+// Free Drawing
+.freeDrawingToolsWrap {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px;
+  gap: 4px;
+  background-color: vars.$natural-100;
+  border-radius: 4px;
+}
+// Free Drawing
+
+.leftSideWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  max-height: calc(100vh - 192px);
+  overflow: auto;
+}

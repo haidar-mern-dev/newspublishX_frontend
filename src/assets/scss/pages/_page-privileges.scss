@@ -1,0 +1,82 @@
+@use 'assets/scss/Palette.scss';
+.privileges-box {
+  .privileges-wrap {
+    display: flex;
+    gap: 12px;
+        align-items: baseline;
+
+  }
+  
+  .privileges-col {
+    width: 25%;
+    padding: 24px 12px 0;
+  }
+  .privileges-center {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+  }
+
+  .roles-actions {
+    margin-top: 28px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .privileges-wrap-v2 {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 24px;    
+  }
+  .privileges-col-v2 {
+    width: 18%;
+    padding: 24px 10px 0;
+  }
+  .privileges-col-button {
+    padding: 24px 10px 0;
+  }
+}
+
+.selected-col {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: Palette.base-spacing(6);
+  gap: Palette.base-spacing(6);
+  .selected-col-inner {
+    display: flex;
+    gap: Palette.base-spacing(6);
+  }
+}
+
+.privileges-wrap-v3 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-end;
+  margin-bottom: 24px;
+  .privileges-col-v3 {
+    flex: 1 1 300px;
+    max-width: 300px;
+    &.auto-width {
+      flex: 0 0 auto;
+      max-width: none;
+    }
+  }
+}
+
+@media (max-width: 1494px) {
+  .privileges-box {
+    .privileges-wrap {
+      margin-left: -10px;
+      margin-right: -10px;
+    }
+    .privileges-col {
+      padding-left: 10px;
+      padding-right: 10px;
+    }
+  }
+}

@@ -1,0 +1,37 @@
+@use 'assets/scss/Palette' as Palette;
+.informationTable {
+  box-shadow: none !important;
+  border: 1px solid Palette.palette(neutral, 200);
+  border-radius: Palette.base-spacing(2) !important;
+  thead {
+    th {
+      display: flex;
+      align-items: center;
+      padding: Palette.base-spacing(3);
+      h6 {
+        flex-grow: 1;
+        font-size: 1rem;
+        font-weight: bold;
+        color: Palette.palette(neutral, 600);
+      }
+    }
+  }
+  .MuiBox-root {
+    margin: 0;
+  }
+  tbody {
+    th,
+    td {
+      border: 0 none;
+      font-size: 0.875rem;
+      color: Palette.palette(neutral, 600);
+      padding: Palette.base-spacing(2);
+    }
+    td {
+      text-align: right;
+    }
+    tr:nth-child(2n + 1) {
+      background-color: Palette.palette(neutral, 50);
+    }
+  }
+}

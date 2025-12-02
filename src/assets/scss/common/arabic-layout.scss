@@ -1,0 +1,105 @@
+//akhilesh's files
+
+.r-to-l {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  a,
+  label,
+  input {
+    text-align: right;
+  }
+  direction: rtl;
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  a,
+  label,
+  input,
+  textarea,
+  li {
+    text-align: right;
+  }
+  // Stories page
+
+  .accordion-with-icon {
+    .MuiAccordionSummary-expandIconWrapper {
+      left: 0;
+      right: auto;
+    }
+  }
+  // login page
+  .loginMain {
+    .login-illustration {
+      right: 0;
+    }
+    .login {
+      &:before {
+        right: -216px;
+        left: auto;
+      }
+    }
+    .login-right {
+      &:before {
+        // left: auto;
+        // right: 0;
+      }
+    }
+  }
+  //Select component
+  .MuiSelect-select.MuiSelect-outlined {
+    padding-left: 40px !important;
+    padding-right: 16px !important;
+  }
+  .MuiSelect-icon {
+    left: 12px !important;
+    right: auto !important;
+  }
+  // Toogle component
+  .base-Switch-thumb {
+    left: -18px !important;
+  }
+  .base--checked {
+    .base-Switch-thumb {
+      left: -2px !important;
+    }
+  }
+  // Formlabel
+  .MuiFormControlLabel-root {
+    gap: 10px;
+  }
+
+  //Datepicker
+  .MuiPickersCalendarHeader-labelContaine {
+    margin-left: auto;
+    margin-right: 0;
+  }
+
+  // Table pagination
+  .MuiPagination-ul {
+    .MuiSvgIcon-root {
+      transform: rotate(180deg);
+    }
+  }
+  // List items
+  .MuiListItemSecondaryAction-root {
+    right: auto;
+    left: 16px;
+  }
+
+  // Stepper
+  .MuiStepConnector-root {
+    &.MuiStepConnector-horizontal {
+      left: calc(50% + 20px);
+      right: calc(-50% + 20px);
+    }
+  }
+}

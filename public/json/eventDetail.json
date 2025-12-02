@@ -1,0 +1,81 @@
+{
+  "id": 316186,
+  "title": "Photographers Check-in",
+  "start": "2024-07-31 08:00:00",
+  "end": "2024-07-31 10:00:00",
+  "groupName": "Photographers",
+  "publication": "Tabloid",
+  "section": "International",
+  "location": "H#2123 State",
+  "description": "Photographers Check-in for the International section of the Tabloid publication. This event will take place in H#2123 State.",
+  "related_tasks": [
+    {
+      "id": 316187,
+      "title": "Photographers Check-in",
+      "start": "2024-07-31 08:00:00",
+      "end": "2024-07-31 10:00:00",
+      "groupName": "Photographers",
+      "publication": "Tabloid",
+      "section": "International",
+      "location": "H#2123 State",
+      "description": "Photographers Check-in for the International section of the Tabloid publication. This event will take place in H#2123 State.",
+      "status": "Not started"
+    },
+    {
+      "id": 316188,
+      "title": "Photographers Check-in",
+      "start": "2024-07-31 08:00:00",
+      "end": "2024-07-31 10:00:00",
+      "groupName": "Photographers",
+      "publication": "Tabloid",
+      "section": "International",
+      "location": "H#2123 State",
+      "description": "Photographers Check-in for the International section of the Tabloid publication. This event will take place in H#2123 State.",
+      "status": "Not started"
+    }
+  ],
+  "related_articles": [
+    {
+      "id": 316189,
+      "name": "Team reminder",
+      "title": "International",
+      "status": "Not started",
+      "assigned_to": "John Doe",
+      "issue_date": "2024-07-31 08:00:00"
+    },
+    {
+      "id": 316190,
+      "name": "Team reminder",
+      "title": "International",
+      "status": "Not started",
+      "assigned_to": "John Doe",
+      "issue_date": "2024-07-31 08:00:00"
+    }
+  ],
+  "media": [
+    {
+      "id": 316186,
+      "title": "Qadr",
+      "category": "International",
+      "datePublished": "2024-05-30T19:12:00Z",
+      "author": "Root Admin",
+      "lastUpdated": "2024-05-30T16:34:35Z",
+      "status": "For Publishing",
+      "content": "Muscat, May 1 (ONA) --- Sayyid Haitham bin Tariq al-Said, Minister of Heritage and Culture...",
+      "images": ["https://placehold.co/120x120"],
+      "size": "1280 X 1280 | 154.73KB"
+    },
+    {
+      "id": 316187,
+      "title": "Qadr",
+      "category": "International",
+      "datePublished": "2024-05-30T19:12:00Z",
+      "author": "Root Admin",
+      "lastUpdated": "2024-05-30T16:34:35Z",
+      "status": "For Publishing",
+      "content": "Muscat, May 1 (ONA) --- Sayyid Haitham bin Tariq al-Said, Minister of Heritage and Culture...",
+      "images": ["https://placehold.co/120x120"],
+      "size": "1280 X 1280 | 154.73KB"
+    }
+  ]
+}

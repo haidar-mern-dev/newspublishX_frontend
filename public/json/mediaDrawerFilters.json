@@ -1,0 +1,166 @@
+{
+  "title": "Filters",
+  "sections": [
+    {
+      "title": "Filters",
+      "fields": [
+        {
+          "id": 1,
+          "type": "select",
+          "name": "publication",
+          "label": "Publication",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 3,
+          "type": "select",
+          "name": "section",
+          "label": "Section",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 5,
+          "type": "select",
+          "name": "status",
+          "label": "Status",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 4,
+          "type": "date",
+          "name": "date",
+          "label": "Date",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "value": null,
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 6,
+          "type": "select",
+          "name": "media_type",
+          "label": "Media type",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Image",
+                "value": 1
+              },
+              {
+                "label": "Video",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 7,
+          "type": "checkbox",
+          "name": "media_type",
+          "label": "Hide Reserved Images",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Image",
+                "value": 1
+              },
+              {
+                "label": "Video",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+@use 'assets/scss/Palette.scss';
+.filesEntry {
+  padding: Palette.base-spacing(2);
+  border-radius: Palette.base-spacing(2);
+  &:nth-child(even),
+  &.withBg {
+    background-color: Palette.palette(neutral, 50);
+  }
+  &.withBg {
+    margin-bottom: Palette.base-spacing(8);
+  }
+
+  img {
+    margin-right: Palette.base-spacing(2);
+    border-radius: Palette.base-spacing(2);
+    width: 60px;
+    height: 60px;
+  }
+  button {
+    color: Palette.palette(primary, 700);
+    text-decoration: underline;
+    font-size: Palette.base-spacing(3.5);
+    font-weight: 600;
+    &.MuiIconButton-root {
+      color: Palette.palette(neutral, 500);
+    }
+  }
+}

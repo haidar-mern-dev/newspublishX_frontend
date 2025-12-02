@@ -1,0 +1,180 @@
+{
+  "title": "New Event",
+  "sections": [
+    {
+      "id": 1,
+      "title": "",
+      "fields": [
+        {
+          "id": 1,
+          "type": "text",
+          "name": "name",
+          "label": "Name",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "World",
+          "gridSize": 6,
+          "required": true
+        },
+        {
+          "id": 2,
+          "type": "select",
+          "name": "publication",
+          "label": "Publication",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Select",
+                "value": "select"
+              }
+            ]
+          },
+          "value": "select",
+          "gridSize": 6
+        },
+        {
+          "id": 3,
+          "type": "select",
+          "name": "section",
+          "label": "Section",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Select",
+                "value": "select"
+              }
+            ]
+          },
+          "value": "select",
+          "gridSize": 6,
+          "required": true
+        },
+        {
+          "id": 4,
+          "type": "select",
+          "name": "group",
+          "label": "Group",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Select",
+                "value": "select"
+              }
+            ]
+          },
+          "value": "select",
+          "gridSize": 6,
+          "required": true
+        },
+        {
+          "id": 5,
+          "type": "text",
+          "name": "location",
+          "label": "Location",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "",
+          "gridSize": 12,
+          "required": true
+        },
+        {
+          "id": 6,
+          "type": "date",
+          "name": "start_date",
+          "label": "Start Date",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "2023-02-03",
+          "gridSize": 6
+        },
+        {
+          "id": 7,
+          "type": "time",
+          "name": "start_time",
+          "label": "Start Time",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "13:00",
+          "gridSize": 6
+        },
+        {
+          "id": 8,
+          "type": "date",
+          "name": "end_date",
+          "label": "End Date",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "2023-02-04",
+          "gridSize": 6
+        },
+        {
+          "id": 9,
+          "type": "time",
+          "name": "end_time",
+          "label": "End Time",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "14:00",
+          "gridSize": 6
+        },
+        {
+          "id": 10,
+          "type": "radio",
+          "name": "event_type",
+          "label": "",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Single Event",
+                "value": "single"
+              },
+              {
+                "label": "Day",
+                "value": "day"
+              },
+              {
+                "label": "Monthly",
+                "value": "monthly"
+              },
+              {
+                "label": "Yearly",
+                "value": "yearly"
+              }
+            ]
+          },
+          "value": "single",
+          "gridSize": 12
+        },
+        {
+          "id": 11,
+          "type": "text",
+          "name": "event_description",
+          "label": "Event Description",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "",
+          "gridSize": 12
+        }
+      ]
+    }
+  ]
+}

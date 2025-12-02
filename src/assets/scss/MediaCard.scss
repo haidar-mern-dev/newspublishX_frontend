@@ -1,0 +1,110 @@
+@use 'assets/scss/Palette.scss';
+.mediaCard {
+  box-shadow: initial !important;
+  .MuiCardContent-root {
+    padding: Palette.base-spacing(1) Palette.base-spacing(3);
+    .mediaImage {
+      margin: 0 Palette.base-spacing(-2);
+      .mediaImageInner {
+        background-color: Palette.palette(neutral, 500);
+        border-radius: Palette.base-spacing(2);
+        position: relative;
+        padding-bottom: 56%;
+        img {
+          position: absolute;
+          max-height: 100%;
+        }
+      }
+    }
+  }
+  .title {
+    font-weight: bold;
+  }
+  .category {
+    color: Palette.palette(neutral, 600);
+  }
+  .content {
+    color: Palette.palette(neutral, 700);
+  }
+  .briefDesc {
+    color: Palette.palette(text, hint);
+    font-size: Palette.base-spacing(3.5);
+    div {
+      margin-right: Palette.base-spacing(4);
+      svg {
+        margin-right: Palette.base-spacing(1);
+      }
+    }
+  }
+  .bActions {
+    &.MuiCardActions-spacing {
+      padding: Palette.base-spacing(0);
+    }
+    button.MuiButtonBase-root {
+      padding: Palette.base-spacing(2) Palette.base-spacing(3);
+      min-width: initial;
+      margin-right: Palette.base-spacing(6);
+      margin-left: 0;
+    }
+    .br {
+      button.MuiButtonBase-root {
+        margin-right: 0;
+        margin-left: Palette.base-spacing(6);
+      }
+    }
+    button.noPad {
+      padding: Palette.base-spacing(2) 0;
+    }
+  }
+  .socialSharing {
+    font-size: 0.875rem;
+    background-color: Palette.palette(neutral, 50);
+    padding: Palette.base-spacing(2) Palette.base-spacing(6);
+    strong {
+      font-weight: 600;
+    }
+  }
+  .socialSharingStack {
+    div {
+      margin-right: Palette.base-spacing(4);
+      margin-left: 0;
+      svg {
+        padding-right: Palette.base-spacing(4);
+        width: Palette.base-spacing(12);
+      }
+    }
+  }
+  .noteMain {
+    margin-top: Palette.base-spacing(2);
+    svg {
+      color: Palette.palette(primary, 700);
+    }
+  }
+}
+.popupMediaCard {
+  .MuiCardContent-root {
+    padding: Palette.base-spacing(1) Palette.base-spacing(3)
+      Palette.base-spacing(1) Palette.base-spacing(1) !important;
+    display: flex;
+    border: 1px solid Palette.palette(neutral, 200);
+
+    .mediaImage {
+      flex-basis: 60%;
+      margin: 0;
+    }
+    .mediaDetails {
+      padding: Palette.base-spacing(2);
+    }
+  }
+  .cardActions {
+    padding-top: Palette.base-spacing(9);
+    margin-bottom: Palette.base-spacing(9);
+  }
+  .bActions {
+    padding: 0;
+    .MuiButtonBase-root {
+      margin-left: Palette.base-spacing(9);
+      padding: Palette.base-spacing(3) Palette.base-spacing(5);
+    }
+  }
+}

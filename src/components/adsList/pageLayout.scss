@@ -1,0 +1,51 @@
+.indesign-container {
+  display: flex;
+  justify-content: center;
+  background-color: #f0f0f0;
+}
+
+.page-layout {
+  margin: auto;
+}
+
+.grid-line.horizontal {
+  pointer-events: none;
+}
+
+.column {
+  pointer-events: none;
+}
+
+.info-label p {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.ad-element {
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+  transition: box-shadow 0.2s, border 0.2s;
+  border-radius: 0;
+  position: relative;
+}
+
+.ad-element.dragging {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+.ad-element.selected {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(0, 0, 0, 0.5);
+}
+
+.ad-index {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #000;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  z-index: 2;
+}

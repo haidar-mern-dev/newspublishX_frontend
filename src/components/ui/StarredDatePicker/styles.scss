@@ -1,0 +1,31 @@
+.starred-date-picker {
+  .starred-dates-chips {
+    .MuiChip-root {
+      transition: all 0.2s ease-in-out;
+      
+      &:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .MuiChip-icon {
+        transition: all 0.2s ease-in-out;
+      }
+
+      &.MuiChip-filled {
+        .MuiChip-icon {
+          color: white;
+        }
+      }
+
+      .MuiChip-deleteIcon {
+        transition: all 0.2s ease-in-out;
+        
+        &:hover {
+          color: #ff4444;
+          transform: scale(1.1);
+        }
+      }
+    }
+  }
+} 

@@ -1,0 +1,74 @@
+{
+  "title": "Filters",
+  "sections": [
+    {
+      "title": "",
+      "fields": [
+        {
+          "id": "p_title",
+          "type": "text",
+          "name": "p_title",
+          "label": "Name",
+          "variant": "outlined",
+          "fullWidth": true,
+          "gridSize": 12,
+          "required": false,
+          "inputProps": {
+            "options": []
+          }
+        },
+        {
+          "id": "page_type",
+          "type": "select",
+          "name": "page_type",
+          "label": "Page Type",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "is_dynamic": true,
+            "api_url": "https://np-api.newspublish.org/api/page_builder/page_types",
+            "option_value": "key",
+            "option_label": "title",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "options": [],
+            "fetched": false,
+            "multiple": false
+          },
+          "value": [],
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "type": "reset",
+      "label": "Close",
+      "variant": "outlined",
+      "color": "secondary",
+      "size": "large",
+      "function_name": "handleCancel",
+      "gridSize": 12
+    },
+    {
+      "id": 2,
+      "type": "submit",
+      "label": "Create",
+      "variant": "contained",
+      "color": "primary",
+      "size": "large",
+      "function_name": "handleSaveClick",
+      "gridSize": 12
+    }
+  ]
+}

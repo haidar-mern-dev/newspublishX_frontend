@@ -1,0 +1,38 @@
+export const REPORTS_COMPLETED = [  'archive_news_report',
+];
+export const REPORTS_UI_COMPLETED_SECTIONS = [
+  'reporter_article_type',
+  'page_production_report_new',
+  'events_report',
+  'view_count_report',
+  'ads_detailed_data_report',
+  'np_articles_types_report',
+  'ads_general_sales_report',
+  'general_quizzes_efficiency_report',
+  'general_sections_efficiency_report',
+  'authors_productivity_report',
+  'publications_authors_report',
+  'madina_author_report',
+  'author_reports_v2',
+  'author_reports',
+  'users_login_report',
+  'np_articles_report',
+  'articles_report',
+  'page_production_report',
+  'page_production_efficiency_report',
+];
+
+export const REPORTS_ORANGE_WORDS = [
+  'global.saudipedia_general_report',
+  'global.saudipedia_general_report_siyaq',
+  'global.saudipedia_general_report_new',
+  'global.page_production_new',
+  'global.archive_news_report',
+  'global.users_login_report',
+  'global.requests_report',
+  'global.al_bayan_report',
+  'Al Yaum Ads Report',
+  'Ads Detailed Data Report',
+  'Ads general sales report',
+  'Page Production',
+];

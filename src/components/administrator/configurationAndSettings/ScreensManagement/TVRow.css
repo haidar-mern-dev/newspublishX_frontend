@@ -1,0 +1,63 @@
+.tv-container {
+  display: grid;
+  grid-template-columns: repeat(3, 300px);
+  gap: 20px;
+  padding: 20px;
+  background-color: #f0f0f0; 
+}
+
+.tv-item {
+  position: relative;
+  width: 300px; 
+  height: 200px;
+  background: url("/src/assets/images/screen.png") no-repeat center center; 
+  background-size: contain;
+}
+
+.screen-content {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #333;
+  border-radius: 5px;
+  overflow: auto;
+}
+
+.content {
+  padding: 5px 5px 0px 5px;
+}
+
+.bar {
+  background-color: rgb(128, 128, 128);
+  border-top: solid darkblue;
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: 100%;
+}
+
+.center-text {
+  color: darkblue;
+  margin: 0; 
+}
+
+.icons {
+  position: absolute;
+  right: 10px;
+  display: flex;
+  gap: 10px;
+  margin-top: 2px;
+}
+
+
+
+
+  

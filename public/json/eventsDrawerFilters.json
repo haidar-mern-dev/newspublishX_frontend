@@ -1,0 +1,122 @@
+{
+  "title": "Filters",
+  "sections": [
+    {
+      "title": "Filters",
+      "fields": [
+        {
+          "id": 1,
+          "type": "select",
+          "name": "groups",
+          "label": "Groups",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 2,
+          "type": "select",
+          "name": "users",
+          "label": "Users",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 3,
+          "type": "select",
+          "name": "publications",
+          "label": "Publications",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 4,
+          "type": "select",
+          "name": "type",
+          "label": "Type",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        }
+      ]
+    }
+  ]
+}

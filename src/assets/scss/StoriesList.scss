@@ -1,0 +1,77 @@
+@use 'assets/scss/Palette.scss';
+.MuiTouchRipple-root {
+  display: none !important;
+}
+.tabsPanel {
+  font-size: 14px;
+  border-bottom: 1px solid Palette.palette(neutral, 200);
+  .MuiTab-root {
+    text-transform: none;
+  }
+  .MuiChip-root {
+    background-color: Palette.palette(neutral, 50);
+    color: Palette.palette(neutral, 800);
+  }
+  .Mui-selected {
+    .MuiChip-root {
+      background-color: Palette.palette(primary, 700);
+      color: Palette.palette(white);
+    }
+  }
+}
+.innerSearch {
+  .MuiFormControl-root {
+    background-color: Palette.palette(white);
+    border-radius: Palette.base-spacing(1);
+  }
+}
+.drawerMain {
+  max-width: Palette.base-spacing(100);
+}
+.dynamicFormInput_select,
+.dynamicFormInput_date {
+  legend {
+    display: none;
+  }
+  .MuiFormControl-root {
+    label {
+      display: none;
+    }
+  }
+}
+@media (max-width: 768px) {
+  .topPageFilters {
+    max-width: calc(100vw - 48px);
+    & + div {
+      max-width: calc(100vw - 48px);
+      .tabsPanel {
+        max-width: calc(100vw - 50px);
+      }
+    }
+  }
+}
+.storiesV2Header {
+  .topPageFilters {
+    align-content: center;
+    margin-bottom: 0;
+  }
+}
+.minimalViewHeader {
+  padding: Palette.base-spacing(4) Palette.base-spacing(4);
+  display: flex;
+  align-items: center;
+  background-color: Palette.palette(cornflower, 50);
+  width: 100%;
+  h6 {
+    font-size: 0.875rem;
+    font-weight: bold;
+    color: Palette.palette(neutral, 800);
+  }
+}
+.topLoader {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+}

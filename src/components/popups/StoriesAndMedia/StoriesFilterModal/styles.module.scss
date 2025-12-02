@@ -1,0 +1,33 @@
+@use 'sass:map';
+@use '../../../../assets/scss/custom-variables' as vars;
+
+.listWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.listItem {
+  background-color: vars.$primary-50;
+  border: 1px solid vars.$natural-200;
+  padding: 16px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.listItemTitle {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 600;
+  margin: 0;
+  color: vars.$greyish-blue;
+}
+
+.listItemIcon {
+  width: 24px;
+  height: 24px;
+  background-color: vars.$primary-50;
+  border-radius: 0;
+  color: vars.$natural-500;
+  margin-right: 10px;
+}

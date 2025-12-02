@@ -1,0 +1,69 @@
+{
+  "PAGE_MANAGEMENT": {
+    "MOVE_PAGES": "Move Pages",
+    "SWAP_PAGES": "Swap Pages", 
+    "MERGE_PAGES": "Merge Pages",
+    "REMOVE_PAGES_FROM_PLAN": "Remove Pages From Plan",
+    "FROM_PAGE": "From Page",
+    "TO_PAGE": "To Page",
+    "FIRST_PAGE_NUMBER": "First Page Number",
+    "SECOND_PAGE_NUMBER": "Second Page Number",
+    "CHANNEL": "Channel",
+    "ISSUE_DATE": "Issue Date",
+    "AT_THE_END_OF_PLAN": "At the end of plan",
+    "AFTER_PAGE_NUMBER": "After page number"
+  },
+  "MEDIA": {
+    "MEDIA_LIST": "Media List",
+    "NO_PAGES_FOUND": "No pages found",
+    "MEDIA_LIST_WRAPPER": "Media List Wrapper",
+    "CREATE_STORY": "Create Story",
+    "NO_ITEMS_FOUND": "No items found"
+  },
+  "NEWS": {
+    "NEWS_MANAGEMENT": "News Management",
+    "CREATE_NEWS": "Create News",
+    "EDIT_NEWS": "Edit News",
+    "NEWS_LIST": "News List",
+    "NEWS_BASKETS": "News Baskets",
+    "NO_ITEMS_FOUND": "No items found"
+  },
+  "STORIES": {
+    "STORIES_MANAGEMENT": "Stories Management",
+    "CREATE_STORY": "Create Story",
+    "EDIT_STORY": "Edit Story",
+    "STORY_LIST": "Story List",
+    "STORY_FILTERS": "Story Filters",
+    "STORY": "Story",
+    "HEADLINE": "Headline",
+    "DATE": "Date",
+    "ACTIONS": "Actions",
+    "LINK_ARTICLE": "Link Article",
+    "UNLINK_ARTICLE": "Unlink Article",
+    "EDIT": "Edit",
+    "NOT_CHECKED_OUT": "Not Checked Out",
+    "CHECKED_OUT": "Checked Out",
+    "CHECKED_OUT_BY": "Checked Out By",
+    "EDITED_BY": "Edited By",
+    "SELECTED_STORIES_STORED": "Selected stories stored successfully!",
+    "NO_ITEMS_FOUND": "No items found"
+  },
+  "DASHBOARD": {
+    "DASHBOARD": "Dashboard",
+    "CMS_DASHBOARD": "CMS Dashboard",
+    "MAIN_LIST": "Main List",
+    "WELCOME_MESSAGE": "Welcome to your dashboard"
+  },
+  "USER": {
+    "USER_MANAGEMENT": "User Management",
+    "EDIT_PROFILE": "Edit Profile",
+    "USER_SETTINGS": "User Settings",
+    "CHANGE_PASSWORD": "Change Password"
+  },
+  "ADMIN": {
+    "ADMIN_PANEL": "Admin Panel",
+    "SYSTEM_SETTINGS": "System Settings",
+    "USER_ROLES": "User Roles",
+    "PERMISSIONS": "Permissions"
+  }
+} 

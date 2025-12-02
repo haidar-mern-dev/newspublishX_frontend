@@ -1,0 +1,64 @@
+@use 'assets/scss/Palette.scss';
+.eventBrief {
+  font-size: 1rem;
+  color: Palette.palette(neutral, 800);
+  h4 {
+    font-size: 1rem;
+    color: Palette.palette(neutral, 600);
+    font-weight: bold;
+    margin-bottom: Palette.base-spacing(1);
+    line-height: 1.5;
+  }
+  .MuiGrid-item {
+    margin-bottom: Palette.base-spacing(5);
+  }
+  .briefImage {
+    margin-bottom: 0;
+    img {
+      display: block;
+    }
+  }
+  .briefEntry {
+    svg {
+      margin-right: Palette.base-spacing(5);
+      color: Palette.palette(neutral, 500);
+    }
+  }
+  .briefElements {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0;
+  }
+  .briefButtons {
+    flex-grow: 1;
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    align-content: flex-end;
+    h4 {
+      padding: Palette.base-spacing(2) 0;
+      margin-bottom: Palette.base-spacing(6);
+      border-bottom: 1px solid Palette.palette(neutral, 200);
+    }
+  }
+}
+.leftButtonsGroup {
+  .MuiButton-root {
+    margin-right: Palette.base-spacing(6);
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+}
+.rightButtonsGroup {
+  .MuiButton-root {
+    margin-left: Palette.base-spacing(6);
+    &:first-child {
+      margin-left: 0;
+    }
+  }
+}
+.fullWidth {
+  flex-basis: 100%;
+  min-width: 100%;
+}

@@ -1,0 +1,192 @@
+@use 'assets/scss/Palette.scss';
+
+.new-TopBar {
+  .listedRightFilters {
+    top: 76px;
+    // min-height: calc(100vh - 160px);
+    min-height: calc(100vh - 96px);
+  }
+}
+
+.blue-stripe {
+  .listedRightFilters {
+    top: 60px;
+    min-height: calc(100vh - 60px);
+  }
+}
+
+.listedRightFilters {
+  background-color: Palette.palette(primary, 200);
+  border: 1px solid Palette.palette(neutral, 200);
+
+  min-height: calc(100vh - 100px);
+  // height: 100%;
+  position: sticky;
+  top: Palette.base-spacing(25);
+  left: 0;
+  z-index: 1;
+
+  .searchWrap {
+    padding: Palette.base-spacing(3);
+    background-color: Palette.palette(background, default);
+    border-bottom: 1px solid Palette.palette(neutral, 200);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .filters-list-wrap {
+    max-height: calc(100vh - 188px);
+    padding: Palette.base-spacing(2);
+    overflow: hidden;
+    overflow-y: auto;
+  }
+
+  .MuiAccordion-root {
+    margin-bottom: Palette.base-spacing(2);
+    border-bottom: 0 none;
+
+    &:before {
+      display: none;
+    }
+  }
+
+  // .MuiListItem-root{
+  //   padding: 0;
+  // }
+  .MuiPaper-root {
+    box-shadow: none;
+    background-color: transparent;
+    padding: 0;
+
+    .MuiAccordionSummary-root,
+    .MuiAccordionDetails-root {
+      align-items: center;
+      padding-top: Palette.base-spacing(1);
+      padding-bottom: Palette.base-spacing(1);
+      padding-right: 0;
+      min-height: initial;
+      background-color: transparent;
+
+      .MuiListItem-root {
+        padding-top: Palette.base-spacing(1);
+        padding-bottom: Palette.base-spacing(1);
+      }
+
+      .MuiListItemIcon-root {
+        min-width: 0;
+        margin-right: Palette.base-spacing(1);
+        color: Palette.palette(neutral, 500);
+      }
+
+      .MuiTypography-root {
+        background-color: #fff;
+        position: relative;
+        z-index: 1;
+        padding-right: Palette.base-spacing(2);
+      }
+
+      .MuiAccordionSummary-content {
+        margin: 0;
+        position: relative;
+        padding: 0;
+        align-items: center;
+      }
+    }
+
+    .MuiCollapse-root {
+      .MuiAccordionDetails-root {
+        padding: 0;
+      }
+    }
+  }
+
+  .typo-level-1 {
+    font-size: Palette.base-spacing(4);
+    font-weight: 600;
+  }
+
+  .typo-level-2 {
+    font-size: Palette.base-spacing(3.75);
+    font-weight: 400;
+  }
+
+  .listItemClickable {
+    border-radius: Palette.base-spacing(1);
+    cursor: pointer;
+
+    .list-item-actions {
+      opacity: 0;
+      pointer-events: none;
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+
+    &:hover,
+    &.hasActive {
+      color: Palette.palette(primary, 700);
+      background-color: Palette.palette(primary, 50);
+
+      .MuiTypography-root {
+        color: Palette.palette(primary, 700) !important;
+        font-weight: 600 !important;
+      }
+
+      .list-item-actions {
+        opacity: 1;
+        pointer-events: all;
+      }
+    }
+
+    .MuiListItemText-root {
+      .MuiTypography-root {
+        font-size: Palette.base-spacing(3.75);
+        font-weight: 400;
+        background-color: transparent;
+        color: Palette.palette(neutral, 800);
+      }
+    }
+  }
+
+  .filter-active {
+    color: Palette.palette(primary, 700);
+    background-color: Palette.palette(primary, 50);
+
+    .MuiTypography-root {
+      color: Palette.palette(primary, 700) !important;
+      font-weight: 600 !important;
+    }
+  }
+}
+
+.accordion-with-icon {
+  .MuiAccordion-root {
+    padding: 0 4px;
+    background-color: Palette.palette(background, default);
+    border-radius: Palette.base-spacing(1);
+    border: none;
+    margin: 8px 0;
+  }
+
+  .MuiAccordionSummary-expandIconWrapper {
+    position: absolute;
+    right: 0;
+  }
+
+  .MuiAccordionSummary-root {
+    padding: 4px 0;
+  }
+
+  .MuiAccordionSummary-content {
+    .MuiTypography-root {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+  }
+
+  .MuiAccordionDetails-root {
+    padding-top: 8px;
+  }
+}

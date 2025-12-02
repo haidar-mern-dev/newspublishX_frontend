@@ -1,0 +1,17 @@
+@use 'assets/scss/Palette.scss';
+.whiteBlock {
+  padding: Palette.base-spacing(4);
+  background-color: Palette.palette(white);
+  border-radius: Palette.base-spacing(2);
+  margin-bottom: Palette.base-spacing(9);
+  .header {
+    display: flex;
+    margin-bottom: Palette.base-spacing(6);
+    justify-content: space-between;
+    align-items: center;
+    h1 {
+      font-size: 1.25rem;
+      font-weight: bold;
+    }
+  }
+}

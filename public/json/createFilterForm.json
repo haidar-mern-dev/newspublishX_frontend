@@ -1,0 +1,85 @@
+{
+  "title": "Create filter form",
+  "sections": [
+    {
+      "title": "Filter Details",
+      "fields": [
+        {
+          "id": 1,
+          "type": "text",
+          "name": "label",
+          "label": "Name",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {},
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 2,
+          "type": "radio",
+          "name": "type",
+          "label": "Type",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "helperTextLink": {},
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "Enter your name"
+        },
+        {
+          "id": 3,
+          "type": "radio",
+          "name": "privilege",
+          "label": "Privilege",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "helperTextLink": {},
+          "inputProps": {
+            "options": [
+              {
+                "label": "Private",
+                "value": 1
+              },
+              {
+                "label": "Public",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "Enter your name"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+@use 'assets/scss/Palette.scss';
+.loginMain {
+  padding: Palette.base-spacing(9) Palette.base-spacing(14);
+  height: 100vh;
+  .login-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    width: calc(100% - 540px);
+  }
+  .login-right {
+    width: 540px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: Palette.palette(background, default);
+    border-radius: Palette.base-spacing(4);
+    padding: Palette.base-spacing(10);
+    position: relative;
+    z-index: 1;
+
+    &:before {
+      content: '';
+      position: absolute;
+      top: 64px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 634px;
+      height: 634px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      z-index: -1;
+    }
+  }
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    gap: Palette.base-spacing(10);
+  }
+  .login-wrap {
+    width: 100%;
+    gap: 110px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .login-illustration {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 340px;
+    width: auto;
+    z-index: -1;
+  }
+  .login {
+    position: relative;
+    z-index: 1;
+    padding: Palette.base-spacing(15);
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    min-height: 100%;
+    overflow: hidden;
+    border-radius: Palette.base-spacing(4);
+    background-color: Palette.palette(primary, 700);
+    &:before {
+      content: '';
+      position: absolute;
+      bottom: -170px;
+      left: -216px;
+      width: 634px;
+      height: 634px;
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      z-index: -1;
+    }
+  }
+}
+@media (max-width: 768px) {
+  .loginMain {
+    padding: Palette.base-spacing(0);
+    height: 100vh;
+    .login {
+      border-radius: Palette.base-spacing(0);
+    }
+  }
+}
+
+@media (max-width: 1199px) {
+  .loginMain {
+    padding: 0;
+    .login {
+      border-radius: 0;
+      padding: Palette.base-spacing(13.5) Palette.base-spacing(3);
+      &:before {
+        content: none;
+      }
+    }
+    .login-left {
+      display: none;
+    }
+    .login-right {
+      width: 100%;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: Palette.base-spacing(8) Palette.base-spacing(3);
+    }
+    .login-headings {
+      text-align: center;
+    }
+  }
+}

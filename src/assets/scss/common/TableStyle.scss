@@ -1,0 +1,46 @@
+@use 'assets/scss/Palette.scss';
+.styledTable {
+  box-shadow: none !important;    
+  .MuiTableCell-head {
+    font-weight: bold;    
+  }
+  tr {
+    &:nth-child(even) {
+      background-color: #fff;
+    }
+  }
+  table {
+    // border: 1px solid Palette.palette(neutral, 200);
+    border-radius: Palette.base-spacing(1);    
+  }
+  thead {
+    .MuiTableRow-root {
+      background-color: Palette.palette(neutral, 50);
+    }
+  }
+  tbody {
+    .MuiTableRow-root {
+      &:nth-child(even) {
+        background-color: Palette.palette(neutral, 50);
+      }
+    }
+  }
+
+  .MuiTableCell-body {
+    vertical-align: middle;
+    line-height: normal;
+    padding: Palette.base-spacing(4);
+    font-size: 1rem;
+  }
+
+  .MuiIconButton-root {
+    padding: 0;
+    margin-right: Palette.base-spacing(3);
+    &:last-child {
+      margin-right: 0;
+    }
+    &.deleteAction {
+      color: Palette.palette(error, 500);
+    }
+  }
+}

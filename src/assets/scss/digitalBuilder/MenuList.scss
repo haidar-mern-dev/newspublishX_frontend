@@ -1,0 +1,17 @@
+@use 'assets/scss/Palette.scss';
+.topSpacedSection {
+  margin-top: Palette.base-spacing(10);
+}
+.mainContentContainer {
+  background-color: Palette.palette(primary, 100);
+  padding-left: Palette.base-spacing(5);
+  padding-right: Palette.base-spacing(5);
+}
+.resizableSection .MuiContainer-root {
+  background-color: #fff;
+  padding: Palette.base-spacing(6);
+}
+.contentBlock {
+  padding-top: Palette.base-spacing(6);
+  padding-bottom: Palette.base-spacing(6);
+}

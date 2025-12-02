@@ -1,0 +1,23 @@
+.templateCard {
+  position: relative;
+  &:hover {
+    .templateOverlay {
+      display: flex;
+    }
+  }
+}
+.templateOverlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  display: none;
+}

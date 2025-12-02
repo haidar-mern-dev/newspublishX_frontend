@@ -1,0 +1,26 @@
+@use './Palette.scss';
+
+// Page privileges
+@use './custom-variables';
+@use './pages/page-privileges';
+@use './pages/animations';
+@use './pages/digital-builder-widget';
+
+.iconOnMobile.MuiButtonBase-root {
+  padding: Palette.base-spacing(2);
+  min-width: 0;
+  .MuiButton-startIcon {
+    height: Palette.base-spacing(4);
+    margin-right: 0;
+    margin-left: 0;
+    svg {
+      width: Palette.base-spacing(4);
+      height: Palette.base-spacing(4);
+      display: block;
+    }
+  }
+}
+
+.ql-editor {
+  min-height: 300px;
+}

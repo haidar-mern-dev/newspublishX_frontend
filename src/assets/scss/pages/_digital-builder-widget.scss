@@ -1,0 +1,18 @@
+@use '../_custom-variables' as *;
+
+.custom-widget-wrap {
+  .react-grid-item {
+    border-radius: 8px;
+    border: none;
+    border-top: 2px solid $success-300;
+    padding: 32px;
+    background-color: $white;
+    display: flex;
+    justify-content: space-between;
+  }
+  .size-info {
+    position: absolute;
+    bottom: 16px;
+    left: 32px;
+  }
+}

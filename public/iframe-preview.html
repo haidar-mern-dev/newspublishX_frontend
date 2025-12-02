@@ -1,0 +1,1808 @@
+<html>
+
+<head>
+  <title>Hello Sinar - </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <script src="https://kit.fontawesome.com/bfc0865d0c.js" crossorigin="anonymous"></script>
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+    crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+    integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+    integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Page: PAGE_HEADER_SCRIPT: -->
+
+
+  <!-- Global Settings: -->
+  <link href="https://latest-np.layoutworkflows.com/backup/page_builder/26/Shared/styles/global_styles.css?t=1729415405"
+    rel="stylesheet">
+  <style></style>
+
+  <!-- Commons: STYLES: -->
+  <style>
+    body {
+      background-color: #ffffff;
+    }
+
+    .vpb-dev-section {
+      padding: 0px !important;
+    }
+
+    .container,
+    .container-lg,
+    .container-md,
+    .container-sm,
+    .container-xl,
+    .container-xxl {
+      max-width: 1200px;
+    }
+
+    .container-fluid {
+      padding: 0px;
+      margin: 0px;
+    }
+
+    .container-fluid.row>* {
+      padding: 0px;
+      margin: 0px;
+    }
+
+    .row.w-100 {
+      margin-bottom: 25px;
+    }
+
+    .row.w-100:last-of-type {
+      margin-bottom: 0px;
+    }
+
+    p {
+      padding: 0;
+      margin: 0;
+    }
+
+    a,
+    a:hover {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    u {
+      font-size: 12px;
+      padding-bottom: 1px;
+      display: block;
+    }
+
+    .relative {
+      position: relative
+    }
+
+    .article-details-widget .media-img {
+      max-width: 100%;
+    }
+
+    .navbar-collapse {
+      margin: 2px !important;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      display: block;
+      border: 0;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.1);
+      border-radius: 0;
+      padding: 0;
+    }
+
+    .navbar-expand-lg .navbar-nav .nav-link {
+      padding-right: 15px;
+    }
+
+    .navbar-nav .nav-link.active {
+      color: rgba(0, 0, 0, 0.8);
+    }
+
+    .navbar-toggler:focus {
+      box-shadow: none
+    }
+
+    .dropdown-toggle::after {
+      position: absolute;
+      top: 18px;
+      right: 0px;
+    }
+
+    #forSticky.sticky {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1001;
+      background-color: #fff;
+      padding: 8px 16px;
+    }
+
+    #search-icon {
+      cursor: pointer;
+    }
+
+    .search-container {
+      display: none;
+      transition: all 0.3s ease-in-out;
+    }
+
+    #forSticky.sticky+.search-container.active {
+      position: fixed;
+      width: 100%;
+      top: 60px;
+      z-index: 1;
+    }
+
+    .layout-ratio {
+      width: 100%;
+      position: relative;
+      padding-bottom: 67%;
+      height: 0;
+    }
+
+    .layout-ratio img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      right: 0;
+      top: 0;
+      object-fit: cover;
+      max-width: 100%;
+      background-color: #e3e3e3;
+    }
+
+    .ratio100 {
+      padding-bottom: 100%;
+    }
+
+    .ratio90 {
+      padding-bottom: 90%;
+    }
+
+    .ratio50 {
+      padding-bottom: 50%;
+    }
+
+    .ratio53 {
+      padding-bottom: 53%;
+    }
+
+    .ratio71 {
+      padding-bottom: 71%;
+    }
+
+    .ratio130 {
+      padding-bottom: 130%;
+    }
+
+    .radius100 {
+      border-radius: 100%;
+      overflow: hidden;
+    }
+
+    .climp-1 {
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .climp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .climp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+
+    .bb-1-grey {
+      border-bottom: solid 1px rgba(232, 232, 232, 1);
+    }
+
+    .br-3-grey {
+      border-right: solid 3px rgba(232, 232, 232, 1);
+    }
+
+    .w150p {
+      width: 150px;
+    }
+
+    .w120p {
+      width: 120px;
+    }
+
+    .w100p {
+      width: 100px;
+    }
+
+    .mw100p {
+      min-width: 100px;
+    }
+
+    .mw-50 {
+      max-width: 50%
+    }
+
+    .mw-75 {
+      max-width: 75%
+    }
+
+    .play-icon {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      font-size: 36px;
+      margin-top: -18px;
+      margin-left: -18px;
+    }
+
+    .bgTransparent {
+      background-color: transparent;
+    }
+
+    .bgWhite {
+      background: #FFF;
+    }
+
+    .bgGrey {
+      background: #D9D9D9;
+    }
+
+    .shadow-1 {
+      box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.1);
+    }
+
+    .title-of-list-items {
+      padding: 40px 40px 80px 40px;
+      background: #EBF0F0;
+      margin-bottom: 20px;
+      color: #4B4545;
+      font-size: 32px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+    }
+
+    .widget-item-subtitle {
+      font-family: Noto Sans;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 24px;
+      margin-bottom: 8px;
+      display: block;
+      color: #101010;
+    }
+
+    .m-0-50 {
+      margin: 0px 50px;
+    }
+
+    .m-0-100 {
+      margin: 0px 100px;
+    }
+
+    .p-0-50 {
+      padding: 0px 50px;
+    }
+
+    .pl-100 {
+      padding-left: 100px;
+    }
+
+    .pr-100 {
+      padding-right: 100px;
+    }
+
+    /*widgets styles*/
+    .sw-a-3 .layout-ratio.smallImg {
+      padding-bottom: 53%;
+    }
+
+
+    /*grid*/
+    .grid-container-5 {
+      display: grid;
+      grid-template-columns: auto auto auto auto auto;
+    }
+
+    .grid-item {
+      text-align: left;
+      padding: 0 10px;
+    }
+
+    /*footer*/
+    .footer-menu-item {
+      font-weight: bold;
+      margin-bottom: 7px
+    }
+
+    .footer-submenu-item {
+      margin-bottom: 5px
+    }
+
+    .footer-tagline {
+      font-weight: 600;
+      line-height: 24px;
+      letter-spacing: -0.5px;
+    }
+
+    /*carousel styles*/
+
+    .owl-pagination {
+      text-align: center;
+      padding: 2px 0px;
+    }
+
+    .owl-pagination .owl-page {
+      display: inline-block;
+      border: 0;
+      border-radius: 7px;
+      margin: 0px 5px;
+      width: 14px;
+      height: 14px;
+      background-color: #DDE1E6;
+      opacity: 1;
+      cursor: pointer;
+    }
+
+    .owl-pagination .owl-page.active {
+      opacity: 1;
+      background-color: #000;
+    }
+
+    .owl-nav .owl-prev,
+    .owl-nav .owl-next {
+      position: absolute;
+      width: 30px;
+      height: 60px;
+      text-align: center;
+      font-size: 22px !important;
+      top: 50%;
+      margin-top: -40px;
+      color: #fff !important;
+      background-color: rgba(0, 0, 0, 0.8) !important;
+    }
+
+    .owl-nav .owl-next {
+      right: 0px;
+    }
+
+    .owl-nav .owl-prev {
+      left: 0px;
+    }
+
+    .titleBig {
+      font-size: 34px;
+      line-height: 44px;
+    }
+
+    @media only screen and (max-width: 768px) {
+      .titleBig {
+        font-size: 20px;
+        line-height: 30px;
+      }
+    }
+
+    @media screen and (max-width: 1200px) {
+      .m-0-100 {
+        margin: 0px 70px;
+      }
+
+      .p-0-50 {
+        padding: 0px 30px;
+      }
+
+      .pl-100 {
+        padding-left: 60px;
+      }
+
+      .pr-100 {
+        padding-right: 60px;
+      }
+
+    }
+
+    @media screen and (max-width: 992px) {
+      .navbar-collapse {
+        margin: 5px 17px !important;
+      }
+
+      .navbar-collapse.absoluteMobile {
+        position: absolute;
+        width: calc(100% + 32px);
+        background-color: #fff;
+        z-index: 10;
+        top: 72px;
+        margin: 0px !important;
+        padding: 0px 16px;
+        left: -16px;
+      }
+
+      .sticky .navbar-collapse.absoluteMobile {
+        width: 100%;
+        left: 0;
+      }
+
+      .dropdown-toggle::after {
+        right: 7px;
+      }
+
+      .dropdown::before {
+        position: absolute;
+        content: "";
+        top: 7px;
+        right: 0px;
+        width: 25px;
+        height: 25px;
+        z-index: 1;
+        background-color: rgba(0, 0, 0, 0.2);
+      }
+
+      #forSticky.sticky+.search-container.active {
+        top: 56px;
+      }
+
+      #search-icon {
+        position: absolute;
+        right: 1rem;
+        top: 18px;
+      }
+
+      .m-0-100 {
+        margin: 0px 40px;
+      }
+
+      .p-0-50 {
+        padding: 0px 15px;
+      }
+
+      .pl-100 {
+        padding-left: 30px;
+      }
+
+      .pr-100 {
+        padding-right: 30px;
+      }
+
+
+      /*grid*/
+      .grid-container-5 {
+        grid-template-columns: auto auto auto;
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+
+      /*grid*/
+      .grid-container-5 {
+        grid-template-columns: auto auto;
+        margin-top: 20px;
+      }
+
+      .grid-item {
+        padding: 0 1px;
+      }
+
+      .sw-audio-d .mobileClass {
+        padding: 0 !important;
+        border: 0 !important;
+      }
+
+      .mw-50 {
+        max-width: 100%
+      }
+
+      .mw-75 {
+        max-width: 100%
+      }
+
+      .mm-0 {
+        margin: 0;
+      }
+
+      .p-0-50 {
+        padding-right: calc(var(--bs-gutter-x)* .5);
+        padding-left: calc(var(--bs-gutter-x)* .5);
+      }
+
+      .pl-100 {
+        padding-left: calc(var(--bs-gutter-x)* .5);
+      }
+
+      .pr-100 {
+        padding-right: calc(var(--bs-gutter-x)* .5);
+      }
+
+
+    }
+
+    @media screen and (max-width: 576px) {
+
+      .h-b-button {
+        padding: 10px 5px;
+      }
+
+    }
+  </style>
+  <style>
+    section.vpb-dev-section {
+      position: relative;
+      border: 1px solid transparent;
+      border-radius: 5px;
+      padding: 5px;
+    }
+
+    section.vpb-dev-controls-visible {
+      border-color: var(--Border-border-active, #4375F4);
+    }
+
+    .vpb-dev-controls {
+      height: 1px;
+      z-index: 5;
+      position: absolute;
+      bottom: 100%;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      padding: 8px;
+      gap: 12px;
+      display: flex;
+      align-items: start;
+      justify-content: center;
+    }
+
+    .vpb-dev-controls.bottom {
+      top: unset;
+      top: 100%;
+    }
+
+    .vpb-dev-controls button {
+      position: relative;
+      top: 15px;
+    }
+
+    .vpb-dev-controls.bottom button {
+      top: unset;
+      position: relative;
+      bottom: 25px;
+    }
+
+    .vpb-dev-controls button {
+      cursor: pointer;
+      font-size: 12px;
+      border-radius: 4px;
+      padding: 8px 12px;
+      color: var(--Background-Dark-bg-primary, #2960EC);
+      border: 1px solid var(--Background-Dark-bg-primary, #2960EC);
+      background: #ffffff;
+      width: auto;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .vpb-dev-controls button.circle-button {
+      width: 40px;
+      height: 40px;
+      border-radius: 100%;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .vpb-dev-controls button.circle-button span {
+      position: relative;
+      top: -2px;
+    }
+  </style>
+  <script>
+    window.parent.postMessage({ isPBVAction: true, message: 'API:reportHasStaticArticlesWidgets', value: true }, '*');
+    window.parent.postMessage({ isPBVAction: true, message: 'API:reportPageTypeData', value: { "pageId": "334", "pageData": { "dummy_data": true } } }, '*');
+  </script>
+</head>
+
+<body>
+  <div>
+    <div id="page" class="d-flex flex-column align-items-center">
+      <template v-if="isReady">
+        <div class="row w-100 container-fluid">
+
+          <!-- Widget: 2852 - menu -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(2852)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(2852)}"
+                @mouseleave="removeWidgetControls(2852)" @mouseenter="showWidgetControls(2852)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(2852)"><button
+                    @click="widgetControlsAction('editWidget', {id: 2852})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 212})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(2852)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 3})"><span>+</span></button></div>
+                </div>
+                <header class="header header_ajel" id="header">
+
+                  <div class="d-flex justify-content-between align-items-center w-100">
+
+
+                    <nav class="navbar navbar-expand-lg flex-grow-1" id="forSticky" id="forSticky">
+
+                      <div class="container-fluid justify-content-start">
+
+                        <button class="navbar-toggler d-none d-lg-block me-2" type="button" data-bs-toggle="offcanvas"
+                          data-bs-target="#offcanvasExample" aria-controls="offcanvasExample">
+                          <span class="navbar-toggler-icon"></span>
+                        </button>
+
+
+                        <button class="navbar-toggler me-2" type="button" data-bs-toggle="collapse"
+                          data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                          aria-expanded="false" aria-label="Toggle navigation">
+                          <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <a class="navbar-brand pt-0 pb-0" href="/?pageId=334&publicationId=26" title="logo">
+                          <img class="logo"
+                            src="https://latest-np.layoutworkflows.com/backup/page_builder/26/Shared/files/GENERAL_STYLES_LOGO_FILE.png?t=1729415405"
+                            alt="Logo" />
+                        </a>
+
+                        <div class="collapse navbar-collapse m-3 absoluteMobile" id="navbarSupportedContent">
+                          <ul class="navbar-nav me-auto mb-2 mb-lg-0 header-menu">
+                            <li class="nav-item" v-for="(item,key) in data.items" :key="item.id"
+                              :class="item.subitems !== null ? 'dropdown' : ''">
+
+                              <a v-if="item.subitems == null" class="nav-link header-menu-item"
+                                :class="{active: isActiveUrl(item.link.path)}" :href='item.link.path'>{{ item.name
+                                }}</a>
+
+                              <a v-else class="nav-link dropdown-toggle" :class="{active: isActiveUrl(item.link.path)}"
+                                :href='item.link.path'>
+                                {{ item.name }}
+                              </a>
+                              <ul class="dropdown-menu  header-submenu" v-if="item.subitems !== null">
+                                <li v-for="subitem in item.subitems" :key="subitem.id"><a class="dropdown-item"
+                                    :href='subitem.link.path'>{{ subitem.name }}</a></li>
+                              </ul>
+
+                            </li>
+                          </ul>
+                        </div>
+
+                      </div>
+
+                    </nav>
+
+
+                    <div class="flex-shrink-0">
+                      <i class="fa-solid fa-magnifying-glass" id="search-icon"></i>
+                    </div>
+
+                  </div>
+
+
+                  <div class="search-container">
+                    <form action="/search" class="input-group">
+                      <input type="text" class="form-control rounded-0" placeholder="Search">
+                      <div class="input-group-append">
+                        <button class="btn btn-dark rounded-0" type="submit">Go</button>
+                      </div>
+                    </form>
+                  </div>
+
+
+                  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasExample"
+                    aria-labelledby="offcanvasExampleLabel" style="z-index:1051;">
+                    <div class="offcanvas-header">
+                      <a class="navbar-brand pt-0 pb-0" href="/?pageId=334&publicationId=26" title="logo">
+                        <img class="logo"
+                          src="https://latest-np.layoutworkflows.com/backup/page_builder/26/Shared/files/GENERAL_STYLES_LOGO_FILE.png?t=1729415405"
+                          alt="Logo" />
+                      </a>
+                      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item" v-for="(item,key) in data.secondary_menu_items" :key="item.id"
+                          :class="item.subitems !== null ? 'dropdown' : ''">
+
+                          <a v-if="item.subitems == null" class="nav-link header-menu-item"
+                            :class="{active: isActiveUrl(item.link.path)}" :href='item.link.path'>{{ item.name }}</a>
+
+                          <a v-else class="nav-link dropdown-toggle" :class="{active: isActiveUrl(item.link.path)}"
+                            :href='item.link.path'>
+                            {{ item.name }}
+                          </a>
+                          <ul class="dropdown-menu  header-submenu" v-if="item.subitems !== null">
+                            <li v-for="subitem in item.subitems" :key="subitem.id"><a class="dropdown-item"
+                                :href='subitem.link.path'>{{ subitem.name }}</a></li>
+                          </ul>
+
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+
+                </header>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="row w-100 container-md">
+
+          <!-- Widget: 3125 - static_articles -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(3125)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(3125)}"
+                @mouseleave="removeWidgetControls(3125)" @mouseenter="showWidgetControls(3125)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(3125)"><button
+                    @click="widgetControlsAction('editWidget', {id: 3125})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 83})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(3125)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 5})"><span>+</span></button></div>
+                </div>
+                <div class="sw-portrait" v-bind:data-widget_id="data.widget.id">
+
+                  <div class="row">
+
+                    <div v-for="(item,index) in data.items" class="col-md-3 mb-3">
+
+                      <div class="bgGrey">
+
+                        <a :href="item.link" :title="item.title">
+                          <div class="layout-ratio mb-1 ratio130">
+                            <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                          </div>
+                        </a>
+
+                        <div class="desc p-3 ">
+
+                          <a v-if="item.section_url" :href="item.section_url" :title="item.section_name"
+                            class="widget-item-section bgTransparent">
+                            {{ item.section_name }}
+                          </a>
+                          <div v-else class="widget-item-section bgTransparent">{{ item.section_name ? item.section_name
+                            :'section_name ' }}</div>
+
+                          <a :href="item.link" :title="item.title" class="widget-item-headline">
+                            <h2 class="climp-2">{{ item.title }}</h2>
+                          </a>
+
+                          <div class="widget-item-extra">
+                            widget-item-extra
+                          </div>
+
+                        </div>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="row w-100 container-md">
+
+          <!-- Widget: 3126 - articles_filter -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(3126)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(3126)}"
+                @mouseleave="removeWidgetControls(3126)" @mouseenter="showWidgetControls(3126)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(3126)"><button
+                    @click="widgetControlsAction('editWidget', {id: 3126})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 205})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(3126)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 8})"><span>+</span></button></div>
+                </div>
+                <div class="sw-grid-d" v-bind:data-widget_id="data.widget.id">
+
+                  <h1 v-if="data.widget.title" class="widget-title">
+                    <a v-if="data.widget.url" :href="data.widget.url" :title="data.widget.title">{{ data.widget.title
+                      }}</a>
+                    <span v-else>{{ data.widget.title }}</span>
+                  </h1>
+
+
+                  <div class="row">
+
+                    <div v-for="(item,index) in data.items" class="col-md-4 mb-4 ">
+
+                      <a :href="item.link" :title="item.title">
+                        <div class="layout-ratio mb-3" style="padding-bottom:59%;">
+                          <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                        </div>
+                      </a>
+
+                      <a v-if="item.section_url" :href="item.section_url" :title="item.section_name"
+                        class="widget-item-section">
+                        {{ item.section_name }}
+                      </a>
+                      <div v-else class="widget-item-section">{{ item.section_name ? item.section_name :'section_name '
+                        }}</div>
+
+                      <a :href="item.link" :title="item.title" class="widget-item-headline">
+                        {{ item.title }}
+                      </a>
+
+                      <div class="d-flex">
+
+                        <a v-if="item.author_url" :href="item.author_url" :title="item.author_name"
+                          class="widget-item-author">
+                          {{ item.author_name }}
+                        </a>
+                        <div v-else class="widget-item-author">{{ item.byline ? item.byline :'byline ' }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ item.issue_date }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ Math.ceil(item.number_of_words/280) }} min read</div>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                  <a v-if="data.widget.url" :href="data.widget.url" class="mx-auto d-table" :title="data.widget.title">
+                    <button type="button" class="btn widget-cta-button">Read More</button>
+                  </a>
+                  <a v-else href="#" title="button" class="mx-auto d-table">
+                    <button type="button" class="btn widget-cta-button">Read More</button>
+                  </a>
+
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="row w-100 container-md">
+
+          <!-- Widget: 3160 - free_dynamic_html_text -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(3160)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(3160)}"
+                @mouseleave="removeWidgetControls(3160)" @mouseenter="showWidgetControls(3160)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(3160)"><button
+                    @click="widgetControlsAction('editWidget', {id: 3160})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 31})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(3160)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 11})"><span>+</span></button></div>
+                </div>
+                <div class="full-ad ad-728x90 text-center" v-bind:data-widget_id="data.widget.id">
+                  <u>ADVERTISEMENT</u>
+                  <div
+                    style="width: 100%;max-width:728px;height: 90px; display: flex; font-size: 16px;font-weight:700; align-items: center; justify-content: center; background: #cccccc;margin:auto">
+                    <div v-if="data.item" v-html="data.item.html"></div>
+                    <div v-else>728x90</div>
+                  </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="row w-100 container-md">
+
+          <!-- Widget: 3150 - static_articles -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(3150)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(3150)}"
+                @mouseleave="removeWidgetControls(3150)" @mouseenter="showWidgetControls(3150)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(3150)"><button
+                    @click="widgetControlsAction('editWidget', {id: 3150})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 93})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(3150)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 14})"><span>+</span></button></div>
+                </div>
+                <div class="sw-audio-b" v-bind:data-widget_id="data.widget.id">
+
+                  <h1 v-if="data.widget.title" class="widget-title mb-3">
+                    <a v-if="data.widget.url" :href="data.widget.url" :title="data.widget.title">{{ data.widget.title
+                      }}</a>
+                    <span v-else>{{ data.widget.title }}</span>
+                  </h1>
+
+
+                  <div class="row">
+
+                    <div class="col-sm-9">
+                      <div v-for="(item,index) in data.items" :key="index" v-if="index == 0">
+
+                        <a :href="item.link" :title="item.title" class="relative">
+                          <div class="layout-ratio mb-3 ratio71">
+                            <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                          </div>
+                          <div class="play-icon"><i class="fa-regular fa-circle-play"></i></div>
+                        </a>
+
+                        <a :href="item.link" :title="item.title" class="widget-item-headline">
+                          <h2>{{ item.title }}</h2>
+                        </a>
+
+                      </div>
+                    </div>
+
+                    <div class="col-sm-3">
+                      <div v-for="(item,index) in data.items" :key="index" v-if="index < 3" class="mb-3 bb-1-grey">
+
+                        <a :href="item.link" :title="item.title" class="relative">
+                          <div class="layout-ratio mb-3 ratio53">
+                            <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                          </div>
+                          <div class="play-icon"><i class="fa-regular fa-circle-play"></i></div>
+                        </a>
+
+                        <a :href="item.link" :title="item.title" class="widget-item-headline">
+                          <h2 class="climp-2">{{ item.title }}</h2>
+                        </a>
+
+
+                      </div>
+                    </div>
+
+                  </div>
+
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="row w-100 container-md">
+
+          <!-- Widget: 3137 - articles_filter -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(3137)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(3137)}"
+                @mouseleave="removeWidgetControls(3137)" @mouseenter="showWidgetControls(3137)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(3137)"><button
+                    @click="widgetControlsAction('editWidget', {id: 3137})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 86})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(3137)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 16})"><span>+</span></button></div>
+                </div>
+                <div class="sw-grid-b" v-bind:data-widget_id="data.widget.id">
+
+                  <h1 v-if="data.widget.title" class="widget-title">
+                    <a v-if="data.widget.url" :href="data.widget.url" :title="data.widget.title">{{ data.widget.title
+                      }}</a>
+                    <span v-else>{{ data.widget.title }}</span>
+                  </h1>
+
+
+                  <div class="row">
+
+                    <div v-for="(item,index) in data.items" class="col-md-3  mb-4">
+
+                      <a :href="item.link" :title="item.title">
+                        <div class="layout-ratio mb-3" style="padding-bottom:59%;">
+                          <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                        </div>
+                      </a>
+
+                      <a v-if="item.section_url" :href="item.section_url" :title="item.section_name"
+                        class="widget-item-section">
+                        {{ item.section_name }}
+                      </a>
+                      <div v-else class="widget-item-section">{{ item.section_name ? item.section_name :'section_name '
+                        }}</div>
+
+                      <a :href="item.link" :title="item.title" class="widget-item-headline" style="min-height: 44px;">
+                        <p class="climp-2">{{ item.title }}</p>
+                      </a>
+
+                      <div class="d-flex flex-wrap">
+
+                        <a v-if="item.author_url" :href="item.author_url" :title="item.author_name"
+                          class="widget-item-author">
+                          {{ item.author_name }}
+                        </a>
+                        <div v-else class="widget-item-author">{{ item.byline ? item.byline :'byline ' }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ item.issue_date }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ Math.ceil(item.number_of_words/280) }} min read</div>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                  <a v-if="data.widget.url" :href="data.widget.url" class="mx-auto d-table" :title="data.widget.title">
+                    <button type="button" class="btn widget-cta-button">Read More</button>
+                  </a>
+                  <a v-else href="#" title="button" class="mx-auto d-table">
+                    <button type="button" class="btn widget-cta-button">Read More</button>
+                  </a>
+
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="row w-100 container-md">
+
+          <!-- Widget: 3142 - articles_filter -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(3142)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(3142)}"
+                @mouseleave="removeWidgetControls(3142)" @mouseenter="showWidgetControls(3142)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(3142)"><button
+                    @click="widgetControlsAction('editWidget', {id: 3142})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 208})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(3142)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 19})"><span>+</span></button></div>
+                </div>
+                <div class="sw-1-4-articles" v-bind:data-widget_id="data.widget.id">
+
+                  <h1 v-if="data.widget.title" class="widget-title">
+                    <a v-if="data.widget.url" :href="data.widget.url" :title="data.widget.title">{{ data.widget.title
+                      }}</a>
+                    <span v-else>{{ data.widget.title }}</span>
+                  </h1>
+
+
+                  <div class="row  align-items-center mb-4" v-for="(item,index) in data.items" :key="index"
+                    v-if="index == 0">
+
+                    <div class="col-md-6">
+                      <a :href="item.link" :title="item.title">
+                        <div class="layout-ratio mb-3" style="padding-bottom:57%;">
+                          <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                        </div>
+                      </a>
+                    </div>
+
+                    <div class="col-md-6">
+
+                      <a v-if="item.section_url" :href="item.section_url" :title="item.section_name"
+                        class="widget-item-section">
+                        {{ item.section_name }}
+                      </a>
+                      <div v-else class="widget-item-section">{{ item.section_name ? item.section_name :'section_name '
+                        }}</div>
+
+                      <a :href="item.link" :title="item.title" class="widget-item-headline titleBig"
+                        style="padding-right:30px;">
+                        <p class="climp-2">{{ item.title }}</p>
+                      </a>
+
+                      <div class="d-flex flex-wrap">
+
+                        <a v-if="item.author_url" :href="item.author_url" :title="item.author_name"
+                          class="widget-item-author">
+                          {{ item.author_name }}
+                        </a>
+                        <div v-else class="widget-item-author">{{ item.byline ? item.byline :'byline ' }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ item.issue_date }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ Math.ceil(item.number_of_words/280) }} min read</div>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+
+                  <div class="row">
+
+                    <div v-for="(item,index) in data.items" :key="index" v-if="index > 0" class="col-md-3  mb-4">
+
+                      <a :href="item.link" :title="item.title">
+                        <div class="layout-ratio mb-3" style="padding-bottom:59%;">
+                          <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                        </div>
+                      </a>
+
+                      <a v-if="item.section_url" :href="item.section_url" :title="item.section_name"
+                        class="widget-item-section">
+                        {{ item.section_name }}
+                      </a>
+                      <div v-else class="widget-item-section">{{ item.section_name ? item.section_name :'section_name '
+                        }}</div>
+
+                      <a :href="item.link" :title="item.title" class="widget-item-headline" style="min-height: 44px;">
+                        <p class="climp-2">{{ item.title }}</p>
+                      </a>
+
+                      <div class="d-flex flex-wrap">
+
+                        <a v-if="item.author_url" :href="item.author_url" :title="item.author_name"
+                          class="widget-item-author">
+                          {{ item.author_name }}
+                        </a>
+                        <div v-else class="widget-item-author">{{ item.byline ? item.byline :'byline ' }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ item.issue_date }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ Math.ceil(item.number_of_words/280) }} min read</div>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                  <a v-if="data.widget.url" :href="data.widget.url" class="mx-auto d-table" :title="data.widget.title">
+                    <button type="button" class="btn widget-cta-button">Read More</button>
+                  </a>
+                  <a v-else href="#" title="button" class="mx-auto d-table">
+                    <button type="button" class="btn widget-cta-button">Read More</button>
+                  </a>
+
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="row w-100 container-md">
+
+          <!-- Widget: 3147 - articles_filter -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(3147)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(3147)}"
+                @mouseleave="removeWidgetControls(3147)" @mouseenter="showWidgetControls(3147)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(3147)"><button
+                    @click="widgetControlsAction('editWidget', {id: 3147})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 209})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(3147)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 22})"><span>+</span></button></div>
+                </div>
+                <div class="sw-1-6-articles" v-bind:data-widget_id="data.widget.id">
+
+                  <h1 v-if="data.widget.title" class="widget-title">
+                    <a v-if="data.widget.url" :href="data.widget.url" :title="data.widget.title">{{ data.widget.title
+                      }}</a>
+                    <span v-else>{{ data.widget.title }}</span>
+                  </h1>
+
+
+                  <div class="row">
+
+                    <div v-for="(item,index) in data.items" :key="index" v-if="index == 0" class="col-md-4 mb-2 ">
+
+                      <a :href="item.link" :title="item.title">
+                        <div class="layout-ratio mb-3" style="padding-bottom:59%;">
+                          <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                        </div>
+                      </a>
+
+                      <a v-if="item.section_url" :href="item.section_url" :title="item.section_name"
+                        class="widget-item-section">
+                        {{ item.section_name }}
+                      </a>
+                      <div v-else class="widget-item-section">{{ item.section_name ? item.section_name :'section_name '
+                        }}</div>
+
+                      <a :href="item.link" :title="item.title" class="widget-item-headline">
+                        {{ item.title }}
+                      </a>
+
+                      <div class="d-flex  flex-wrap">
+
+                        <a v-if="item.author_url" :href="item.author_url" :title="item.author_name"
+                          class="widget-item-author">
+                          {{ item.author_name }}
+                        </a>
+                        <div v-else class="widget-item-author">{{ item.byline ? item.byline :'byline ' }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ item.issue_date }}</div>
+
+                        <div class="widget-item-extra ps-1"> . {{ Math.ceil(item.number_of_words/280) }} min read</div>
+
+                      </div>
+                    </div>
+
+
+                    <div class="col-md-8">
+
+                      <div class="row">
+
+                        <div v-for="(item,index) in data.items" :key="index" v-if="index > 0" class="col-md-6 mb-2">
+
+                          <div class="d-md-flex align-items-start">
+
+                            <a :href="item.link" :title="item.title" class="w120p flex-shrink-0 mb-3">
+                              <div class="layout-ratio" style="padding-bottom:59%;">
+                                <img :src="item.image.full" @error="setFallbackImageSrc" :alt="item.image.caption" />
+                              </div>
+                            </a>
+
+                            <div class="desc flex-grow-1 ms-3">
+
+                              <a v-if="item.section_url" :href="item.section_url" :title="item.section_name"
+                                class="widget-item-section">
+                                {{ item.section_name }}
+                              </a>
+                              <div v-else class="widget-item-section">{{ item.section_name ? item.section_name
+                                :'section_name ' }}</div>
+
+                              <a :href="item.link" :title="item.title" class="widget-item-headline">
+                                {{ item.title }}
+                              </a>
+
+                              <div class="d-flex  flex-wrap">
+
+                                <a v-if="item.author_url" :href="item.author_url" :title="item.author_name"
+                                  class="widget-item-author">
+                                  {{ item.author_name }}
+                                </a>
+                                <div v-else class="widget-item-author">{{ item.byline ? item.byline :'byline ' }}</div>
+
+                                <div class="widget-item-extra ps-1"> . {{ item.issue_date }}</div>
+
+                                <div class="widget-item-extra ps-1"> . {{ Math.ceil(item.number_of_words/280) }} min
+                                  read</div>
+
+                              </div>
+
+                            </div>
+
+
+
+                          </div>
+
+
+                        </div>
+
+                      </div>
+
+
+                    </div>
+
+                  </div>
+
+                  <a v-if="data.widget.url" :href="data.widget.url" class="mx-auto d-table" :title="data.widget.title">
+                    <button type="button" class="btn widget-cta-button">Read More</button>
+                  </a>
+                  <a v-else href="#" title="button" class="mx-auto d-table">
+                    <button type="button" class="btn widget-cta-button">Read More</button>
+                  </a>
+
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="row w-100 container-fluid">
+
+          <!-- Widget: 3121 - menu -->
+          <div class="widget-layout column d-flex flex-column col-md-12">
+            <div v-for="data in getWidgetData(3121)">
+              <section
+                :class="{'vpb-dev-section': true, 'vpb-dev-controls-visible': developerExtras.visibleWidgetControls.includes(3121)}"
+                @mouseleave="removeWidgetControls(3121)" @mouseenter="showWidgetControls(3121)">
+                <div class="vpb-dev-controls" v-if="developerExtras.visibleWidgetControls.includes(3121)"><button
+                    @click="widgetControlsAction('editWidget', {id: 3121})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Widget</span></button><button
+                    @click="widgetControlsAction('editComponent', {id: 91})"><svg width="16" height="16"
+                      viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M12.0002 1.25244C11.4483 1.25244 10.919 1.47168 10.5288 1.86192L2.19544 10.1953C2.11 10.2807 2.04939 10.3877 2.02008 10.505L1.35342 13.1716C1.29662 13.3988 1.36319 13.6391 1.52877 13.8047C1.69436 13.9703 1.93468 14.0369 2.16187 13.9801L4.82853 13.3134C4.94576 13.2841 5.05281 13.2235 5.13825 13.1381L13.4716 4.80473C13.6648 4.6115 13.8181 4.3821 13.9227 4.12964C14.0272 3.87718 14.0811 3.60659 14.0811 3.33332C14.0811 3.06006 14.0272 2.78947 13.9227 2.537C13.8181 2.28454 13.6648 2.05514 13.4716 1.86192C13.2784 1.66869 13.049 1.51541 12.7965 1.41084C12.544 1.30626 12.2734 1.25244 12.0002 1.25244ZM11.4716 2.80473C11.6118 2.66453 11.8019 2.58577 12.0002 2.58577C12.0983 2.58577 12.1956 2.60511 12.2863 2.64268C12.3769 2.68025 12.4594 2.73531 12.5288 2.80473C12.5982 2.87414 12.6533 2.95655 12.6908 3.04725C12.7284 3.13794 12.7477 3.23515 12.7477 3.33332C12.7477 3.43149 12.7284 3.5287 12.6908 3.6194C12.6533 3.71009 12.5982 3.7925 12.5288 3.86192L4.32601 12.0647L2.91642 12.4171L3.26882 11.0075L11.4716 2.80473Z"
+                        fill="#2960EC" />
+                      <path
+                        d="M8.00016 12.6667C7.63197 12.6667 7.3335 12.9651 7.3335 13.3333C7.3335 13.7015 7.63197 14 8.00016 14H14.0002C14.3684 14 14.6668 13.7015 14.6668 13.3333C14.6668 12.9651 14.3684 12.6667 14.0002 12.6667H8.00016Z"
+                        fill="#2960EC" />
+                    </svg><span>Component</span></button></div>
+                <div class="vpb-dev-controls bottom" v-if="developerExtras.visibleWidgetControls.includes(3121)">
+                  <div style="display: inline-block;"><button class="circle-button"
+                      @click="widgetControlsAction('addWidget', {row: 24})"><span>+</span></button></div>
+                </div>
+                <footer class="footer" id="footer">
+
+                  <div class="container d-sm-flex justify-content-between align-items-center">
+
+                    <a class="d-table p-1 mb-4 mb-sm-0" href="/" title="logo" style="background-color:#fff;">
+                      <img class="logo"
+                        src="https://latest-np.layoutworkflows.com/backup/page_builder/26/Shared/files/GENERAL_STYLES_LOGO_FILE.png?t=1729415405"
+                        alt="Logo" />
+                    </a>
+
+                    <div class="d-flex flex-column justify-content-end">
+
+                      <div class="d-flex justify-content-end mb-5">
+                        <ul class="list-group list-group-horizontal-md list-unstyled footer-menu">
+                          <li class="ps-2" v-for="(item,key) in data.items" :key="item.id">
+                            <a class="footer-menu-item" :href='item.link.path'>{{ item.name }}</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <p class="d-flex justify-content-end mb-1">© ajel demo site {{ new Date().getFullYear() }}</p>
+                      <a class="d-flex justify-content-end" href="https://www.layoutintl.com/" target="_blank"
+                        rel="noopener noreferrer">
+                        Powered by Layout International
+                      </a>
+
+                    </div>
+
+                  </div>
+
+
+                </footer>
+              </section>
+            </div>
+          </div>
+        </div>
+      </template>
+    </div>
+  </div>
+  <script>
+    const app = new Vue({
+      el: '#page',
+      data: {
+        isReady: true,
+        WIDGETS_DATA: { "2852": { "id": "2852", "type": "menu", "name": "Header ajel", "col": "1", "row": "1", "page_id": "294", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "menu", "row": "18", "name": "Header ajel", "type": "9", "height": "2", "width": "12", "fluid": "1", "builder_component_template": "212", "widget_style": "-- select_one --", "titleRadio": "1", "menu_id": "35", "secondary_menu_id": "37", "element_id": "2875", "linecode": "140", "page_id": "334", "pub_id": "26", "showField": "1" }, "data": { "items_secondary": [], "secondary_menu_items": { "item_604": { "id": "604", "name": "Sports side", "link": { "type": "page", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=335&publicationId=26&redirect" }, "full": { "id": "604", "name": "Sports side", "parent": "0", "order": "0", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "335", "mi_section_id": "3", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_605": { "id": "605", "name": "Technology side", "link": { "type": "page", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=337&publicationId=26&redirect" }, "full": { "id": "605", "name": "Technology side", "parent": "0", "order": "1", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "337", "mi_section_id": "9", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_606": { "id": "606", "name": "culture", "link": { "type": "morein", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/culture" }, "full": { "id": "606", "name": "culture", "parent": "0", "order": "2", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "-1", "mi_section_id": "8", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_607": { "id": "607", "name": "Features", "link": { "type": "morein", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/features" }, "full": { "id": "607", "name": "Features", "parent": "0", "order": "3", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "-1", "mi_section_id": "32", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_610": { "id": "610", "name": "Lifestyle", "link": { "type": "morein", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/lifestyle" }, "full": { "id": "610", "name": "Lifestyle", "parent": "0", "order": "4", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "-1", "mi_section_id": "48", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_609": { "id": "609", "name": "World", "link": { "type": "morein", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/world" }, "full": { "id": "609", "name": "World", "parent": "0", "order": "5", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "-1", "mi_section_id": "50", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": { "item_608": { "id": "608", "name": "Ramadan", "link": { "type": "morein", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/ramadan" }, "full": { "id": "608", "name": "Ramadan", "parent": "609", "order": "0", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "-1", "mi_section_id": "54", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null } } } }, "items": { "item_587": { "id": "587", "name": "Sports", "link": { "type": "page", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=335&publicationId=26&redirect" }, "full": { "id": "587", "name": "Sports", "parent": "0", "order": "0", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "335", "mi_section_id": "3", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_588": { "id": "588", "name": "Technology", "link": { "type": "page", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=337&publicationId=26&redirect" }, "full": { "id": "588", "name": "Technology", "parent": "0", "order": "1", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "337", "mi_section_id": "9", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_589": { "id": "589", "name": "culture", "link": { "type": "page", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=338&publicationId=26&redirect" }, "full": { "id": "589", "name": "culture", "parent": "0", "order": "2", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "338", "mi_section_id": "8", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_590": { "id": "590", "name": "Features", "link": { "type": "page", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=339&publicationId=26&redirect" }, "full": { "id": "590", "name": "Features", "parent": "0", "order": "3", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "339", "mi_section_id": "32", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_591": { "id": "591", "name": "Lifestyle", "link": { "type": "page", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=340&publicationId=26&redirect" }, "full": { "id": "591", "name": "Lifestyle", "parent": "0", "order": "4", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "340", "mi_section_id": "48", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null }, "item_592": { "id": "592", "name": "World", "link": { "type": "morein", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/world" }, "full": { "id": "592", "name": "World", "parent": "0", "order": "5", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "-1", "mi_section_id": "50", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": { "item_594": { "id": "594", "name": "test ramadan", "link": { "type": "morein", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/ramadan" }, "full": { "id": "594", "name": "test ramadan", "parent": "592", "order": "0", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "-1", "mi_section_id": "54", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null } } } }, "widget": { "id": "2852", "title": "Header ajel", "url": null } } }, "3121": { "id": "3121", "type": "menu", "name": "ajel footer", "col": "1", "row": "22", "page_id": "334", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "menu", "row": "3", "name": "ajel footer", "type": "9", "height": "2", "width": "12", "fluid": "1", "builder_component_template": "91", "widget_style": "-- select_one --", "titleRadio": "1", "menu_id": "36", "linecode": "140", "pub_id": "26", "showField": "1" }, "data": { "items_secondary": [], "items": { "item_593": { "id": "593", "name": "About us", "link": { "type": "page", "path": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=336&publicationId=26&redirect" }, "full": { "id": "593", "name": "About us", "parent": "0", "order": "1", "media": { "type": "none", "name": "", "icon": "" }, "mi_link": "", "mi_hide": "0", "fk_page_id": "336", "mi_section_id": "3", "mi_subsection_id": "0", "mi_link_open_in_new_tab": "0" }, "subitems": null } }, "widget": { "id": "3121", "title": "ajel footer", "url": null } } }, "3125": { "id": "3125", "type": "static_articles", "name": "Sports", "col": "1", "row": "3", "page_id": "334", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "static_articles", "row": "18", "name": "Sports", "type": "4", "link_to_page": "335", "height": "2", "width": "12", "builder_component_template": "83", "widget_style": "-- select_one --", "number_of_articles": "3", "titleRadio": "1", "element_id": "3144", "linecode": "115", "page_id": "334", "pub_id": "26", "showField": "1" }, "data": { "items": [{ "id": "316302", "title": "test for author", "subtitle": "test subtitle", "byline": "Rawad holden", "section_name": "Sports", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/sports", "original_data": [], "data": { "title": "test for author", "byline": "Rawad holden", "body": "<div class='subtitle'>test subtitle<\/div><p class='article-text'>test article body<\/p>", "array_of_headers": [], "static_related_article": 0 }, "author_name": "Rawad holden", "author_url": "https:\/\/layoutnews-website.layoutworkflows.com\/author\/176", "issue_date": "16-07-2024", "create_date": "2024-07-16 18:44:00", "number_of_words": "3", "number_of_chars": "50", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": null }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/316302", "body": "<div class='subtitle'>test subtitle<\/div><p class='article-text'>test article body<\/p>" }], "widget": { "id": "3125", "title": "Sports", "url": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=335&publicationId=26&redirect" } } }, "3126": { "id": "3126", "type": "articles_filter", "name": "Technology", "col": "1", "row": "5", "page_id": "334", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "articles_filter", "row": "10", "name": "Technology", "type": "3", "link_to_page": "337", "height": "3", "width": "12", "builder_component_template": "205", "widget_style": "-- select_one --", "number_of_articles": "3", "titleRadio": "1", "article_field_type_search": "all", "art_body_search": "exact", "text_content_exclude_search": "exact", "art_sec": ["9"], "selected_sections": "9", "element_id": "3145", "linecode": "110", "page_id": "334", "pub_id": "26", "showField": "1" }, "data": { "items": [{ "id": "271804", "title": "Oman technology: All you need to know about Snapchat", "subtitle": "", "byline": "Ashish Dubash", "section_name": "Technology", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/technology", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 19:00:00", "number_of_words": "400", "number_of_chars": "2217", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/1\/574785.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Snapchat is a great app to socialise." }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271804", "body": "" }, { "id": "272116", "title": "WhatsApp stops working in older iPhones, Android handsets", "subtitle": "", "byline": "PTI", "section_name": "Technology", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/technology", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "02-01-2017", "create_date": "2017-01-02 14:54:00", "number_of_words": "259", "number_of_chars": "1487", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/2\/575500.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Popular social media application WhatsApp has stopped working in older iPhones and Android handsets." }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/272116", "body": "" }, { "id": "273598", "title": "Fall in iPhone sales: Apple CEO Tim Cook gets a salary cut", "subtitle": "", "byline": "Agencies", "section_name": "Technology", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/technology", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "07-01-2017", "create_date": "2017-01-07 12:11:00", "number_of_words": "136", "number_of_chars": "753", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/7\/578438.gif", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Apple\\'s sales slump is taking a bite out of Tim Cook\\'s paycheck. - File" }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/273598", "body": "" }], "widget": { "id": "3126", "title": "Technology", "url": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=337&publicationId=26&redirect" } } }, "3137": { "id": "3137", "type": "articles_filter", "name": "Culture", "col": "1", "row": "14", "page_id": "334", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "articles_filter", "row": "8", "name": "Culture", "type": "3", "link_to_page": "338", "height": "2", "width": "12", "builder_component_template": "86", "widget_style": "-- select_one --", "number_of_articles": "4", "titleRadio": "1", "article_field_type_search": "all", "art_body_search": "exact", "text_content_exclude_search": "exact", "art_sec": ["8"], "selected_sections": "8", "linecode": "110", "pub_id": "26", "showField": "1" }, "data": { "items": [{ "id": "271536", "title": "China’s Huawei vows to shake up its business for a tougher 2017", "subtitle": "", "byline": "Bloomberg News", "section_name": "culture", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/culture", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 13:38:00", "number_of_words": "507", "number_of_chars": "2952", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": null }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271536", "body": "" }, { "id": "271550", "title": "Oil and gas explorers headed for IPO are finding buyers circling", "subtitle": "", "byline": "Bloomberg News", "section_name": "culture", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/culture", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 13:51:00", "number_of_words": "526", "number_of_chars": "2938", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": null }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271550", "body": "" }, { "id": "271582", "title": "China factory gauge steadies near post-2012 high as prices jump", "subtitle": "", "byline": "Bloomberg News", "section_name": "culture", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/culture", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 14:18:00", "number_of_words": "306", "number_of_chars": "1851", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": null }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271582", "body": "" }, { "id": "271685", "title": "Dip in telecom stocks pull down Oman's share index", "subtitle": "", "byline": "United Securities", "section_name": "culture", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/culture", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 16:58:00", "number_of_words": "307", "number_of_chars": "1545", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": null }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271685", "body": "" }], "widget": { "id": "3137", "title": "Culture", "url": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=338&publicationId=26&redirect" } } }, "3142": { "id": "3142", "type": "articles_filter", "name": "Features", "col": "1", "row": "16", "page_id": "334", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "articles_filter", "row": "12", "name": "Features", "type": "3", "link_to_page": "339", "height": "3", "width": "12", "builder_component_template": "208", "widget_style": "-- select_one --", "number_of_articles": "5", "titleRadio": "1", "article_field_type_search": "all", "art_body_search": "exact", "text_content_exclude_search": "exact", "art_sec": ["32"], "selected_sections": "32", "linecode": "110", "pub_id": "26", "showField": "1" }, "data": { "items": [{ "id": "314396", "title": "aaaaaaaaa", "subtitle": "", "byline": "", "section_name": "Features", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/features", "original_data": [], "data": { "title": "aaaaaaaaa", "byline": "", "body": "<p class='article-text'>aaaaaaaaaaaa<\/p>", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "16-08-2022", "create_date": "2022-08-16 12:30:00", "number_of_words": "1", "number_of_chars": "12", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2022\/06\/9\/659877.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "bird, sparrow, italian sparrow" }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/314396", "body": "<p class='article-text'>aaaaaaaaaaaa<\/p>" }, { "id": "314118", "title": "Title aaaaaaaaa", "subtitle": "", "byline": "Byline", "section_name": "Features", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/features", "original_data": [], "data": { "title": "Title aaaaaaaaa", "byline": "Byline", "body": "<div class='subtitle'><\/div><p class=\"delimiter\">---<\/p><div class='nestedlist ordered'><ul><li><\/li><\/ul><\/div><div class='body_images'><img class=\"media-img\" src=\"https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/thumbs\/600\/2022\/03\/29\/659596.jpeg\"><\/div><div class='nestedlist ordered'><ul><li><\/li><\/ul><\/div><p class='article-text'>wdsads<\/p>", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "10-11-2022", "create_date": "2022-11-10 12:30:00", "number_of_words": "2", "number_of_chars": "66", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2022\/03\/29\/659596.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Senate Minority Leader Chuck Schumer, a Democrat from New York, speaks during a news conference after a Senate Democratic luncheon on at the U.S. Capitol in Washington, D.C., U.S., on Tuesday, April 25, 2017. Republicans and Democrats expressed hope that the push to complete a $1.1 trillion omnibus spending bill was back on track after President Donald Trump appeared to backpedal on his demand that the measure include immediate funding for a wall on the Mexican border. Photographer: Andrew Harrer\/Bloomberg" }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/314118", "body": "<div class='subtitle'><\/div><p class=\"delimiter\">---<\/p><div class='nestedlist ordered'><ul><li><\/li><\/ul><\/div><div class='body_images'><img class=\"media-img\" src=\"https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/thumbs\/600\/2022\/03\/29\/659596.jpeg\"><\/div><div class='nestedlist ordered'><ul><li><\/li><\/ul><\/div><p class='article-text'>wdsads<\/p>" }, { "id": "314485", "title": "What Did Albert Einstein, Da Vinci, and Steve Jobs Have in Common: Dyslexia – Why They’re Top Achievers", "subtitle": "Dyslexia has affected some of history’s greatest minds—including Leonardo da Vinci, Albert Einstein, Pablo Picasso, and Sir Stephen Hawking.", "byline": "", "section_name": "Features", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/features", "original_data": [], "data": { "title": "What Did Albert Einstein, Da Vinci, and Steve Jobs Have in Common: Dyslexia – Why They’re Top Achievers", "byline": "", "body": "<div class='subtitle'>Dyslexia has affected some of history’s greatest minds—including Leonardo da Vinci, Albert Einstein, Pablo Picasso, and Sir Stephen Hawking.<\/div><p class='article-text'>Dyslexia has affected some of history’s greatest minds—including Leonardo da Vinci, Albert Einstein, Pablo Picasso, and Sir Stephen Hawking.<\/p><p class='article-text'>The list also includes billionaire entrepreneurs—like Sir Richard Branson and Steve Jobs—who’ve built some of the world’s top companies, like Virgin and Apple.<\/p><p class='article-text'>Now scientists have discovered that people with dyslexia have special skills. They are better at solving problems and adapting to challenges.<\/p><p class='article-text'>Such skills enabled our species to survive, and could hold the key to tackling climate change.<\/p><p class='article-text'>Those with dyslexia (a common learning disability) actually specialize in exploring the unknown.<\/p><p class='article-text'>The findings <a href='https:\/\/www.frontiersin.org\/articles\/10.3389\/fpsyg.2022.889245\/full' target='_blank' rel='noopener'>published in the journal<\/a> Frontiers in Psychology have implications both at the individual and societal level.<\/p><p class='article-text'>“The deficit-centered view of dyslexia isn’t telling the whole story,” said lead author Dr. Helen Taylor, of the University of Cambridge. “This research proposes a new framework to help us better understand the cognitive strengths of people with dyslexia.”<\/p><p class='article-text'>CHECK OUT: <a href='https:\/\/www.goodnewsnetwork.org\/font-designed-specifically-dyslexia-really-works' target='_blank' rel='noopener'>This Font is Designed Specifically For Dyslexia – and it Really Works<\/a><\/p><p class='article-text'>It is estimated that one-in-five have the condition. It mainly causes problems with reading, writing and spelling.<\/p><div class='ads' id='ad-2'><\/div><div class='subtitle'>Other Celebrities<\/div><p class='article-text'>Celebrities known to have dyslexia range from Walt Disney and John Lennon to Jamie Oliver and Keira Knightley.<\/p><p class='article-text'>George Washington, Abraham Lincoln, and John F. Kennedy left an indelible mark on the world as presidents of the United States—regardless of their spelling ability.<\/p><p class='article-text'>“We believe the areas of difficulty experienced by people with dyslexia result from a cognitive trade-off between exploration of new information and exploitation of existing knowledge,” added Dr. Taylor.<\/p><div class='body_images carousel_container'><img class=\"carousel-img\" src=\"https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/thumbs\/600\/2022\/06\/27\/659965.jpeg\"><img class=\"carousel-img\" src=\"https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/thumbs\/600\/2022\/06\/27\/659966.jpeg\"><\/div><blockquote class='blockquoteBody'><p><\/p><\/blockquote><div class='ads' id='ad-1'><\/div>", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "13-11-2022", "create_date": "2022-11-13 12:30:00", "number_of_words": "259", "number_of_chars": "1868", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2022\/06\/27\/659973.eps", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "https:\/lematin.ma" }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/314485", "body": "<div class='subtitle'>Dyslexia has affected some of history’s greatest minds—including Leonardo da Vinci, Albert Einstein, Pablo Picasso, and Sir Stephen Hawking.<\/div><p class='article-text'>Dyslexia has affected some of history’s greatest minds—including Leonardo da Vinci, Albert Einstein, Pablo Picasso, and Sir Stephen Hawking.<\/p><p class='article-text'>The list also includes billionaire entrepreneurs—like Sir Richard Branson and Steve Jobs—who’ve built some of the world’s top companies, like Virgin and Apple.<\/p><p class='article-text'>Now scientists have discovered that people with dyslexia have special skills. They are better at solving problems and adapting to challenges.<\/p><p class='article-text'>Such skills enabled our species to survive, and could hold the key to tackling climate change.<\/p><p class='article-text'>Those with dyslexia (a common learning disability) actually specialize in exploring the unknown.<\/p><p class='article-text'>The findings <a href='https:\/\/www.frontiersin.org\/articles\/10.3389\/fpsyg.2022.889245\/full' target='_blank' rel='noopener'>published in the journal<\/a> Frontiers in Psychology have implications both at the individual and societal level.<\/p><p class='article-text'>“The deficit-centered view of dyslexia isn’t telling the whole story,” said lead author Dr. Helen Taylor, of the University of Cambridge. “This research proposes a new framework to help us better understand the cognitive strengths of people with dyslexia.”<\/p><p class='article-text'>CHECK OUT: <a href='https:\/\/www.goodnewsnetwork.org\/font-designed-specifically-dyslexia-really-works' target='_blank' rel='noopener'>This Font is Designed Specifically For Dyslexia – and it Really Works<\/a><\/p><p class='article-text'>It is estimated that one-in-five have the condition. It mainly causes problems with reading, writing and spelling.<\/p><div class='ads' id='ad-2'><\/div><div class='subtitle'>Other Celebrities<\/div><p class='article-text'>Celebrities known to have dyslexia range from Walt Disney and John Lennon to Jamie Oliver and Keira Knightley.<\/p><p class='article-text'>George Washington, Abraham Lincoln, and John F. Kennedy left an indelible mark on the world as presidents of the United States—regardless of their spelling ability.<\/p><p class='article-text'>“We believe the areas of difficulty experienced by people with dyslexia result from a cognitive trade-off between exploration of new information and exploitation of existing knowledge,” added Dr. Taylor.<\/p><div class='body_images carousel_container'><img class=\"carousel-img\" src=\"https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/thumbs\/600\/2022\/06\/27\/659965.jpeg\"><img class=\"carousel-img\" src=\"https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/thumbs\/600\/2022\/06\/27\/659966.jpeg\"><\/div><blockquote class='blockquoteBody'><p><\/p><\/blockquote><div class='ads' id='ad-1'><\/div>" }, { "id": "315319", "title": "Win more with GCash Lucky Load", "subtitle": "", "byline": "", "section_name": "Features", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/features", "original_data": [], "data": { "title": "Win more with GCash Lucky Load", "byline": "", "body": "<div class='subtitle'><\/div><p class='article-text'>PLAY more to win more with GCash’s Lucky Load draw as it makes its grand return this 2023 with even more surprises and prizes that wait for you weekly.<\/p><p class='article-text'>GCash users from the National Capital Region (NCR), Northern and Southern Luzon, Visayas, and Mindanao can have the chance to win from up to P100,000 weekly just by playing their Lucky Load draw and matching their winning combinations.<\/p><p class='article-text'>To play the Lucky Load draw, verified users will only have to pay P50 worth of load for their mobile, broadband, or non-telecommunications services, which will be automatically converted into one ticket for the Lucky Load Promo.<\/p><p class='article-text'>In short—the more you load, the more tickets you have. And with more tickets comes more chances of winning!<\/p><p class='article-text'>To join this exciting promo, you can access your tickets in just three simple ways:<\/p><p class='article-text'>1 Click on the pop-up banner on your screen after successfully buying load<\/p><p class='article-text'>2 Check the Lucky Load notification in your GCash inbox<\/p><p class='article-text'>3 Tap the Lucky Load icon under the Enjoy section of your GCash app menu<\/p><p class='article-text'>Once on the Lucky Load dashboard, select six icons from the list of 30 in which you can submit your ticket entry afterwards. Announcement of the Lucky Load combination will be every Monday while winners of the weekly entry will be announced every Tuesday at the GCash application and the official Facebook page.<\/p><p class='article-text'>This year, a grand pot prize of P100,000 per broad region will be given out by GCash every week:<\/p><p class='article-text'>• Six matched Icons – NCR (P100,000)<\/p><p class='article-text'>• Six matched Icons – North Luzon (P100,000)<\/p><p class='article-text'>• Six matched Icons – South Luzon (P100,000)<\/p><p class='article-text'>• Six matched Icons – Visayas (P100,000)<\/p><p class='article-text'>• Six matched Icons – Mindanao (P100,000)<\/p><p class='article-text'>However, do take note that players who win with the same Lucky Load combination would split the prize pool of P100,000 equally. On the contrary, one takes it all if you are the only winner of the said regions. On cases with no winners per region, the P100,000 will be topped up onto the next draw!<\/p><p class='article-text'>Buying load and staying connected with your loved ones is now easier than ever with GCash, plus, you get to win bigger prizes just by playing. So, what are you waiting for? Top-up now via GCash and you might be the next LUCKY winner!<\/p><p class='article-text'>Download the GCash app from the App Store or Google Play today. (SPONSORED CONTENT)<\/p>", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "22-07-2023", "create_date": "2023-07-22 18:48:00", "number_of_words": "399", "number_of_chars": "2824", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2023\/07\/22\/660711.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "" }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/315319", "body": "<div class='subtitle'><\/div><p class='article-text'>PLAY more to win more with GCash’s Lucky Load draw as it makes its grand return this 2023 with even more surprises and prizes that wait for you weekly.<\/p><p class='article-text'>GCash users from the National Capital Region (NCR), Northern and Southern Luzon, Visayas, and Mindanao can have the chance to win from up to P100,000 weekly just by playing their Lucky Load draw and matching their winning combinations.<\/p><p class='article-text'>To play the Lucky Load draw, verified users will only have to pay P50 worth of load for their mobile, broadband, or non-telecommunications services, which will be automatically converted into one ticket for the Lucky Load Promo.<\/p><p class='article-text'>In short—the more you load, the more tickets you have. And with more tickets comes more chances of winning!<\/p><p class='article-text'>To join this exciting promo, you can access your tickets in just three simple ways:<\/p><p class='article-text'>1 Click on the pop-up banner on your screen after successfully buying load<\/p><p class='article-text'>2 Check the Lucky Load notification in your GCash inbox<\/p><p class='article-text'>3 Tap the Lucky Load icon under the Enjoy section of your GCash app menu<\/p><p class='article-text'>Once on the Lucky Load dashboard, select six icons from the list of 30 in which you can submit your ticket entry afterwards. Announcement of the Lucky Load combination will be every Monday while winners of the weekly entry will be announced every Tuesday at the GCash application and the official Facebook page.<\/p><p class='article-text'>This year, a grand pot prize of P100,000 per broad region will be given out by GCash every week:<\/p><p class='article-text'>• Six matched Icons – NCR (P100,000)<\/p><p class='article-text'>• Six matched Icons – North Luzon (P100,000)<\/p><p class='article-text'>• Six matched Icons – South Luzon (P100,000)<\/p><p class='article-text'>• Six matched Icons – Visayas (P100,000)<\/p><p class='article-text'>• Six matched Icons – Mindanao (P100,000)<\/p><p class='article-text'>However, do take note that players who win with the same Lucky Load combination would split the prize pool of P100,000 equally. On the contrary, one takes it all if you are the only winner of the said regions. On cases with no winners per region, the P100,000 will be topped up onto the next draw!<\/p><p class='article-text'>Buying load and staying connected with your loved ones is now easier than ever with GCash, plus, you get to win bigger prizes just by playing. So, what are you waiting for? Top-up now via GCash and you might be the next LUCKY winner!<\/p><p class='article-text'>Download the GCash app from the App Store or Google Play today. (SPONSORED CONTENT)<\/p>" }, { "id": "315962", "title": "sleight of hand", "subtitle": "Magic", "byline": "Rawad holden", "section_name": "Features", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/features", "original_data": [], "data": { "title": "sleight of hand", "byline": "Rawad holden", "body": "<div class='subtitle'>Magic<\/div><p class='article-text'>\"Sleight of hand\" refers to the manual dexterity and skillful tricks magicians and illusionists use to manipulate objects such as cards, coins, and small, often in a way that the movements are unnoticeable to the audience. This skill is vital for performing magic tricks and illusions that appear impossible or supernatural. It involves quick, precise movements that deceive the observer, redirecting their focus or misdirecting their attention to create the illusion of something happening that isn't.<\/p><p class='article-text'>Magicians spend years perfecting their sleight hand techniques to perform their tricks smoothly and without detection. The skill is not only about speed but also about timing, precision, and the ability to distract and misdirect the audience's attention while performing the critical move. Sleight of hand is a fundamental aspect of close-up magic, card magic, and many street magic performances.<\/p>", "array_of_headers": [], "static_related_article": 0 }, "author_name": "Rawad holden", "author_url": "https:\/\/layoutnews-website.layoutworkflows.com\/author\/176", "issue_date": "18-03-2024", "create_date": "2024-03-18 10:47:00", "number_of_words": "136", "number_of_chars": "966", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2024\/06\/10\/662104.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "sorcerer, magician, witchcraft" }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/315962", "body": "<div class='subtitle'>Magic<\/div><p class='article-text'>\"Sleight of hand\" refers to the manual dexterity and skillful tricks magicians and illusionists use to manipulate objects such as cards, coins, and small, often in a way that the movements are unnoticeable to the audience. This skill is vital for performing magic tricks and illusions that appear impossible or supernatural. It involves quick, precise movements that deceive the observer, redirecting their focus or misdirecting their attention to create the illusion of something happening that isn't.<\/p><p class='article-text'>Magicians spend years perfecting their sleight hand techniques to perform their tricks smoothly and without detection. The skill is not only about speed but also about timing, precision, and the ability to distract and misdirect the audience's attention while performing the critical move. Sleight of hand is a fundamental aspect of close-up magic, card magic, and many street magic performances.<\/p>" }], "widget": { "id": "3142", "title": "Features", "url": "https:\/\/layoutnews-website.layoutworkflows.com\/?pageId=339&publicationId=26&redirect" } } }, "3147": { "id": "3147", "type": "articles_filter", "name": "Lifestyle", "col": "1", "row": "19", "page_id": "334", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "articles_filter", "row": "13", "name": "Lifestyle", "type": "3", "height": "3", "width": "12", "builder_component_template": "209", "widget_style": "-- select_one --", "number_of_articles": "7", "titleRadio": "1", "article_field_type_search": "all", "art_body_search": "exact", "text_content_exclude_search": "exact", "art_sec": ["48"], "selected_sections": "48", "linecode": "110", "pub_id": "26", "showField": "1" }, "data": { "items": [{ "id": "271492", "title": "Shah Rukh Khan shares first look of Aishwaryaa Dhanush's next film", "subtitle": "", "byline": "PTI", "section_name": "Lifestyle", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/lifestyle", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 12:31:00", "number_of_words": "150", "number_of_chars": "886", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/1\/574098.gif", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Superstar Shah Rukh Khan shared the first look of filmmaker Aishwaryaa Rajinikanth Dhanush\\'s next Tamil directorial." }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271492", "body": "" }, { "id": "271498", "title": "Aamir Khan's 'Dangal' collects Rs 216 crores at the box office", "subtitle": "", "byline": "PTI", "section_name": "Lifestyle", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/lifestyle", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 12:37:00", "number_of_words": "236", "number_of_chars": "1242", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/1\/574101.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Superstar Aamir Khan\\'s latest \\\"Dangal\\\" is being lapped up by the audience." }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271498", "body": "" }, { "id": "271808", "title": "Do-it-yourself: How to change a flat tyre", "subtitle": "", "byline": "Nishad Padiyarath", "section_name": "Lifestyle", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/lifestyle", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 19:06:00", "number_of_words": "455", "number_of_chars": "2438", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/1\/574792.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Remember to check pressure every month and before long trips or carrying extra load." }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271808", "body": "" }, { "id": "271818", "title": "Oman motoring: Lincoln MKX is a legacy of luxury", "subtitle": "", "byline": "Felicia Campbell", "section_name": "Lifestyle", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/lifestyle", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "01-01-2017", "create_date": "2017-01-01 19:14:00", "number_of_words": "1263", "number_of_chars": "7249", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/1\/574835.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "The new Lincoln MKX." }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/271818", "body": "" }, { "id": "272044", "title": "Bollywood star Akshay Kumar shares glimpses of his upcoming projects", "subtitle": "", "byline": "PTI", "section_name": "Lifestyle", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/lifestyle", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "02-01-2017", "create_date": "2017-01-02 13:36:00", "number_of_words": "184", "number_of_chars": "1064", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/2\/575289.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Akshay Kumar is going to have a packed 2017 with four movies. - File photo" }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/272044", "body": "" }, { "id": "272243", "title": "Shah Rukh releases first 'Raees' poster featuring Mahira Khan", "subtitle": "", "byline": "", "section_name": "Lifestyle", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/lifestyle", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "02-01-2017", "create_date": "2017-01-02 17:14:00", "number_of_words": "165", "number_of_chars": "953", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/2\/575775.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "C1IeGoeUsAAcRhW" }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/272243", "body": "" }, { "id": "272284", "title": "One ingredient five ways: Bok choy", "subtitle": "", "byline": "Times News Service", "section_name": "Lifestyle", "section_url": "https:\/\/layoutnews-website.layoutworkflows.com\/section\/lifestyle", "original_data": [], "data": { "title": "", "byline": "", "body": "", "array_of_headers": [], "static_related_article": 0 }, "author_name": null, "author_url": null, "issue_date": "02-01-2017", "create_date": "2017-01-02 18:49:00", "number_of_words": "467", "number_of_chars": "2496", "language": "en", "image": { "full": "https:\/\/latest-np.layoutworkflows.com\/backup\/files\/images\/2017\/01\/2\/575864.jpg", "thumbs": [], "default": "https:\/\/latest-np.layoutworkflows.com\/app\/themes\/Gray\/images\/designer\/default_img.png", "caption": "Use bok choy in your everyday cooking." }, "link": "https:\/\/layoutnews-website.layoutworkflows.com\/article\/272284", "body": "" }], "widget": { "id": "3147", "title": "Lifestyle", "url": null } } }, "3150": { "id": "3150", "type": "static_articles", "name": "Widget 8", "col": "1", "row": "11", "page_id": "334", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "static_articles", "row": "3", "name": "Widget 8", "type": "4", "height": "3", "width": "12", "builder_component_template": "93", "widget_style": "-- select_one --", "number_of_articles": "4", "titleRadio": "1", "linecode": "115", "pub_id": "26", "showField": "1" }, "data": { "items": null, "widget": { "id": "3150", "title": "Widget 8", "url": null } } }, "3160": { "id": "3160", "type": "free_dynamic_html_text", "name": "Widget 9", "col": "1", "row": "8", "page_id": "334", "parent_widget_id": "0", "cms_widget_id": "0", "style": "-- select_one --", "is_deleted": "0", "options": { "widget_type": "free_dynamic_html_text", "row": "21", "name": "Widget 9", "type": "22", "height": "3", "width": "12", "builder_component_template": "31", "widget_style": "-- select_one --", "titleRadio": "1", "selected_wysiwyg_text": "&lt;html&gt;", "wysiwyg_text": "&lt;html&gt;", "linecode": "205", "pub_id": "26", "showField": "1" }, "data": { "item": { "html": "<html>" }, "widget": { "id": "3160", "title": "Widget 9", "url": null } } } },
+        GLOBALS: { "fallbackImageUrl": "https:\/\/latest-np.layoutworkflows.com\/backup\/page_builder\/26\/Shared\/files\/GENERAL_STYLES_FALLBACK_IMAGE_FILE.jpeg?t=1729415405" },
+        developerExtrasEnabled: true,
+        developerExtras: { "visibleWidgetControls": [] },
+      },
+      methods: {
+        getWidgetData(id) {
+          const result = this.WIDGETS_DATA[id] ? [this.WIDGETS_DATA[id].data] : {};
+
+          return result;
+        },
+
+        showWidgetControls(widgetId) {
+          //if (window.parent != window && this.developerExtrasEnabled) {
+            this.developerExtras.visibleWidgetControls.push(widgetId);
+         // }
+        },
+
+        removeWidgetControls(widgetId) {
+          // if (window.parent != window) {
+            this.developerExtras.visibleWidgetControls = this.developerExtras.visibleWidgetControls.filter((item) => item != widgetId);
+          // }
+        },
+
+        widgetControlsAction(action, data) {
+          window.parent.postMessage({ isPBVAction: true, message: 'API:' + action, ...data }, '*');
+        },
+
+        // helpers
+        setFallbackImageSrc(event) {
+          if (this.GLOBALS.fallbackImageUrl) {
+            event.target.src = this.GLOBALS.fallbackImageUrl;
+          }
+
+          event.target.classList.add("fallback-image");
+        },
+
+        isActiveUrl(path) {
+          const currentPath = window.location.origin + window.location.pathname;
+
+          return currentPath == path;
+        },
+      }
+    });
+
+    window.addEventListener("message", (event) => {
+      if (event.data && event.data.isPBVAction == true) {
+        if (event.data.message == "API:enableDeveloperExtras") {
+          app.developerExtrasEnabled = true;
+        }
+      }
+    });
+  </script>
+
+
+  <!-- Commons: HTML_FOOTER: -->
+  <script>
+
+  </script>
+
+  <!-- Commons: JAVASCRIPT: -->
+
+  <script>
+
+    // JavaScript to handle the sticky menu on scroll
+    window.addEventListener('scroll', function () {
+      const navbar = document.getElementById('forSticky');
+      if (window.scrollY > navbar.offsetTop) {
+        navbar.classList.add('sticky');
+      } else {
+        navbar.classList.remove('sticky');
+      }
+    });
+
+    if (document.getElementById('search-icon')) {
+      document.getElementById('search-icon').addEventListener('click', function () {
+        var searchContainer = document.querySelector('.search-container');
+        var collapsibleMenu = document.getElementById('navbarSupportedContent');
+        if (searchContainer.style.display === "none" || searchContainer.style.display === "") {
+          searchContainer.style.display = "block";
+          searchContainer.classList.add("active");
+          if (collapsibleMenu.classList.contains('show')) {
+            collapsibleMenu.classList.remove("show");
+          }
+        } else {
+          searchContainer.style.display = "none";
+          searchContainer.classList.remove("active");
+        }
+      });
+    }
+
+
+    $('.owl-carousel-one').owlCarousel({
+      items: 1,
+      loop: true,
+      margin: 0,
+      dots: true,
+      nav: true,
+      dotClass: 'owl-page',
+      dotsClass: 'owl-pagination',
+      rtl: false,
+      lazyLoad: true,
+      autoplay: true,
+      autoplayHoverPause: true,
+      autoplayTimeout: 5000,
+      navText: [
+        "<i class='fa-solid fa-angle-left'></i>",
+        "<i class='fa-solid fa-angle-right'></i>",
+      ],
+      responsive: {
+        1200: {
+          items: 1
+        },
+        992: {
+          items: 1
+        },
+        768: {
+          items: 1
+        },
+        0: {
+          items: 1
+        }
+      }
+    });
+
+
+    $('.owl-carousel-four').owlCarousel({
+      items: 4,
+      loop: true,
+      margin: 20,
+      dots: true,
+      nav: true,
+      dotClass: 'owl-page',
+      dotsClass: 'owl-pagination',
+      rtl: false,
+      lazyLoad: true,
+      autoplay: true,
+      autoplayHoverPause: true,
+      autoplayTimeout: 5000,
+      navText: [
+        "<i class='fa-solid fa-angle-left'></i>",
+        "<i class='fa-solid fa-angle-right'></i>",
+      ],
+      responsive: {
+        1200: {
+          items: 4
+        },
+        992: {
+          items: 3
+        },
+        768: {
+          items: 2
+        },
+        0: {
+          items: 1
+        }
+      }
+    });
+
+
+    $('.owl-carousel-single').owlCarousel({
+      items: 1,
+      loop: true,
+      margin: 0,
+      dots: false,
+      nav: true,
+      dotClass: 'owl-page',
+      dotsClass: 'owl-pagination',
+      rtl: false,
+      lazyLoad: true,
+      autoplay: true,
+      autoplayHoverPause: true,
+      autoplayTimeout: 5000,
+      navText: [
+        "<i class='fa-solid fa-angle-left'></i>",
+        "<i class='fa-solid fa-angle-right'></i>",
+      ],
+      responsive: {
+        1200: {
+          items: 1
+        },
+        992: {
+          items: 1
+        },
+        768: {
+          items: 1
+        },
+        0: {
+          items: 1
+        }
+      }
+    });
+
+
+    $('.owl-carousel-one-with-info').owlCarousel({
+      items: 1,
+      loop: true,
+      margin: 0,
+      dots: true,
+      nav: true,
+      dotClass: 'owl-page',
+      dotsClass: 'owl-pagination',
+      rtl: false,
+      lazyLoad: true,
+      autoplay: true,
+      autoplayHoverPause: true,
+      autoplayTimeout: 5000,
+      navText: [
+        "<i class='fa-solid fa-angle-left'></i>",
+        "<i class='fa-solid fa-angle-right'></i>",
+      ],
+      responsive: {
+        1200: {
+          items: 1
+        },
+        992: {
+          items: 1
+        },
+        768: {
+          items: 1
+        },
+        0: {
+          items: 1
+        }
+      }
+    });
+
+    $('.owl-carousel-four-img').owlCarousel({
+      items: 4,
+      loop: true,
+      margin: 20,
+      dots: false,
+      nav: true,
+      dotClass: 'owl-page',
+      dotsClass: 'owl-pagination',
+      rtl: false,
+      lazyLoad: true,
+      autoplay: true,
+      autoplayHoverPause: true,
+      autoplayTimeout: 5000,
+      navText: [
+        "<i class='fa-solid fa-angle-left'></i>",
+        "<i class='fa-solid fa-angle-right'></i>",
+      ],
+      responsive: {
+        1200: {
+          items: 4
+        },
+        992: {
+          items: 3
+        },
+        768: {
+          items: 2
+        },
+        0: {
+          items: 1
+        }
+      }
+    });
+
+
+    $('.owl-carousel-five').owlCarousel({
+      items: 4,
+      loop: true,
+      margin: 20,
+      dots: false,
+      nav: true,
+      dotClass: 'owl-page',
+      dotsClass: 'owl-pagination',
+      rtl: false,
+      lazyLoad: true,
+      autoplay: true,
+      autoplayHoverPause: true,
+      autoplayTimeout: 5000,
+      navText: [
+        "<i class='fa-solid fa-angle-left'></i>",
+        "<i class='fa-solid fa-angle-right'></i>",
+      ],
+      responsive: {
+        1200: {
+          items: 4
+        },
+        992: {
+          items: 3
+        },
+        768: {
+          items: 2
+        },
+        0: {
+          items: 1
+        }
+      }
+    });
+  </script>
+</body>
+
+</html>

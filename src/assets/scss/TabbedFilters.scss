@@ -1,0 +1,56 @@
+@use 'assets/scss/Palette.scss';
+.MuiTouchRipple-root {
+  display: none !important;
+}
+.tabsPanel {
+  font-size: 14px;
+  border-bottom: 1px solid Palette.palette(neutral, 200);
+  .MuiTab-root {
+    text-transform: none;
+  }
+  .MuiChip-root {
+    background-color: Palette.palette(neutral, 50);
+    color: Palette.palette(neutral, 800);
+  }
+  .Mui-selected {
+    .MuiChip-root {
+      background-color: Palette.palette(primary, 700);
+      color: Palette.palette(white);
+    }
+  }
+}
+.innerSearch {
+  .MuiFormControl-root {
+    background-color: Palette.palette(white);
+  }
+}
+.modalFooter {
+  text-align: right;
+  padding-top: Palette.base-spacing(4);
+  button {
+    margin-left: Palette.base-spacing(6);
+  }
+}
+
+.viewsIcons {
+  button {
+    // padding: Palette.base-spacing(2);
+    border-color: Palette.palette(neutral, 200);
+    background-color: Palette.palette(neutral, 50);
+    margin-left: 0 !important;
+  }
+}
+.drawerMain {
+  max-width: Palette.base-spacing(100);
+}
+.dynamicFormInput_select,
+.dynamicFormInput_date {
+  legend {
+    display: none;
+  }
+  .MuiFormControl-root {
+    label {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,77 @@
+name: Case Sensitivity Check
+
+on:
+  pull_request:
+    branches: [ main, develop ]
+  push:
+    branches: [ main, develop ]
+
+jobs:
+  case-sensitivity-check:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+      
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '18'
+        cache: 'npm'
+        
+    - name: Install dependencies
+      run: npm ci
+      
+    - name: Run ESLint with import checks
+      run: npm run lint
+      
+    - name: Check for case sensitivity issues
+      run: |
+        echo "Checking for potential case sensitivity issues..."
+        
+        # Check for duplicate filenames with different cases
+        find src -type f -name "*.js" -o -name "*.jsx" | \
+        while read file; do
+          basename=$(basename "$file")
+          dirname=$(dirname "$file")
+          # Check if there are files with same name but different case
+          find "$dirname" -maxdepth 1 -type f -iname "$basename" | \
+          sort | uniq -i | wc -l | \
+          while read count; do
+            if [ "$count" -gt 1 ]; then
+              echo "WARNING: Potential case sensitivity issue in $dirname with file $basename"
+              find "$dirname" -maxdepth 1 -type f -iname "$basename"
+            fi
+          done
+        done
+        
+        # Check for imports that might have case issues
+        echo "Checking import statements for potential case issues..."
+        grep -r "import.*from.*['\"]\..*['\"]" src/ --include="*.js" --include="*.jsx" | \
+        while IFS=: read -r file line; do
+          # Extract the import path
+          import_path=$(echo "$line" | sed -n "s/.*from.*['\"]\\(\\.[^'\"]*\\)['\"].*/\\1/p")
+          if [ -n "$import_path" ]; then
+            # Convert relative path to absolute
+            dir=$(dirname "$file")
+            if [ "$import_path" != "${import_path#./}" ]; then
+              # Remove ./ prefix
+              import_path="${import_path#./}"
+              full_path="$dir/$import_path"
+            elif [ "$import_path" != "${import_path#../}" ]; then
+              # Handle ../ prefix
+              full_path=$(realpath "$dir/$import_path" 2>/dev/null || echo "$dir/$import_path")
+            else
+              full_path="$dir/$import_path"
+            fi
+            
+            # Check if file exists with exact case
+            if [ ! -f "$full_path" ] && [ ! -f "$full_path.js" ] && [ ! -f "$full_path.jsx" ] && [ ! -f "$full_path/index.js" ] && [ ! -f "$full_path/index.jsx" ]; then
+              echo "WARNING: Import path case mismatch in $file: $import_path"
+            fi
+          fi
+        done
+        
+    - name: Build project to catch case issues
+      run: npm run build 

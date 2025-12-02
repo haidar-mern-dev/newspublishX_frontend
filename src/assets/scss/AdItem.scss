@@ -1,0 +1,171 @@
+@use 'assets/scss/Palette.scss';
+.pagesItems {
+  .bActions {
+    &.MuiCardActions-spacing {
+      padding: Palette.base-spacing(0);
+    }
+    button.MuiButtonBase-root {
+      // padding: Palette.base-spacing(2) Palette.base-spacing(3);
+      min-width: initial;
+      margin-right: Palette.base-spacing(2);
+      margin-left: 0;
+      font-size: 0.875rem;
+    }
+    .br {
+      button.MuiButtonBase-root {
+        margin-right: 0;
+        margin-left: Palette.base-spacing(6);
+      }
+    }
+    button.noPad {
+      padding: Palette.base-spacing(2) 0;
+    }
+  }
+  .pageLastSide {
+    display: flex;
+    justify-content: flex-end;
+    flex-grow: 1;
+    align-items: center;
+    align-self: flex-start;
+  }
+  .pageInfo {
+    width: 100%;
+    color: Palette.palette(neutral, 800);
+    display: flex;
+    .MuiTypography-body2 {
+      font-weight: bold;
+      font-size: 1rem;
+      display: flex;
+      flex-direction: row;
+      margin-bottom: Palette.base-spacing(3);
+      align-items: center;
+      &:last-child {
+        margin-bottom: 0;
+      }
+      span {
+        margin-right: Palette.base-spacing(2);
+        font-weight: normal;
+      }
+    }
+  }
+  .pageInfoHead {
+    display: flex;
+    align-items: center;
+  }
+  &.gridPages {
+    width: calc(100%/4);    
+    .pageInfo {
+      .MuiTypography-root {
+        span:not(.MuiChip-label) {
+          display: none;
+        }
+        .MuiChip-root {
+          width: 100%;
+          margin-bottom: Palette.base-spacing(4);
+          span.MuiChip-label {
+            margin-right: 0;
+          }
+        }
+      }
+    }
+    .MuiCardContent-root {
+      .internalPageItem {
+        .pageImage {
+          width: 100%;
+          margin-bottom: Palette.base-spacing(4);
+          img {
+            max-width: 100%;
+            width: 100%;
+            display: block;
+          }
+        }
+      }
+    }
+  }
+  &.listPages {
+    width: calc(100%/1);    
+    >div {
+      box-shadow: none;
+      border-radius: 8px;
+      border: 1px solid Palette.palette(neutral, 200);
+    }
+    .pageInfoMain {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .pageInfo {
+      > div {
+        width: Palette.base-spacing(60);
+        margin-right: Palette.base-spacing(4);
+      }
+    }
+    .pageImage {
+      margin-right: Palette.base-spacing(4);
+      height: 230px;
+      width: 290px;
+      border-radius: 8px;
+      background-color: Palette.palette(neutral, 600);
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+    }
+  }
+  .MuiCardContent-root {
+    padding: 0;
+    &:last-child {
+      padding-bottom: 0;
+    }
+    .internalPageItem {
+      padding: Palette.base-spacing(2);
+      display: flex;
+      align-items: stretch;
+    }
+  }
+}
+.status-for_proofing {
+  background-color: Palette.palette(for_proofing, 'background') !important;
+  color: Palette.palette(for_proofing, 'color') !important;
+  border-color: Palette.palette(for_proofing, 'border') !important;
+}
+.status-for_final_page_making {
+  background-color: Palette.palette(
+    for_final_page_making,
+    'background'
+  ) !important;
+  color: Palette.palette(for_final_page_making, 'color') !important;
+  border-color: Palette.palette(for_final_page_making, 'border') !important;
+}
+.status-for_editing {
+  background-color: Palette.palette(for_editing, 'background') !important;
+  color: Palette.palette(for_editing, 'color') !important;
+  border-color: Palette.palette(for_editing, 'border') !important;
+}
+
+
+@media(max-width: 1199px) {
+  .pagesItems {
+    &.gridPages {
+      width: calc(100%/3);
+    }
+  }
+}
+
+@media(max-width: 991px) {
+  .pagesItems {
+    &.gridPages {
+      width: calc(100%/2);
+    }
+  }
+}
+
+@media(max-width: 649px) {
+  .pagesItems {
+    &.gridPages {
+      width: calc(100%/1);
+    }
+  }
+}

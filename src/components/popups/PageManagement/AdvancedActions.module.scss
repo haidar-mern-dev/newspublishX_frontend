@@ -1,0 +1,39 @@
+@use '../../../assets/scss/custom-variables' as vars;
+
+.stepWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-top: 32px;
+}
+.stepWrapperWithList {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 32px 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid vars.$natural-200;
+}
+
+.sectionCard {
+  padding: 12px;
+  border: 1px solid vars.$natural-200;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sectionWrapper {
+  & > div {
+    padding: 32px 0;
+    border-bottom: 1px solid vars.$natural-200;
+    &:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    &:first-child {
+      padding-top: 0;
+    }
+  }
+}

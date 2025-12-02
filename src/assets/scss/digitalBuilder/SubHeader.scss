@@ -1,0 +1,49 @@
+@use 'assets/scss/Palette.scss'; // Import the palette SCSS file
+
+.sub-header {
+  border-radius: Palette.base-spacing(2);
+  width: 100%;
+  .MuiGrid-container {
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    .MuiGrid-root {
+      align-items: center;
+      display: flex;
+    }
+  }
+  .sub-header-form {
+    border: 1px solid Palette.palette(neutral, 200);
+    border-radius: Palette.base-spacing(1);
+    display: flex;
+    white-space: nowrap;
+    align-items: center;
+    background-color: Palette.palette(primary, 100);
+  }
+  .menu-label {
+    font-weight: 500;
+    color: Palette.palette(text, secondary);
+    padding-right: Palette.base-spacing(4);
+    padding-left: Palette.base-spacing(2);
+  }
+
+  .menu-text-field {
+    .MuiOutlinedInput-root {
+      background-color: Palette.palette(primary, 50);
+
+      & fieldset {
+        border: none;
+      }
+    }
+  }
+
+  .add-menu-button-container {
+    display: flex;
+    justify-content: flex-end;
+    flex-grow: 1;
+  }
+}
+.small-padded-bold-button.MuiButtonBase-root {
+  padding: Palette.base-spacing(2) Palette.base-spacing(3);
+  font-weight: 600;
+}

@@ -1,0 +1,12 @@
+@use '../../../assets/scss/custom-variables' as vars;
+
+.formWrap {
+  padding: 32px;
+  border-radius: 8px;
+  width: 100%;
+  background-color: vars.$white;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  height: 60vh;
+}

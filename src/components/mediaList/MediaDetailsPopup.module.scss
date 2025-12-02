@@ -1,0 +1,56 @@
+@use '../../assets/scss/custom-variables' as vars;
+
+.loaderWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+}
+.popupMediaCardHead {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.popupMediaImage {
+  display: flex;
+  gap: 12px;
+  padding: 4px;
+  border-radius: 9px;
+  border: 1px solid vars.$natural-200;
+}
+.popupMediaImageInner {
+  border: 1px solid vars.$natural-200;
+  background-color: vars.$natural-500;
+  border-radius: 9px;
+  max-height: 250px;
+  position: relative;
+  width: 225px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+  }
+  
+  button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background-color: vars.$white;
+    padding: 4px;
+    z-index: 1;
+  }
+}
+
+.popupMediaInfoContent {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 225px);
+  padding: 8px;
+  gap: 16px;
+}

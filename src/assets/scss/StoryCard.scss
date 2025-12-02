@@ -1,0 +1,122 @@
+@use 'assets/scss/Palette.scss';
+@use 'assets/scss/MediaQuery.scss';
+.storyCard {
+  box-shadow: initial !important;
+  .MuiCardContent-root {
+    padding: Palette.base-spacing(6);
+  }
+  .title {
+    font-weight: bold;
+  }
+  .category {
+    color: Palette.palette(neutral, 600);
+  }
+  .content {
+    color: Palette.palette(neutral, 700);
+    a {
+      color: Palette.palette(primary, 700);
+    }
+  }
+  .briefDesc {
+    color: Palette.palette(text, hint);
+    font-size: Palette.base-spacing(3.5);
+    div {
+      margin-right: Palette.base-spacing(4);
+      svg {
+        margin-right: Palette.base-spacing(1);
+      }
+    }
+    @include MediaQuery.respond-to(sm) {
+      flex-wrap: wrap;
+      .fullOnMobile {
+        flex-basis: 100%;
+        width: 100%;
+        left: 0;
+        position: initial;
+        top: 0;
+        height: initial;
+        header.MuiAppBar-root {
+          display: none;
+        }
+      }
+    }
+  }
+  .bActions {
+    &.MuiCardActions-spacing {
+      padding: Palette.base-spacing(0);
+    }
+    button.MuiButtonBase-root,
+    a.MuiButtonBase-root {
+      padding: Palette.base-spacing(2) Palette.base-spacing(3);
+      min-width: initial;
+      margin-right: Palette.base-spacing(3);
+      margin-left: 0;
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+    .br {
+      button.MuiButtonBase-root {
+        margin-right: 0;
+        margin-left: Palette.base-spacing(6);
+      }
+    }
+    button.noPad {
+      padding: Palette.base-spacing(2) 0;
+    }
+    @include MediaQuery.respond-to(sm) {
+      flex-direction: column;
+      align-items: flex-start;
+      .br {
+        margin-left: 0;
+        margin-top: Palette.base-spacing(4);
+      }
+    }
+  }
+  .socialSharing {
+    font-size: 0.875rem;
+    background-color: Palette.palette(neutral, 50);
+    padding: Palette.base-spacing(2) Palette.base-spacing(6);
+    strong {
+      font-weight: 600;
+    }
+  }
+  .socialSharingStack {
+    div {
+      margin-right: Palette.base-spacing(4);
+      margin-left: 0;
+      svg {
+        padding-right: Palette.base-spacing(4);
+        width: Palette.base-spacing(12);
+      }
+    }
+  }
+  .noteMain {
+    margin-top: Palette.base-spacing(2);
+    svg {
+      color: Palette.palette(primary, 700);
+    }
+  }
+}
+.storiesList.minimal {
+  .MuiCardContent-root {
+    display: flex;
+    align-items: center;
+  }
+  .MuiGrid-root {
+    .storyCard {
+      border-radius: 0;
+      .MuiCardContent-root {
+        padding: Palette.base-spacing(2) Palette.base-spacing(4);
+        .MuiTypography-body2 {
+          margin-bottom: 0;
+        }
+      }
+    }
+    &:nth-child(odd) {
+      .storyCard {
+        background-color: Palette.palette(neutral, 50);
+      }
+    }
+  }
+}

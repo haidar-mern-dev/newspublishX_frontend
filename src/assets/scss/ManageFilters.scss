@@ -1,0 +1,32 @@
+@use 'assets/scss/Palette.scss';
+.manageFilters {
+  display: flex;
+  flex-direction: row;
+  gap: Palette.base-spacing(4);
+  > div {
+    flex: 1;
+  }
+  h3 {
+    font-size: base-spaceing(4);
+    margin-bottom: Palette.base-spacing(2);
+  }
+  .manageFiltersList {
+    background-color: Palette.palette(neutral, 50);
+    border: 1px solid Palette.palette(neutral, 200);
+    border-radius: Palette.base-spacing(1);
+    padding: 0;
+    margin-bottom: Palette.base-spacing(8);
+    .MuiListItem-root {
+      padding: Palette.base-spacing(2) Palette.base-spacing(4);
+      border-bottom: 1px solid Palette.palette(neutral, 200);
+      font-size: Palette.base-spacing(4);
+      line-height: 1.5;
+      &:last-child {
+        border-bottom: 0 none;
+      }
+      .removeIcon {
+        color: Palette.palette(error, 500);
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Filters",
+  "sections": [
+    {
+      "title": "Filters",
+      "fields": [
+        {
+          "id": 1,
+          "type": "date",
+          "name": "from",
+          "label": "From",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {},
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "From"
+        },
+        {
+          "id": 1,
+          "type": "date",
+          "name": "to",
+          "label": "To",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {},
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "To"
+        },
+        {
+          "id": 3,
+          "type": "select",
+          "name": "name",
+          "label": "Name",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "Name"
+        },
+        {
+          "id": 4,
+          "type": "select",
+          "name": "type",
+          "label": "Type",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "Text",
+                "value": 1
+              },
+              {
+                "label": "Image",
+                "value": 2
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        }
+      ]
+    }
+  ]
+}

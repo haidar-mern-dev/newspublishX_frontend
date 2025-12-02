@@ -1,0 +1,73 @@
+@use '../../assets/scss/custom-variables' as vars;
+
+.storyImagesModal {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.storyImagesModalGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.twoLineText{
+  overflow: hidden;
+text-overflow: ellipsis;
+display: -webkit-box;
+-webkit-line-clamp: 2;
+-webkit-box-orient: vertical;
+}
+
+.storyImagesModalGridItem {
+  width: 100%;
+  background-color: vars.$natural-50;
+  border: 1px solid vars.$natural-200;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.storyImagesModalGridItemImage {
+  position: relative;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: vars.$natural-600;
+  border-radius: 4px;
+  overflow: hidden;
+  
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 4px;
+    margin: 0;
+    padding: 4px;
+  }
+}
+
+.zoomBtn {
+  position: absolute !important;
+  top: 4px;
+  right: 4px;
+  background-color: vars.$white;
+}
+
+.itemImageInfo {
+  display: flex;
+  justify-content: space-between;
+  gap: 2;
+  padding: 4px 0;
+  border-bottom: 1px solid vars.$natural-200;
+  &:nth-last-child(1) {
+    border-bottom: none;
+  }
+}
+.itemImageInfoText {
+  color: vars.$natural-600;
+  width: 50%;
+}

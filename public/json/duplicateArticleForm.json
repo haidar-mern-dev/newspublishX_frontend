@@ -1,0 +1,117 @@
+{
+  "title": "Edit Metafield",
+  "sections": [
+    {
+      "id": "add_link",
+      "title": "",
+      "fields": [
+        {
+          "id": 1,
+          "type": "select",
+          "name": "channel_id",
+          "label": "Publication",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "is_dynamic": true,
+            "api_url": "https://np-api.newspublish.org/api/channels/allowed_channels",
+            "option_value": "PUB_ID",
+            "option_label": "PUB_NAME",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "options": [],
+            "fetched": false,
+            "multiple": false
+          },
+          "value": [],
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 2,
+          "type": "select",
+          "name": "section_id",
+          "label": "Section",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "is_dynamic": true,
+            "api_url": "https://np-api.newspublish.org/api/sections/allowed_sections",
+            "option_value": "SEC_ID",
+            "option_label": "SEC_NAME",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "depends_on": "channel_id",
+            "options": [],
+            "fetched": false
+          },
+          "value": 0,
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 3,
+          "type": "checkbox",
+          "name": "apply_original_article_section",
+          "label": "Apply Original Article Section",
+          "value": false,
+          "gridSize": 12
+        },
+        {
+          "id": 4,
+          "type": "checkbox",
+          "name": "duplicate_related_articles",
+          "label": "Duplicate Related Articles",
+          "value": false,
+          "gridSize": 12
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "type": "reset",
+      "label": "Close",
+      "variant": "outlined",
+      "color": "secondary",
+      "size": "large",
+      "function_name": "handleCancel",
+      "gridSize": 4
+    },
+    {
+      "id": 2,
+      "type": "button",
+      "label": "Discard Changes",
+      "variant": "contained",
+      "color": "error",
+      "size": "large",
+      "function_name": "handleDiscardChanges",
+      "gridSize": 4
+    },
+    {
+      "id": 3,
+      "type": "submit",
+      "label": "Save",
+      "variant": "contained",
+      "color": "primary",
+      "size": "large",
+      "function_name": "handleSaveClick",
+      "gridSize": 4
+    }
+  ]
+}

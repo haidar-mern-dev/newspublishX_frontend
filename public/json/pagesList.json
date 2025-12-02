@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "section": "Features",
+    "status": "For Proofing",
+    "ads": "Jean-Michel Habis",
+    "date": "15-05-2024 07:54",
+    "lastAccessed": "03:18",
+    "image": "https://placehold.co/110x140",
+    "type": "local",
+    "pagesCount": 3
+  },
+  {
+    "id": 2,
+    "section": "Features",
+    "status": "For Final Page Making",
+    "ads": "Jean-Michel Habis",
+    "date": "15-05-2024 07:54",
+    "lastAccessed": "03:18",
+    "image": "https://placehold.co/110x140",
+    "type": "local",
+    "pagesCount": 6
+  },
+  {
+    "id": 3,
+    "section": "Features",
+    "status": "For editing",
+    "ads": "Jean-Michel Habis",
+    "date": "15-05-2024 07:54",
+    "lastAccessed": "03:18",
+    "image": "https://placehold.co/110x140",
+    "type": "international",
+    "pagesCount": 1
+  }
+]

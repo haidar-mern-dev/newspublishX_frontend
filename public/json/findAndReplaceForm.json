@@ -1,0 +1,64 @@
+{
+  "title": "Edit Metafield",
+  "sections": [
+    {
+      "id": "find_and_replace",
+      "title": "",
+      "fields": [
+        {
+          "id": 1,
+          "type": "text",
+          "name": "find",
+          "label": "Find",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {},
+          "value": "",
+          "gridSize": 12
+        },
+        {
+          "id": 1,
+          "type": "text",
+          "name": "replace",
+          "label": "Replace",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "value": "",
+          "gridSize": 12
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "type": "reset",
+      "label": "Close",
+      "variant": "outlined",
+      "color": "secondary",
+      "size": "large",
+      "function_name": "handleCancel",
+      "gridSize": 4
+    },
+    {
+      "id": 3,
+      "type": "submit",
+      "label": "Find and Replace",
+      "variant": "contained",
+      "color": "primary",
+      "size": "large",
+      "function_name": "handleSaveClick",
+      "gridSize": 4
+    }
+  ]
+}

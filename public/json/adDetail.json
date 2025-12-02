@@ -1,0 +1,28 @@
+{
+  "id": 1,
+  "title": "AD reserv",
+  "number": "AD-0001",
+  "company": "Company Name",
+  "agency": "Agency Name",
+  "category": "Category",
+  "company_discount": "0%",
+  "agency_discount": "0%",
+  "language": "English",
+  "product": "",
+  "reserved_by": "",
+  "file_name": "",
+  "description": "",
+  "image": "https://placehold.co/290x230",
+  "related_tasks": [
+    {
+      "ad": 316187,
+      "adl": "Photographers Check-in",
+      "issue_date": "2024-07-31 08:00:00",
+      "publication": "Tabloid",
+      "section": "International",
+      "ad_size": "H#2123 State",
+      "color": "red",
+      "status": "Not started"
+    }
+  ]
+}

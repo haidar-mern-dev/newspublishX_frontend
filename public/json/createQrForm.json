@@ -1,0 +1,150 @@
+{
+  "title": "Edit Metafield",
+  "sections": [
+    {
+      "id": "create_qr_code",
+      "title": "",
+      "fields": [
+        {
+          "id": "view_tabs",
+          "type": "tabs",
+          "name": "view_tabs",
+          "label": "View Options",
+          "inputProps": {
+            "options": [
+              { "label": "URL", "value": "url" },
+              { "label": "Call", "value": "call" },
+              { "label": "SMS", "value": "sms" },
+              { "label": "Youtube", "value": "youtube" },
+              { "label": "Text", "value": "text" }
+            ]
+          },
+          "value": "url",
+          "gridSize": 12
+        },
+        {
+          "id": 1,
+          "type": "text",
+          "name": "text",
+          "label": "",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {},
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": "font_color",
+          "type": "color",
+          "name": "font_color",
+          "label": "Font Color",
+          "variant": "outlined",
+          "fullWidth": true,
+          "gridSize": 6,
+          "required": false,
+          "inputProps": {
+            "options": []
+          }
+        },
+        {
+          "id": "font_color",
+          "type": "color",
+          "name": "font_color",
+          "label": "Back Color",
+          "variant": "outlined",
+          "fullWidth": true,
+          "gridSize": 6,
+          "required": false,
+          "inputProps": {
+            "options": []
+          }
+        },
+        {
+          "id": "qr_size",
+          "type": "radio",
+          "name": "qr_size",
+          "label": "Size",
+          "variant": "outlined",
+          "fullWidth": true,
+          "gridSize": 12,
+          "required": false,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Small",
+                "value": "small"
+              },
+              {
+                "label": "Medium",
+                "value": "medium"
+              },
+              {
+                "label": "Large",
+                "value": "large"
+              }
+            ],
+            "additionalFieldClass": "radiosTitle"
+          },
+          "value": "small"
+        },
+        {
+          "id": "qr_ecc",
+          "type": "radio",
+          "name": "qr_ecc",
+          "label": "ECC",
+          "variant": "outlined",
+          "fullWidth": true,
+          "gridSize": 12,
+          "required": false,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Low",
+                "value": "low"
+              },
+              {
+                "label": "High",
+                "value": "high"
+              },
+              {
+                "label": "Max",
+                "value": "max"
+              }
+            ],
+            "additionalFieldClass": "radiosTitle"
+          },
+          "value": "small"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "type": "reset",
+      "label": "Close",
+      "variant": "outlined",
+      "color": "secondary",
+      "size": "large",
+      "function_name": "handleCancel",
+      "gridSize": 4,
+      "group": "leftButtonsGroup"
+    },
+    {
+      "id": 3,
+      "type": "submit",
+      "label": "Save",
+      "variant": "contained",
+      "color": "primary",
+      "size": "large",
+      "function_name": "handleSaveClick",
+      "gridSize": 4
+    }
+  ]
+}

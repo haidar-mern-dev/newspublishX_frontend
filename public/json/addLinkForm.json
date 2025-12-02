@@ -1,0 +1,57 @@
+{
+  "title": "Edit Metafield",
+  "sections": [
+    {
+      "id": "add_link",
+      "title": "",
+      "fields": [
+        {
+          "id": "website",
+          "type": "select",
+          "name": "website",
+          "label": "Website",
+          "gridSize": 3,
+          "inputProps": {
+            "options": [
+              { "label": "Select Link", "value": "" },
+              { "label": "Youtube", "value": "approved" },
+              { "label": "Vimeo", "value": "pending" }
+            ]
+          },
+          "value": ""
+        },
+        {
+          "id": "name",
+          "type": "text",
+          "name": "name",
+          "label": "Add Link",
+          "value": "",
+          "gridSize": 9
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "type": "reset",
+      "label": "Cancel",
+      "variant": "outlined",
+      "color": "secondary",
+      "size": "large",
+      "function_name": "handleCancel",
+      "gridSize": 4,
+      "group": "leftButtonsGroup"
+    },
+    {
+      "id": 3,
+      "type": "submit",
+      "label": "Add",
+      "variant": "contained",
+      "color": "primary",
+      "size": "large",
+      "function_name": "handleSaveClick",
+      "gridSize": 4
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "label": "Facebook",
+    "count": "20",
+    "order": 1,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 2,
+    "label": "Whatsapp",
+    "count": "4",
+    "order": 2,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 3,
+    "label": "Linkedin",
+    "count": "12",
+    "order": 3,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 4,
+    "label": "Twitter",
+    "count": "4",
+    "order": 4,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  },
+  {
+    "id": 5,
+    "label": "Telegram",
+    "count": "7",
+    "order": 5,
+    "type": 1,
+    "privilege": 1,
+    "dashboard_display": 1
+  }
+]

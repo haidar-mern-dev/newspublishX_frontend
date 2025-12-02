@@ -1,0 +1,106 @@
+@use 'assets/scss/Palette.scss';
+.eventsCalendar {
+  margin-top: -72px;
+  .fc-v-event {
+    background: Palette.palette(primary, 700);
+    border: none;
+    border-radius: 4px;
+    padding: 2px 16px;
+    color: Palette.palette(background, default);
+    // height: 36px;
+    font-size: 12px;
+    line-height: 16px;
+    cursor: pointer;
+  }
+  .fc-button-group {
+    background-color: Palette.palette(background, default);
+    border-radius: 4px;
+    overflow: hidden;
+    padding: 4px;
+    border: 1px solid Palette.palette(neutral, 200);
+    .fc-button {
+      text-transform: capitalize;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: -0.25px;
+      color: Palette.palette(neutral, 800);
+      background-color: Palette.palette(background, default);
+      border: none;
+      border-radius: 4px !important;
+      margin: 0 2px;
+      &.fc-prev-button, &.fc-next-button {
+        color: Palette.palette(neutral, 400);;
+      }
+      &:focus {
+        box-shadow: none !important;
+      }            
+      &.fc-button-active, &:hover {
+        background-color: Palette.palette(primary, 700);
+        color: Palette.palette(background, default);
+        border-color: Palette.palette(background, default);
+        box-shadow: none;
+      }
+      &:disabled {
+        &:hover {
+          background-color: transparent;
+          color: Palette.palette(neutral, 800);
+          opacity: 0.65;
+        }
+      }
+
+    }
+  }
+  .fc {
+    .fc-timegrid-axis-cushion {
+      font-size: 14px;
+      line-height: 20px;
+      letter-spacing: -0.25px;
+      color: Palette.palette(neutral, 600);
+    }
+  } 
+  .fc-col-header-cell-cushion, .fc-timegrid-slot-label-cushion {    
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: -0.25px;
+    color: Palette.palette(neutral, 600);
+  }
+  .fc-view-harness {
+    thead,
+    .fc-scroller tr td:first-child {
+      background-color: Palette.palette(primary, 50);
+      // background-color: red;
+      color: Palette.palette(neutral, 600);
+      th {
+        font-weight: normal;
+      }
+    }
+    background-color: Palette.palette(background, default);
+  }
+  .fc-direction-ltr .fc-timegrid-slot-label-frame {
+    text-align: center;
+  }
+  .fc-theme-standard td,
+  .fc-theme-standard th {
+    border: 1px solid Palette.palette(cornflower, 400);
+  }
+  .fc-toolbar-title{
+    font-size: 18px;
+    display: inline-block;
+    text-align: center;
+    color: Palette.palette(neutral, 600);
+  }
+  .fc-theme-standard {
+    tbody {
+      tr:nth-child(2n) {
+        td,
+        th,
+        .fc-timegrid-slot-label {
+          // border-bottom: 0 none;
+          // border-top: 0 none;
+          // background-color: blue;
+        }
+      }
+    }
+  }
+}

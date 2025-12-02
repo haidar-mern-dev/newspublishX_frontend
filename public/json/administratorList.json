@@ -1,0 +1,85 @@
+{
+  "sections": [
+    {
+      "title": "Users",
+      "items": [
+        { "id": "user-management", "name": "User Management" },
+        { "id": "bulk-users-management", "name": "Bulk Users Management" },
+        { "id": "authors-management", "name": "Authors Management" },
+        {
+          "id": "author-organisational-units",
+          "name": "Author Organisational Units"
+        },
+        {
+          "id": "roles-sections-managements",
+          "name": "Roles Sections Managements"
+        },
+        { "id": "manage-roles-sections", "name": "Manage Roles Sections" },
+        { "id": "groups-management", "name": "Groups Management" },
+        { "id": "roles-management", "name": "Roles Management" }
+      ]
+    },
+    {
+      "title": "Configuration and Settings",
+      "items": [
+        { "id": "menu-settings", "name": "Menu Settings" },
+        { "id": "config-and-lang", "name": "Config And Lang" },
+        { "id": "ad-hosts", "name": "AD Hosts" },
+        { "id": "adfs-hosts", "name": "Adfs Hosts" },
+        { "id": "system-info", "name": "System Info" },
+        { "id": "company-details", "name": "Company Details" },
+        { "id": "screens-management", "name": "Screens Management" },
+        { "id": "newspress-rules", "name": "NewsPress Rules" },
+        { "id": "issue-number-mgt", "name": "Issue Number MGT" },
+        { "id": "maintenance-mgt", "name": "Maintenance MGT" },
+        { "id": "pi-prefs", "name": "PI Prefs" },
+        { "id": "archive-delete", "name": "Archive-Delete" },
+        { "id": "manager", "name": "Manager" },
+        { "id": "synchronise-articles", "name": "Synchronise Articles" },
+        { "id": "npressxt-styles", "name": "Npressxt Styles" },
+        { "id": "dtp", "name": "Dtp" },
+        { "id": "dtp-templates", "name": "Dtp Templates" },
+        { "id": "smtp-settings", "name": "Smtp Settings" },
+        { "id": "broadcast-message", "name": "Broadcast Message" },
+        { "id": "website-menu", "name": "Website Menu" }
+      ]
+    },
+    {
+      "title": "Ads Management",
+      "items": [
+        { "id": "ad-agencies", "name": "Ad-Agencies" },
+        { "id": "ad-categories", "name": "Ad Categories" },
+        { "id": "ad-sizes", "name": "Ad Sizes" },
+        { "id": "ad-statuses", "name": "Ad Statuses" },
+        { "id": "clients", "name": "Clients" },
+        { "id": "ad-types", "name": "Ad Types" },
+        { "id": "ad-pages", "name": "Ad Pages" },
+        { "id": "ads-representative", "name": "Ads Representative" },
+        { "id": "ad-products", "name": "Ad Products" },
+        { "id": "manage-ad-fields", "name": "Manage Ad Fields" }
+      ]
+    },
+    {
+      "title": "News Module",
+      "items": [
+        { "id": "sphinx-config", "name": "Sphinx Config" },
+        { "id": "news-basket", "name": "News Basket" },
+        { "id": "news-filters", "name": "News Filters" },
+        { "id": "news-statuses", "name": "News Statuses" },
+        { "id": "news-manager", "name": "News Manager" },
+        { "id": "manage-configuration", "name": "Manage Configuration" },
+        { "id": "admin-database", "name": "Admin Database" },
+        { "id": "news-categories", "name": "News Categories" },
+        { "id": "manage-folders", "name": "Manage Folders" },
+        { "id": "list-log-files", "name": "List Log Files" },
+        { "id": "dashboard", "name": "Dashboard" },
+        {
+          "id": "manage-filter-privileges",
+          "name": "Manage Filter Privileges"
+        },
+        { "id": "news-providers", "name": "News Providers" },
+        { "id": "news-manager", "name": "News Manager" }
+      ]
+    }
+  ]
+}

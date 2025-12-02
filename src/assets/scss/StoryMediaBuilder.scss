@@ -1,0 +1,82 @@
+@use 'assets/scss/Palette.scss';
+.storyMediaBuilder {
+  .blockHeader {
+    position: absolute;
+    align-items: center;
+    margin-top: Palette.base-spacing(0);
+    h2 {
+      font-weight: bold;
+    }
+    .blockHeaderButtons {
+      button {
+        margin-right: Palette.base-spacing(6);
+        padding: Palette.base-spacing(2) Palette.base-spacing(3);
+      }
+    }
+  }
+  .MuiGrid-item.mediaRow {
+    padding: 0;
+    margin-bottom: Palette.base-spacing(6);
+    padding-bottom: Palette.base-spacing(6);
+    border-bottom: 1px solid Palette.palette(neutral, 200);
+    .mediaFigure {
+      padding: Palette.base-spacing(1);
+      border-radius: Palette.base-spacing(2);
+      border: 1px solid Palette.palette(neutral, 200);
+      position: relative;
+      p {
+        font-size: 0.75rem;
+      }
+      img {
+        border-radius: Palette.base-spacing(2);
+        max-height: 350px;
+        margin-bottom: Palette.base-spacing(1);
+        width: 100%;
+        display: block;
+      }
+    }
+    .MuiCardContent-root {
+      margin: 0;
+      padding: 0;
+    }
+    > .MuiPaper-root {
+      box-shadow: none;
+    }
+  }
+  .chipsFilter {
+    .MuiChip-label {
+      font-size: 0.875rem;
+    }
+  }
+  .mediaName {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+  }
+  .mediaActions {
+    position: absolute;
+    bottom: Palette.base-spacing(0);
+    right: Palette.base-spacing(3);
+    button {
+      padding: Palette.base-spacing(1);
+      background-color: Palette.palette(background, default);
+      color: Palette.palette(primary, 700);
+    }
+  }
+  &.stackedMedia {
+    display: flex;
+    .MuiGrid-item.mediaRow {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+  }
+}
+.menuActions {
+  .MuiMenuItem-root {
+    padding: Palette.base-spacing(2) Palette.base-spacing(3);
+    font-size: Palette.base-spacing(3);
+    svg {
+      margin-right: Palette.base-spacing(2);
+    }
+  }
+}

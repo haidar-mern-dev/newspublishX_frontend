@@ -1,0 +1,8 @@
+.removeLink {
+  margin-left: 8px;
+  text-decoration: none;
+  color: inherit !important;
+  &:hover {
+    color: red;
+  }
+}

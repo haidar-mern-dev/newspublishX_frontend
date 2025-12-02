@@ -1,0 +1,74 @@
+name: Build and Push to dev-compiled
+
+
+on:
+  push:
+    branches:
+      - dev
+  workflow_dispatch: 
+
+jobs:
+  build:
+    runs-on: [self-hosted, ip-10-86-5-140]  
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '23'  # Latest stable version
+          cache: 'npm'
+
+      - name: Cache Build Directory
+        uses: actions/cache@v4
+        with:
+          path: |
+            node_modules
+            dist
+          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-node-
+
+      - name: Install Dependencies
+        run: npm install --force
+
+      - name: Check if build is necessary
+        id: build-check
+        run: |
+          if git diff --exit-code HEAD^ HEAD -- 'src/**/*'; then
+            echo "No changes detected, skipping build."
+            echo "::set-output name=build::false"
+          else
+            echo "::set-output name=build::true"
+          fi
+
+      - name: Build Project
+        if: steps.build-check.outputs.build == 'true'
+        run: |
+          npm -f install
+          npm run build
+          
+    #  - name: Update submodule to latest
+    #    run: |
+    #      cd WebStoryEditor
+    #      git fetch origin
+    #      git checkout origin/gh-pages
+    #      cd ..
+    #      git add WebStoryEditor
+    #      git commit -m "Update WebStoryEditor submodule pointer to latest gh-pages" || echo "No changes to commit"
+    #      git push origin dev-compiled
+#this will make pipeline on dev-compiled twice
+    
+      - name: Deploy 🚀
+        uses: JamesIves/github-pages-deploy-action@v4 
+        with:
+          branch: dev-compiled
+          folder: dist 
+          token: ${{ secrets.DEVOPS_PAT }}  
+          clean: false 
+          git-config-name: "GitHub Actions"
+          git-config-email: "devops@layoutinternational.com"
+          commit-message: "Deploying new build from Github actions"
+          force: false 
+          single-commit: false 

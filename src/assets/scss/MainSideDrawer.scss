@@ -1,0 +1,149 @@
+@use 'assets/scss/Palette.scss';
+@use 'assets/scss/MediaQuery.scss';
+.mainSideDrawer {
+  .listedRightDetails {
+    top: 0;
+  }
+  display: flex !important;
+  flex-direction: column;
+  &.fullScreen {
+    max-width: 1440px;
+    width: calc(100vw - Palette.base-spacing(24));
+    // z-index: 1202 !important;
+  }
+  position: fixed;
+  max-width: 790px;
+  left: Palette.base-spacing(20);
+  background-color: #ffffff;
+  top: Palette.base-spacing(13);
+  bottom: 0;
+  height: calc(100vh - 52.5px);
+  box-shadow: 3px 4px 9px 0px rgba(0, 0, 0, 0.12);
+  z-index: 1;
+  &.attachedLeft {
+    left: 0;
+    width: 480px;
+  }
+  .closeIcon svg {
+    margin-right: Palette.base-spacing(3);
+    cursor: pointer;
+  }
+  header {
+    width: 100%;
+    max-width: 1440px;
+    & + .content {
+      overflow: auto;
+    }
+  }
+  .content {
+    padding: Palette.base-spacing(4);
+  }
+  .imageType,
+  .videoType {
+    .MuiCardContent-root {
+      padding: Palette.base-spacing(0);
+    }
+    .imageType-top {
+      background-color: Palette.palette(neutral, 500);
+      overflow: hidden;
+      img {
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+  .searchTabs {
+    margin-bottom: Palette.base-spacing(6);
+    .MuiTab-root {
+      text-transform: none;
+      color: Palette.palette(variables, greyish1);
+      position: relative;
+      &:after {
+        content: '';
+        height: 2px;
+        background-color: transparent;
+        position: absolute;
+        left: 0px;
+        right: 0px;
+        bottom: 0px;
+      }
+      &.Mui-selected {
+        color: Palette.palette(variables, darkPurple2);
+        font-weight: 600;
+        &:after {
+          background-color: Palette.palette(variables, darkPurple3);
+        }
+      }
+    }
+  }
+
+  .storyCard {
+    .MuiCardContent-root {
+      padding: Palette.base-spacing(0);
+    }
+    .articleItem {
+      padding: Palette.base-spacing(3);
+      border: none;
+      border-radius: 0;
+    }
+  }
+  .MuiBox-root,
+  header.MuiPaper-root {
+    box-shadow: none;
+  }
+}
+
+.fullWidth {
+  width: 100%;
+}
+.fullOnMobile {
+  @include MediaQuery.respond-to(sm) {
+    left: 0;
+    position: initial;
+    top: 0;
+    height: initial;
+    header.MuiAppBar-root {
+      display: none;
+    }
+  }
+}
+
+.imageType-top {
+  border: 1px solid Palette.palette(variables, greyishBlue2);
+  border-radius: 8px;
+  height: 160px;
+  margin-bottom: 4px;
+}
+.imageType-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.imageType-imgName {
+  font-size: 12px;
+  line-height: 16px;
+  color: Palette.palette(variables, greyish2);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  width: calc(100% - 70px);
+}
+
+.btn-adds {
+  font-size: 14px !important;
+  min-width: auto;
+  box-shadow: none;
+  border: none;
+  font-weight: 600;
+  padding: 0px;
+  &:hover {
+    background: transparent;
+    box-shadow: none;
+    border: none;
+  }
+  &.added {
+    color: Palette.palette(success, 1000);
+    cursor: default;
+  }
+}

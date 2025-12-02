@@ -1,0 +1,120 @@
+{
+  "title": "Edit Metafield",
+  "sections": [
+    {
+      "id": "search",
+      "title": "",
+      "fields": [
+        {
+          "id": 1,
+          "type": "text",
+          "name": "text",
+          "label": "",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {},
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "Search"
+        },
+        {
+          "id": 1,
+          "type": "select",
+          "name": "algorithm",
+          "label": "Algorithm",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "value": "or",
+                "label": "Or"
+              },
+              {
+                "value": "and",
+                "label": "And"
+              }
+            ]
+          },
+          "value": [],
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 1,
+          "type": "select",
+          "name": "algorithm",
+          "label": "Algorithm",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "value": "all",
+                "label": "All"
+              }
+            ]
+          },
+          "value": [],
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 3,
+          "type": "checkbox",
+          "name": "search_inside_filter",
+          "label": "Search Inside Filter",
+          "value": false,
+          "gridSize": 12
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "type": "reset",
+      "label": "Close",
+      "variant": "outlined",
+      "color": "secondary",
+      "size": "large",
+      "function_name": "handleCancel",
+      "gridSize": 4
+    },
+    {
+      "id": 2,
+      "type": "button",
+      "label": "Discard Changes",
+      "variant": "contained",
+      "color": "error",
+      "size": "large",
+      "function_name": "handleDiscardChanges",
+      "gridSize": 4
+    },
+    {
+      "id": 3,
+      "type": "submit",
+      "label": "Save",
+      "variant": "contained",
+      "color": "primary",
+      "size": "large",
+      "function_name": "handleSaveClick",
+      "gridSize": 4
+    }
+  ]
+}

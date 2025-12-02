@@ -1,0 +1,28 @@
+@use '../../assets/scss/custom-variables' as vars;
+
+.paperlessToolbar {
+  padding: 8px 16px;
+  background-color: vars.$white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 42px;
+  position: sticky;
+  top: 46px;
+  width: 100%;
+  left: 84px;
+  z-index: 1;
+}
+
+.paperlessToolbarLeft {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  flex-wrap: wrap;
+  align-items: center;
+  width: calc(100% - 200px);
+  gap: 8px;
+}
+
+.paperlessSlider {
+  width: 200px;
+}

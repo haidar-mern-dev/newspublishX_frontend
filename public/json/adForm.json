@@ -1,0 +1,265 @@
+{
+  "title": "Edit Ad Link",
+  "sections": [
+    {
+      "title": "",
+      "fields": [
+        {
+          "id": 1,
+          "type": "select",
+          "name": "publication",
+          "label": "Publication",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [],
+            "is_dynamic": true,
+            "api_url": "https://api.example.com/publications",
+            "option_value": "PUB_ID",
+            "option_label": "PUB_NAME",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "fetched": false
+          },
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "Select"
+        },
+        {
+          "id": 2,
+          "type": "select",
+          "name": "section",
+          "label": "Section",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [],
+            "is_dynamic": true,
+            "api_url": "https://api.example.com/sections",
+            "option_value": "SEC_ID",
+            "option_label": "SEC_NAME",
+            "related_field": "publication",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "fetched": false
+          },
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "Select"
+        },
+        {
+          "id": 3,
+          "type": "select",
+          "name": "color",
+          "label": "Color",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": []
+          },
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "Select"
+        },
+        {
+          "id": 4,
+          "type": "select",
+          "name": "ad_size",
+          "label": "Ad Size",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": []
+          },
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "Custom"
+        },
+        {
+          "id": 5,
+          "type": "select",
+          "name": "status",
+          "label": "Status",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": []
+          },
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "For Publishing"
+        },
+        {
+          "id": 6,
+          "type": "date",
+          "name": "issue_date",
+          "label": "Issue Date",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": null,
+          "gridSize": 6
+        },
+        {
+          "id": 7,
+          "type": "text",
+          "name": "width",
+          "label": "Width",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "",
+          "gridSize": 4,
+          "placeholder": "17"
+        },
+        {
+          "id": 8,
+          "type": "select",
+          "name": "width_unit",
+          "label": "Unit",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "cm",
+                "value": "cm"
+              },
+              {
+                "label": "in",
+                "value": "in"
+              }
+            ]
+          },
+          "value": "cm",
+          "gridSize": 2
+        },
+        {
+          "id": 9,
+          "type": "text",
+          "name": "height",
+          "label": "Height",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "",
+          "gridSize": 3,
+          "placeholder": "12"
+        },
+        {
+          "id": 10,
+          "type": "select",
+          "name": "position",
+          "label": "Position",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Keep it",
+                "value": "keep_it"
+              },
+              {
+                "label": "Change it",
+                "value": "change_it"
+              }
+            ]
+          },
+          "value": "keep_it",
+          "gridSize": 3
+        },
+        {
+          "id": 11,
+          "type": "select",
+          "name": "ad_page",
+          "label": "Ad Page",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": []
+          },
+          "value": "",
+          "gridSize": 4,
+          "placeholder": "Select"
+        },
+        {
+          "id": 12,
+          "type": "select",
+          "name": "ad_title",
+          "label": "Ad Title",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": []
+          },
+          "value": "",
+          "gridSize": 4,
+          "placeholder": "Select"
+        },
+        {
+          "id": 13,
+          "type": "text",
+          "name": "ad_price",
+          "label": "Ad Price",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "0",
+          "gridSize": 4,
+          "placeholder": "$"
+        },
+        {
+          "id": 14,
+          "type": "checkbox",
+          "name": "follow_plan",
+          "label": "Follow Plan",
+          "value": false,
+          "gridSize": 12
+        },
+        {
+          "id": 15,
+          "type": "text",
+          "name": "description",
+          "label": "Description",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "multiline": true,
+          "rows": 4,
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "Enter description"
+        },
+        {
+          "id": 16,
+          "type": "custom",
+          "name": "upload_image",
+          "label": "Upload Image",
+          "customType": "fileUpload",
+          "gridSize": 12
+        },
+        {
+          "id": 17,
+          "type": "link",
+          "name": "link_new_image",
+          "label": "Link New Image",
+          "variant": "text",
+          "gridSize": 12
+        }
+      ]
+    }
+  ]
+}

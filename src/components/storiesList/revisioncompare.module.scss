@@ -1,0 +1,41 @@
+.revisionCompareContainer {
+  display: flex;
+  justify-content: space-between;
+}
+.compareContainer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 25%;
+  border: 1px solid #ccc;
+}
+
+.htmlContainer {
+  width: 75%;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.revisionCompareItem {
+  padding: 10px;
+  background-color: #cecaca;
+  border-radius: 5px;
+  margin: 5px;
+  padding: 10px;
+}
+
+.diffdel {
+  background-color: rgba(247, 83, 83, 0.549);
+}
+
+.diffmod {
+  background-color: rgba(0, 128, 0, 0.559);
+}
+
+del {
+  background-color: rgba(247, 83, 83, 0.549);
+}
+
+ins {
+  background-color: rgba(0, 128, 0, 0.559);
+}

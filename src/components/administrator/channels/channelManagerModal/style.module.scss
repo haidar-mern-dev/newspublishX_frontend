@@ -1,0 +1,58 @@
+.fullWidthMinHeight {
+  min-width: 100%;
+  min-height: 200px;
+  border: none;
+}
+
+.flexSpaceBetween {
+  display: flex;
+  justify-content: space-between;
+}
+
+.flexEnd {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.marginTop28 {
+  margin-top: 28px;
+}
+
+.marginTop25 {
+  margin-top: 25px;
+}
+
+.flex {
+  display: flex;
+}
+
+.marginTop28PaddingLeft8 {
+  margin-top: 28px;
+  padding-left: 8px;
+}
+
+.marginTop30PaddingLeft10MarginRight150 {
+  margin-top: 30px;
+  margin-right: 150px;
+  padding-left: 10px;
+}
+
+.flexColumnCenter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.userInfo {
+  // margin-right: 5px !important;
+  // background: red;
+  padding-left: 20px;
+}
+
+.removeLink {
+  margin-left: 8px;
+  text-decoration: none;
+  color: inherit !important;
+}

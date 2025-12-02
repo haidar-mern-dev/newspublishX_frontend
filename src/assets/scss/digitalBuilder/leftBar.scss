@@ -1,0 +1,126 @@
+@use 'assets/scss/Palette.scss';
+
+.bg-backdrop {
+  &::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.12);
+    z-index: 1;
+  }
+}
+.leftBar {
+  background-color: Palette.palette(white);
+  width: 260px;
+  position: sticky;
+  top: 50px;
+  height: calc(100vh - 70px);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+  border-right: Palette.palette(neutral, 200) 1px solid;
+  z-index: 3;
+  .listItem {
+    .MuiButtonBase-root {
+      font-size: 0.875rem;
+      // padding: Palette.base-spacing(2) Palette.base-spacing(3);
+      &:hover {
+        background-color: Palette.palette(primary, 100);
+        color: Palette.palette(primary, 700);
+        .MuiListItemIcon-root {
+          color: Palette.palette(primary, 700);
+        }
+      }
+    }
+    .MuiListItemSecondaryAction-root {
+      visibility: hidden;
+    }
+    &.topIcon {
+      .MuiListItemSecondaryAction-root {
+        top: 0;
+        transform: translateY(0);
+      }
+    }
+    &:hover,
+    &.active {
+      background-color: Palette.palette(primary, 100);
+      color: Palette.palette(primary, 700);
+      .MuiListItemSecondaryAction-root {
+        visibility: visible;
+      }
+    }
+  }
+  .leftBarHeader {
+    padding: Palette.base-spacing(3);
+    h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 2.25;
+    }
+  }
+  .publicationsDropdown {
+    &.formPad .MuiFormControl-root {
+      margin-bottom: 0;
+    }
+  }
+  .blueBar {
+    background-color: Palette.palette(primary, 700);
+    padding: Palette.base-spacing(1);
+    .MuiButtonBase-root {
+      border-radius: Palette.base-spacing(0.5);
+      color: Palette.palette(white);
+      &:hover,
+      &.active {
+        background-color: Palette.palette(variables, darkerPurple);
+      }
+    }
+  }
+  .mainSideDrawer {
+    position: fixed;
+    left: 260px;
+    // top: 138px;
+    top: 50px;
+    height: calc(100vh - 50px);
+    width: 460px;
+    .MuiToolbar-root {
+      min-height: Palette.base-spacing(11);
+    }
+    &.fullScreen {
+      max-width: initial;
+      width: calc(100vw - 280px);
+    }
+  }
+  .componentImageHolder {
+    height: 130px;
+    display: flex;
+    align-items: center;
+    border: 1px solid Palette.palette(neutral, 200);
+    img {
+      max-width: 130px;
+      max-height: 130px;
+    }
+  }
+  .leftBarContent {
+    overflow: auto;
+    flex-grow: 1;
+    .listItem {
+      align-items: start;
+    }
+  }
+}
+.bigImageTooltip {
+  padding: 0 !important;
+  padding-left: Palette.base-spacing(2) !important;
+  background-color: transparent !important;
+  max-width: none !important;
+  .bigTooltipImage {
+    background-color: Palette.palette(white) !important;
+    border: 1px solid Palette.palette(neutral, 200);
+    padding: Palette.base-spacing(2) !important;
+    img {
+      max-width: 400px;
+      display: block;
+    }
+  }
+}

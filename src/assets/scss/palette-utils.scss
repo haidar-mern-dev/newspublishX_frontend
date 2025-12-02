@@ -1,0 +1,26 @@
+@use 'palette-variables' as vars;
+@use 'sass:map';
+
+// Function to access colors from the palette
+@function palette($color, $shade: 'base') {
+  @if not map.has-key(vars.$palette, $color) {
+    @warn "Unknown `#{$color}` color in palette.";
+    @return null;
+  }
+
+  $color-map: map.get(vars.$palette, $color);
+
+  @if $shade == 'base' {
+    @return $color-map;
+  } @else if map.has-key($color-map, $shade) {
+    @return map.get($color-map, $shade);
+  }
+
+  @warn "Unknown `#{$shade}` shade for `#{$color}` color.";
+  @return null;
+}
+
+// Function to calculate spacing
+@function base-spacing($multiplier) {
+  @return $multiplier * vars.$base-spacing-multiplier;
+}

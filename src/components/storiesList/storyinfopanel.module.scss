@@ -1,0 +1,176 @@
+.panelRoot {
+  padding: 18px 10px;
+}
+
+.header { padding: 0; }
+
+.headerRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 2px 12px;
+}
+
+.story-panel-header {
+  position: relative;
+  // min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.story-panel-header-loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.actionDropdown {
+  margin-top: 16px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.uploadButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 4px;
+  border: 1px solid #4375F4;
+  padding: 5px 12px;
+  cursor: pointer;
+  color: #4375F4;
+  &:hover {
+    background-color: #4375F4;
+    color: #fff;
+  }
+}
+
+.uploadButtonText {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.growRight {
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+}
+
+.fontSizeControls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.fontSizeDisplay {
+  font-size: 14px;
+  font-weight: 600;
+  min-width: 40px;
+  text-align: center;
+}
+
+.content {
+  flex: 1;
+  overflow: auto;
+  margin-top: 24px;
+  
+}
+
+.sectionTitle {
+  font-weight: 700;
+  font-size: 22px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #e0e0e0;
+  word-wrap: break-word;
+  padding-right: 5px;
+}
+
+.infoList { margin: 0; }
+
+.infoRow {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  align-items: start;
+  column-gap: 8px;
+  margin-bottom: 4px;
+  padding-right: 5px;
+}
+
+.infoLabel {
+  font-weight: 600;
+  transition: font-size 0.2s ease-in-out;
+}
+
+.infoValue {
+  font-weight: 400;
+  align-self: flex-start;
+  text-align: left;
+  transition: font-size 0.2s ease-in-out;
+}
+
+.infoSection {
+  transition: all 0.3s ease-in-out;
+}
+
+.storyBody {
+  /* Base font size, will be overridden by inline styles */
+  line-height: 1.5;
+  word-wrap: break-word;
+  padding-right: 5px;
+  margin: 0;
+}
+
+.mediaContainer {
+  margin-right: 5px;
+}
+
+.mediaItem {
+  display: flex;
+  gap: 8px;
+  background-color: #F6F7F9;
+  padding: 5px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.mediaMeta {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.fileDetails {
+  font-size: 12px;
+  font-weight: 700;
+}
+.mediaFilenameText {
+  font-size: 16px;
+  font-weight: 700;
+  word-wrap: break-word;
+  padding-right: 5px;
+}
+
+.mediaSub {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #666666;
+}
+
+.dangerChip {
+  background-color: #ffebee;
+  color: #c62828;
+  font-size: 10px;
+  height: 20px;
+}
+

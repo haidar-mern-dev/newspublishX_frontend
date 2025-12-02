@@ -1,0 +1,44 @@
+@use 'assets/scss/Palette.scss';
+@use 'sass:color';
+.sectionSelector {
+  border-radius: Palette.base-spacing(1);
+  border: 1px solid Palette.palette(neutral, 200);
+  margin-bottom: Palette.base-spacing(6);
+  .title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 16px;
+  }
+  .sectionSelectorContent {
+    .sectionCheckbox,
+    label {
+      display: block;
+      margin-left: 0;
+      margin-right: 0;
+      &:nth-child(even) {
+        background-color: Palette.palette(neutral, 50);
+      }
+    }
+    .addNewSectionInput {
+      margin-top: 16px;
+    }
+  }
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+    .button {
+      margin-left: 8px;
+      background-color: #1976d2; // Example blue color, adjust accordingly
+      color: #fff;
+      &:hover {
+        background-color: color.adjust(#1976d2, $lightness: -10%);
+      }
+    }
+    .cancelButton {
+      background-color: #ccc; // Grey color for cancel
+      &:hover {
+        background-color: color.adjust(#ccc, $lightness: -10%);
+      }
+    }
+  }
+}

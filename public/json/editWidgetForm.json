@@ -1,0 +1,547 @@
+{
+  "title": "Article Details",
+  "sections": [
+    {
+      "id": "edit_widget",
+      "title": "Edit Widget",
+      "fields": [],
+      "sections": [
+        {
+          "id": "widget",
+          "title": "Widget",
+          "fields": [
+            {
+              "id": "name",
+              "type": "text",
+              "name": "name",
+              "label": "Name",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "type",
+              "type": "select",
+              "name": "type",
+              "label": "Type",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Option 1",
+                    "value": "option_1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "number_of_articles",
+              "type": "text",
+              "name": "number_of_articles",
+              "label": "Number of articles",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "link_widget_title_to_page",
+              "type": "select",
+              "name": "link_widget_title_to_page",
+              "label": "Link Widget Title To Page",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Option 1",
+                    "value": "option_1"
+                  }
+                ]
+              }
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "noPad"
+          }
+        }
+      ],
+      "inputProps": {
+        "titleClass": "mainSectionTitle",
+        "mainSectionClass": "mainSection"
+      }
+    },
+    {
+      "id": "design",
+      "title": "Design",
+      "fields": [],
+      "sections": [
+        {
+          "id": "widget_design",
+          "title": "",
+          "fields": [
+            {
+              "id": "rows",
+              "type": "select",
+              "name": "rows",
+              "label": "Rows",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 3,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Option 1",
+                    "value": "option_1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "columns",
+              "type": "select",
+              "name": "columns",
+              "label": "Columns",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 3,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Option 1",
+                    "value": "option_1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "show",
+              "type": "checkbox",
+              "name": "show",
+              "label": "Is Fluid",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 3,
+              "required": false
+            },
+            {
+              "id": "upload_image",
+              "type": "custom",
+              "name": "upload_image",
+              "label": "Component Template",
+              "customType": "fileUpload",
+              "gridSize": 12
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "noPad"
+          }
+        }
+      ],
+      "inputProps": {
+        "titleClass": "mainSectionTitle",
+        "mainSectionClass": "mainSection"
+      }
+    },
+    {
+      "id": "filter_elements_main",
+      "title": "Filter Elements",
+      "fields": [],
+      "sections": [
+        {
+          "id": "filter_elements",
+          "title": "",
+          "fields": [
+            {
+              "id": "more_in_section",
+              "type": "select",
+              "name": "more_in_section",
+              "label": "More In Section",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Option 1",
+                    "value": "option_1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "more_in_subsection",
+              "type": "select",
+              "name": "more_in_subsection",
+              "label": "More In Section",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Option 1",
+                    "value": "option_1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "show",
+              "type": "radio",
+              "name": "show",
+              "label": "Show",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 12,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "The name",
+                    "value": "option_1"
+                  },
+                  {
+                    "label": "The Article Section",
+                    "value": "option_2"
+                  },
+                  {
+                    "label": "Empty Title",
+                    "value": "option_3"
+                  }
+                ]
+              },
+              "value": "option_1"
+            },
+            {
+              "id": "start",
+              "type": "text",
+              "name": "start",
+              "label": "Start",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 3,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "limit",
+              "type": "number",
+              "name": "limit",
+              "label": "Limit",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 3,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "empty_1",
+              "type": "empty",
+              "name": "empty_1",
+              "label": "",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "language",
+              "type": "select",
+              "name": "language",
+              "label": "Language",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "sort_by",
+              "type": "select",
+              "name": "sort_by",
+              "label": "Sort By",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "search_in",
+              "type": "select",
+              "name": "search_in",
+              "label": "Search In",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "article_author",
+              "type": "checkboxList",
+              "name": "article_author",
+              "label": "Article Author",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Current User",
+                    "value": "option_1"
+                  },
+                  {
+                    "label": "App",
+                    "value": "option_2"
+                  },
+                  {
+                    "label": "Areeba Hashmi",
+                    "value": "option_3"
+                  },
+                  {
+                    "label": "Achawri Kumar",
+                    "value": "option_4"
+                  },
+                  {
+                    "label": "Sam Arthur",
+                    "value": "option_5"
+                  },
+                  {
+                    "label": "Alex Mercer",
+                    "value": "option_6"
+                  }
+                ],
+                "additionalFieldClass": "sectionSelector"
+              },
+              "value": []
+            },
+            {
+              "id": "creator",
+              "type": "checkboxList",
+              "name": "creator",
+              "label": "Creator",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Alcohol Service Charge - Taxed",
+                    "value": "option_1"
+                  },
+                  {
+                    "label": "Alcohol Tax",
+                    "value": "option_2"
+                  },
+                  {
+                    "label": "CAV Rental Service Charge",
+                    "value": "option_3"
+                  },
+                  {
+                    "label": "Gratuity",
+                    "value": "option_4"
+                  },
+                  {
+                    "label": "Hotel City Tax",
+                    "value": "option_5"
+                  },
+                  {
+                    "label": "Hotel County Tax",
+                    "value": "option_6"
+                  }
+                ]
+              },
+              "value": []
+            },
+            {
+              "id": "include",
+              "type": "text",
+              "name": "include",
+              "label": "Include",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "exclude",
+              "type": "text",
+              "name": "exclude",
+              "label": "Exclude",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "andor",
+              "type": "radio",
+              "name": "andor",
+              "label": "andor",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 12,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Exact",
+                    "value": "option_1"
+                  },
+                  {
+                    "label": "Or",
+                    "value": "option_2"
+                  },
+                  {
+                    "label": "And",
+                    "value": "option_3"
+                  },
+                  {
+                    "label": "Exact",
+                    "value": "option_4"
+                  },
+                  {
+                    "label": "And",
+                    "value": "option_5"
+                  }
+                ]
+              },
+              "value": "option_1"
+            },
+            {
+              "id": "section",
+              "type": "checkboxList",
+              "name": "Section",
+              "label": "section",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Page Section",
+                    "value": "option_1"
+                  },
+                  {
+                    "label": "Allowed sections",
+                    "value": "option_2"
+                  },
+                  {
+                    "label": "Sports",
+                    "value": "option_3"
+                  }
+                ]
+              },
+              "value": []
+            },
+            {
+              "id": "sub_sections",
+              "type": "checkboxList",
+              "name": "sub_sections",
+              "label": "Sub Sections",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 6,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "No Subsection",
+                    "value": "option_1"
+                  },
+                  {
+                    "label": "Article Subsection",
+                    "value": "option_2"
+                  },
+                  {
+                    "label": "Highlights",
+                    "value": "option_3"
+                  },
+                  {
+                    "label": "Oman",
+                    "value": "option_4"
+                  },
+                  {
+                    "label": "Foodball",
+                    "value": "option_5"
+                  },
+                  {
+                    "label": "Cricket",
+                    "value": "option_6"
+                  }
+                ]
+              },
+              "value": []
+            },
+            {
+              "id": "child_sub_section",
+              "type": "text",
+              "name": "child_sub_section",
+              "label": "Child Sub Section",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 12,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "noPad"
+          }
+        }
+      ],
+      "inputProps": {
+        "titleClass": "mainSectionTitle",
+        "mainSectionClass": "mainSection"
+      }
+    }
+  ]
+}

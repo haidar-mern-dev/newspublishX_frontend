@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "date_time": "24-10-2024 12:57:51",
+    "user": "Root Admin",
+    "actions": "Save",
+    "section": "Economics",
+    "words": 145,
+    "characters": 930,
+    "page": "0",
+    "previous_status": "For Publishing",
+    "status": "For Publishing",
+    "assigned_to": "-",
+    "description": "story save",
+    "revision": "link"
+  },
+  {
+    "id": 2,
+    "date_time": "24-10-2024 12:57:51",
+    "user": "Root Admin",
+    "actions": "Auto Save",
+    "section": "Economics",
+    "words": 145,
+    "characters": 930,
+    "page": "0",
+    "previous_status": "For Publishing",
+    "status": "For Publishing",
+    "assigned_to": "-",
+    "description": "This_article_is_duplicated_from_an_article_with_id: 316568",
+    "revision": "link"
+  },
+  {
+    "id": 3,
+    "date_time": "24-10-2024 12:57:51",
+    "user": "Root Admin",
+    "actions": "log action checkout",
+    "section": "Economics",
+    "words": 145,
+    "characters": 930,
+    "page": "0",
+    "previous_status": "For Publishing",
+    "status": "For Publishing",
+    "assigned_to": "-",
+    "description": "check out story",
+    "revision": "link"
+  }
+]

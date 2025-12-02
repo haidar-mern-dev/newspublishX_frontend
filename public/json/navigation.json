@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "label": "Dashboard",
+    "icon": "dashboard",
+    "to": "/dashboard"
+  },
+  {
+    "id": 2,
+    "label": "Plan",
+    "icon": "plan",
+    "to": "/plan"
+  },
+  {
+    "id": 3,
+    "label": "Compose",
+    "icon": "compose",
+    "to": "/compose"
+  },
+  {
+    "id": 4,
+    "label": "Digital",
+    "icon": "digital",
+    "to": "/digital"
+  },
+  {
+    "id": 5,
+    "label": "Print",
+    "icon": "print",
+    "to": "/print"
+  },
+  {
+    "id": 6,
+    "label": "Settings",
+    "icon": "settings",
+    "to": "/settings"
+  }
+]

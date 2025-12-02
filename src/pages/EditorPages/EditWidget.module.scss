@@ -1,0 +1,68 @@
+@use '../../assets/scss/custom-variables' as vars;
+
+.editWidgetWrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  height: 100%;
+}
+
+.editWidgetLeft {
+  width: 380px;
+}
+.editWidgetLeft {
+  padding: 24px 24px 16px;
+  background-color: vars.$white;
+  border-radius: 8px;
+}
+
+.editWidgetRight {
+  width: calc(100% - 380px);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.editWidgetCard {
+  padding: 32px;
+  border-radius: 8px;
+  background-color: vars.$white;
+}
+.editWidgetCardHeader {
+  margin-bottom: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.editWidgetCardHeaderTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.editWidgetCardHeaderActions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.editWidgetCardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.editWidgetCardBodyHeader {
+  border-bottom: 1px solid vars.$natural-200;
+  //   padding-bottom: 16px;
+}
+
+.editWidgetCardBodyContent {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+.editWidgetCardPreviewImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

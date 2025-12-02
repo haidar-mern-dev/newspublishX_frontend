@@ -1,0 +1,87 @@
+@use 'assets/scss/Palette.scss';
+.internalModal {
+  padding: Palette.base-spacing(8);
+  background-color: Palette.palette(white);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 720px;
+  width: 100%;
+  box-shadow: Palette.base-spacing(24);
+  overflow: auto;
+  max-height: calc(100vh - 100px);
+  border-radius: 16px;
+  outline: none;
+  .modalHeader {
+    display: flex;
+    margin-bottom: Palette.base-spacing(8);
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background-color: #ffffff;
+    &::before {
+      content: '';
+      position: absolute;
+      background-color: #ffffff;
+      // top: 34px;
+      top: 0px;
+      left: -2px;
+      width: calc(100% + 4px);
+      height: 32px;
+      // height: 74px;
+      transform: translateY(-100%);
+      z-index: -1;
+    }
+    h2 {
+      flex-grow: 1;
+      font-weight: bold;
+      font-size: Palette.base-spacing(6);
+    }
+  }
+}
+.analyticsModal {
+  &.internalModal {
+    left: 0;
+    top: 0;
+    transform: none;
+  }
+}
+.modalFooter {
+  display: flex;
+  justify-content: space-between;
+}
+.leftButtonsGroup {
+  text-align: left;
+  button.MuiButton-root {
+    margin-right: Palette.base-spacing(6);
+    margin-left: 0;
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+}
+.rightButtonsGroup {
+  button.MuiButton-root {
+    margin-right: 0;
+    margin-left: Palette.base-spacing(6);
+    &:first-child {
+      margin-left: 0;
+    }
+  }
+}
+
+// styling for login prompt modal
+.login-prompt-modal {
+  .MuiModal-backdrop {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.6) !important;
+  }
+  
+  .internalModal {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    pointer-events: auto;
+  }
+}

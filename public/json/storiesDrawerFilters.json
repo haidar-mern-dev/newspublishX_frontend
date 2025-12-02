@@ -1,0 +1,240 @@
+{
+  "title": "",
+  "sections": [
+    {
+      "title": "",
+      "fields": [
+        {
+          "id": 1,
+          "type": "select",
+          "name": "channel_id",
+          "label": "Publication",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "is_dynamic": true,
+            "api_url": "https://np-api.newspublish.org/api/channels/allowed_channels",
+            "option_value": "PUB_ID",
+            "option_label": "PUB_NAME",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "options": [],
+            "fetched": false,
+            "multiple": true
+          },
+          "value": [],
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 2,
+          "type": "select",
+          "name": "pages",
+          "label": "Pages",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "ID",
+                "value": "A_ID"
+              },
+              {
+                "label": "Title",
+                "value": "A_TITLE"
+              },
+              {
+                "label": "Issue Date",
+                "value": "A_ISSUEDATE"
+              }
+            ]
+          },
+
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 3,
+          "type": "select",
+          "name": "section_id",
+          "label": "Section",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "is_dynamic": true,
+            "api_url": "https://np-api.newspublish.org/api/sections/allowed_sections",
+            "option_value": "SEC_ID",
+            "option_label": "SEC_NAME",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "depends_on": "channel_id",
+            "options": [],
+            "fetched": false
+          },
+          "value": [],
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 4,
+          "type": "date",
+          "name": "date",
+          "label": "Date",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "value": null,
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 5,
+          "type": "select",
+          "name": "status",
+          "label": "Status",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "is_dynamic": true,
+            "api_url": "https://np-api.newspublish.org/api/story_statuses/allowed_story_statuses",
+            "option_value": "STA_ID",
+            "option_label": "STA_NAME",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "options": [],
+            "fetched": false
+          },
+          "value": "",
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 6,
+          "type": "select",
+          "name": "author",
+          "label": "Author",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "is_dynamic": true,
+            "api_url": "https://np-api.newspublish.org/api/authors/channel_authors",
+            "option_value": "a_id",
+            "option_label": "name",
+            "api_options": {
+              "method": "GET",
+              "returnObject": "data"
+            },
+            "depends_on": "channel_id",
+            "options": [],
+            "fetched": false
+          },
+          "value": [],
+          "gridSize": 6,
+          "placeholder": "e.g News Article"
+        },
+        {
+          "id": 7,
+          "type": "select",
+          "name": "sort",
+          "label": "Sort By",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "InputLabelProps": {
+            "shrink": 0
+          },
+          "helperText": "",
+          "inputProps": {
+            "options": [
+              {
+                "label": "ID",
+                "value": "A_ID"
+              },
+              {
+                "label": "Title",
+                "value": "A_TITLE"
+              },
+              {
+                "label": "Issue Date",
+                "value": "A_ISSUEDATE"
+              },
+              {
+                "label": "Lase Edited",
+                "value": "A_LASTEDITED"
+              }
+            ]
+          },
+          "value": "",
+          "gridSize": 12,
+          "placeholder": "e.g News Article"
+        }
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "id": 1,
+      "type": "submit",
+      "label": "Apply",
+      "variant": "contained",
+      "color": "primary",
+      "size": "large",
+      "function_name": "handleSaveClick",
+      "gridSize": 12,
+      "style": {
+        "selfAlign": "flex-start"
+      }
+    },
+    {
+      "id": 2,
+      "type": "reset",
+      "label": "Reset",
+      "variant": "outlined",
+      "color": "secondary",
+      "size": "large",
+      "function_name": "handleCancel",
+      "gridSize": 12,
+      "style": {
+        "flexGrow": 1,
+        "display": "flex",
+        "justifyContent": "flex-end"
+      }
+    }
+  ]
+}

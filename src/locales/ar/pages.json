@@ -1,0 +1,54 @@
+{
+  "PAGE_MANAGEMENT": {
+    "MOVE_PAGES": "نقل الصفحات",
+    "SWAP_PAGES": "تبديل الصفحات", 
+    "MERGE_PAGES": "دمج الصفحات",
+    "REMOVE_PAGES_FROM_PLAN": "إزالة الصفحات من الخطة",
+    "FROM_PAGE": "من صفحة",
+    "TO_PAGE": "إلى صفحة",
+    "FIRST_PAGE_NUMBER": "رقم الصفحة الأولى",
+    "SECOND_PAGE_NUMBER": "رقم الصفحة الثانية",
+    "CHANNEL": "القناة",
+    "ISSUE_DATE": "تاريخ الإصدار",
+    "AT_THE_END_OF_PLAN": "في نهاية الخطة",
+    "AFTER_PAGE_NUMBER": "بعد رقم الصفحة"
+  },
+  "MEDIA": {
+    "MEDIA_LIST": "قائمة الوسائط",
+    "NO_PAGES_FOUND": "لم يتم العثور على صفحات",
+    "MEDIA_LIST_WRAPPER": "مغلف قائمة الوسائط",
+    "CREATE_STORY": "إنشاء قصة"
+  },
+  "NEWS": {
+    "NEWS_MANAGEMENT": "إدارة الأخبار",
+    "CREATE_NEWS": "إنشاء خبر",
+    "EDIT_NEWS": "تعديل خبر",
+    "NEWS_LIST": "قائمة الأخبار",
+    "NEWS_BASKETS": "سلال الأخبار"
+  },
+  "STORIES": {
+    "STORIES_MANAGEMENT": "إدارة القصص",
+    "CREATE_STORY": "إنشاء قصة",
+    "EDIT_STORY": "تعديل قصة",
+    "STORY_LIST": "قائمة القصص",
+    "STORY_FILTERS": "مرشحات القصص"
+  },
+  "DASHBOARD": {
+    "DASHBOARD": "لوحة التحكم",
+    "CMS_DASHBOARD": "لوحة تحكم نظام إدارة المحتوى",
+    "MAIN_LIST": "القائمة الرئيسية",
+    "WELCOME_MESSAGE": "مرحباً بك في لوحة التحكم"
+  },
+  "USER": {
+    "USER_MANAGEMENT": "إدارة المستخدمين",
+    "EDIT_PROFILE": "تعديل الحساب",
+    "USER_SETTINGS": "إعدادات المستخدم",
+    "CHANGE_PASSWORD": "تغيير كلمة المرور"
+  },
+  "ADMIN": {
+    "ADMIN_PANEL": "لوحة الإدارة",
+    "SYSTEM_SETTINGS": "إعدادات النظام",
+    "USER_ROLES": "أدوار المستخدمين",
+    "PERMISSIONS": "الصلاحيات"
+  }
+} 

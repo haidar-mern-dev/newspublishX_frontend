@@ -1,0 +1,63 @@
+{
+  "BUTTONS": {
+    "SAVE": "حفظ",
+    "CANCEL": "إلغاء",
+    "DELETE": "حذف",
+    "EDIT": "تعديل",
+    "ADD": "إضافة",
+    "CREATE": "إنشاء",
+    "UPDATE": "تحديث",
+    "SUBMIT": "إرسال",
+    "CLOSE": "إغلاق",
+    "CONFIRM": "تأكيد",
+    "BACK": "رجوع",
+    "NEXT": "التالي",
+    "PREVIOUS": "السابق",
+    "SEARCH": "بحث",
+    "FILTER": "تصفية",
+    "RESET": "إعادة تعيين",
+    "REFRESH": "تحديث",
+    "EXPORT": "تصدير",
+    "IMPORT": "استيراد",
+    "DOWNLOAD": "تحميل",
+    "UPLOAD": "رفع"
+  },
+  "LABELS": {
+    "NAME": "الاسم",
+    "TITLE": "العنوان",
+    "DESCRIPTION": "الوصف",
+    "STATUS": "الحالة",
+    "DATE": "التاريخ",
+    "TIME": "الوقت",
+    "EMAIL": "البريد الإلكتروني",
+    "PHONE": "الهاتف",
+    "ADDRESS": "العنوان",
+    "CATEGORY": "الفئة",
+    "TYPE": "النوع",
+    "SELECT_ONE": "اختر واحد",
+    "SELECT_ALL": "اختر الكل",
+    "NONE_SELECTED": "لم يتم الاختيار"
+  },
+  "MESSAGES": {
+    "LOADING": "جارٍ التحميل...",
+    "SAVING": "جارٍ الحفظ...",
+    "SUCCESS": "نجح",
+    "ERROR": "خطأ",
+    "WARNING": "تحذير",
+    "INFO": "معلومات",
+    "NO_DATA": "لا توجد بيانات متاحة",
+    "NO_RESULTS": "لم يتم العثور على نتائج",
+    "CONFIRM_DELETE": "هل أنت متأكد من أنك تريد حذف هذا العنصر؟",
+    "UNSAVED_CHANGES": "لديك تغييرات غير محفوظة. هل أنت متأكد من أنك تريد المغادرة؟",
+    "OPERATION_SUCCESSFUL": "تم إكمال العملية بنجاح",
+    "OPERATION_FAILED": "فشلت العملية"
+  },
+  "PLACEHOLDERS": {
+    "SEARCH_PLACEHOLDER": "بحث...",
+    "ENTER_TEXT": "أدخل النص...",
+    "SELECT_OPTION": "اختر خيار...",
+    "CHOOSE_FILE": "اختر ملف...",
+    "ENTER_EMAIL": "أدخل عنوان البريد الإلكتروني...",
+    "ENTER_PHONE": "أدخل رقم الهاتف..."
+  }
+} 

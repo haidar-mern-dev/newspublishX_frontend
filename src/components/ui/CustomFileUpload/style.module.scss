@@ -1,0 +1,32 @@
+// @import '../../../theme/palette';
+@use '../../../assets/scss/custom-variables' as vars;
+
+.customFileUpload {
+  background-color: vars.$primary-50;
+  border: 1px dashed vars.$natural-200;
+  border-radius: 5px;
+  padding: 32px;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.customFileUpload__icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: vars.$white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  color: vars.$primary-150;
+  cursor: pointer;
+}
+
+.subLabel {
+  color: vars.$natural-800;
+}

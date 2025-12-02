@@ -1,0 +1,6 @@
+@use 'assets/scss/Palette.scss';
+.editWidgetInnerContainer {
+  .leftAnchorLinks {
+    width: calc(((100% - 260px) / 4) - 24px);
+  }
+}

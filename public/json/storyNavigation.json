@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "label": "Media",
+    "icon": "ImagePlus",
+    "to": "/media_builder",
+    "isMobile": true,
+    "isDesktop": true
+  },
+  {
+    "id": 2,
+    "label": "Search",
+    "icon": "Search",
+    "to": "/story/{story_id}/search",
+    "isMobile": true,
+    "isDesktop": true
+  },
+  {
+    "id": 3,
+    "label": "Upload",
+    "icon": "Upload",
+    "to": "/compose",
+    "isMobile": true,
+    "isDesktop": true
+  },
+  {
+    "id": 4,
+    "label": "Story Builder",
+    "icon": "SquarePen",
+    "to": "/story/{story_id}/storymediabuilder",
+    "isMobile": true,
+    "isDesktop": true
+  },
+  {
+    "id": 5,
+    "label": "Telegram",
+    "icon": "Send",
+    "to": "/print",
+    "isMobile": true,
+    "isDesktop": true
+  }
+]

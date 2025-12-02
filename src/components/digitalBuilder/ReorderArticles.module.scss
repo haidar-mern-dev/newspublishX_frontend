@@ -1,0 +1,36 @@
+@use '../../assets/scss/custom-variables' as vars;
+
+.articleItem {
+  padding: 16px;
+  background: vars.$primary-50;
+  border-radius: 4px;
+  margin-bottom: 32px;
+  border: 1px solid vars.$natural-200;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  cursor: move;
+  transition: all 0.2s ease;
+
+  &.isDragging {
+    opacity: 0.5;
+    cursor: grabbing;
+  }
+
+  &.isOver {
+    transform: translateY(2px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.articleTitle {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.articleTimestamp {
+  font-size: 14px;
+  color: #666;
+}
+
+.articlesContainer {
+  // width: 100%;
+}

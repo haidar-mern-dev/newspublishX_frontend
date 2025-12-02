@@ -1,0 +1,268 @@
+{
+  "title": "Article Details",
+  "sections": [
+    {
+      "id": 1,
+      "title": "",
+      "fields": [
+        {
+          "id": 1,
+          "type": "text",
+          "name": "page_name",
+          "label": "Page Name",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "316180",
+          "gridSize": 12
+        },
+        {
+          "id": 2,
+          "type": "select",
+          "name": "page_type",
+          "label": "Page type",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Article Details",
+                "value": "article_details"
+              },
+              {
+                "label": "Homepage",
+                "value": "homepage"
+              },
+              {
+                "label": "Section",
+                "value": "section"
+              },
+              {
+                "label": "Search",
+                "value": "search"
+              },
+              {
+                "label": "More in",
+                "value": "more_in"
+              },
+              {
+                "label": "Author",
+                "value": "author"
+              },
+              {
+                "label": "Not found (404)",
+                "value": "not_found_404"
+              }
+            ]
+          },
+          "value": "not_found_404",
+          "gridSize": 12
+        },
+        {
+          "id": 3,
+          "type": "text",
+          "name": "title",
+          "label": "Page Name",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "316180",
+          "gridSize": 12
+        },
+        {
+          "id": 4,
+          "type": "select",
+          "name": "template_name",
+          "label": "Template Name",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "Story",
+                "value": "story"
+              },
+              {
+                "label": "Image gallery",
+                "value": "image_gallery"
+              },
+              {
+                "label": "Live blog",
+                "value": "live_blog"
+              },
+              {
+                "label": "Immersive Story",
+                "value": "immersive_story"
+              }
+            ]
+          },
+          "value": "immersive_story",
+          "gridSize": 12
+        },
+        {
+          "id": 5,
+          "type": "select",
+          "name": "language",
+          "label": "Language",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              {
+                "label": "English",
+                "value": "en"
+              },
+              {
+                "label": "Arabic",
+                "value": "ar"
+              }
+            ]
+          },
+          "value": "ar",
+          "gridSize": 12
+        },
+        {
+          "id": 6,
+          "type": "autocomplete",
+          "name": "tags",
+          "label": "Tags",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [
+              { "title": "The Shawshank Redemption", "year": 1994 },
+              { "title": "The Godfather", "year": 1972 },
+              { "title": "The Godfather: Part II", "year": 1974 },
+              { "title": "The Dark Knight", "year": 2008 },
+              { "title": "Monty Python and the Holy Grail", "year": 1975 }
+            ]
+          },
+          "value": "international",
+          "gridSize": 12
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Additional Details",
+      "fields": [
+        {
+          "id": 7,
+          "type": "radio",
+          "name": "layout_direction",
+          "label": "Layout Direction",
+          "inputProps": {
+            "options": [
+              { "label": "Left to right", "value": "ltr" },
+              { "label": "Right to left", "value": "rtl" }
+            ]
+          },
+          "value": "ltr",
+          "gridSize": 12
+        },
+        {
+          "id": 8,
+          "type": "text",
+          "name": "meta_keywords",
+          "label": "Meta Keywords",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "gridSize": 12
+        },
+        {
+          "id": 9,
+          "type": "text",
+          "name": "header_script",
+          "label": "Header Script",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "gridSize": 12
+        },
+        {
+          "id": 10,
+          "type": "text",
+          "name": "primary_url_short_name",
+          "label": "Primary URL Short Name",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "Sports",
+          "gridSize": 12
+        },
+        {
+          "id": 11,
+          "type": "text",
+          "name": "alternates_url",
+          "label": "Alternates URL",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "value": "Sports",
+          "gridSize": 12
+        },
+        {
+          "id": 12,
+          "type": "switch",
+          "name": "set_as_home_page",
+          "label": "Set as Home Page",
+          "value": false,
+          "gridSize": 12
+        },
+        {
+          "id": 13,
+          "type": "select",
+          "name": "set_as",
+          "label": "Set as...",
+          "variant": "outlined",
+          "margin": "normal",
+          "fullWidth": true,
+          "inputProps": {
+            "options": [{ "label": "Sports", "value": "sports" }]
+          },
+          "value": "sports",
+          "gridSize": 12
+        },
+        {
+          "id": 14,
+          "type": "switch",
+          "name": "is_linked_to_menu",
+          "label": "Is Linked to Menu",
+          "value": false,
+          "gridSize": 12
+        },
+        {
+          "id": 15,
+          "type": "switch",
+          "name": "is_indexable",
+          "label": "Is Indexable",
+          "value": true,
+          "gridSize": 12
+        },
+        {
+          "id": 16,
+          "type": "custom",
+          "name": "related_sections",
+          "label": "Related Sections",
+          "value": ["Current User", "App", "Areeba Hashmi", "Achawri Kumar"],
+          "gridSize": 12,
+          "customType": "relatedItems"
+        },
+        {
+          "id": 17,
+          "type": "custom",
+          "name": "related_subsections",
+          "label": "Related Subsections",
+          "value": ["Current User", "App", "Areeba Hashmi", "Alex Mercer"],
+          "gridSize": 12,
+          "customType": "relatedItems"
+        }
+      ]
+    }
+  ]
+}

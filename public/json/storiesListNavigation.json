@@ -1,0 +1,180 @@
+[
+  {
+    "id": 1,
+    "label": "Dashboard",
+    "icon": "LayoutDashboard",
+    "to": "",
+    "isMobile": true,
+    "isDesktop": true
+  },
+  {
+    "id": 2,
+    "label": "Plan",
+    "icon": "Globe",
+    "to": "",
+    "isMobile": false,
+    "isDesktop": true,
+    "sections": [
+      {
+        "title": "Events",
+        "to": "",
+        "items": [
+          {
+            "title": "",
+            "to": "",
+            "items": [
+              {
+                "label": "Calendar",
+                "to": "/events"
+              },
+              {
+                "label": "Event details",
+                "to": "/event/1"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "label": "Compose",
+    "icon": "SquarePen",
+    "to": "",
+    "sections": [
+      {
+        "title": "Social Sharing",
+        "to": "/social_sharing",
+        "items": []
+      },
+      {
+        "title": "Stories and Media",
+        "to": "/",
+        "items": [
+          {
+            "title": "News",
+            "items": [
+              {
+                "label": "Social Media CIR",
+                "to": ""
+              },
+              {
+                "label": "News",
+                "to": ""
+              }
+            ]
+          },
+          {
+            "title": "Media",
+            "items": [
+              {
+                "label": "Dropbox",
+                "to": ""
+              },
+              {
+                "label": "Media",
+                "to": "/media_list"
+              },
+              {
+                "label": "Recent Images",
+                "to": ""
+              }
+            ]
+          },
+          {
+            "title": "Contributors",
+            "items": [
+              {
+                "label": "Author's List",
+                "to": ""
+              },
+              {
+                "label": "Articles",
+                "to": ""
+              },
+              {
+                "label": "Payments",
+                "to": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "isMobile": false,
+    "isDesktop": true
+  },
+  {
+    "id": 7,
+    "label": "Stories",
+    "icon": "SquarePen",
+    "to": "/stories_list",
+    "isMobile": true,
+    "isDesktop": false
+  },
+  {
+    "id": 8,
+    "label": "New Story",
+    "icon": "Plus",
+    "to": "/story/1",
+    "isMobile": true,
+    "isDesktop": false
+  },
+  {
+    "id": 8,
+    "label": "Media",
+    "icon": "ImagePlus",
+    "to": "/media_builder",
+    "isMobile": true,
+    "isDesktop": false
+  },
+  {
+    "id": 4,
+    "label": "Digital",
+    "icon": "Laptop",
+    "to": "",
+    "isMobile": false,
+    "isDesktop": true
+  },
+  {
+    "id": 5,
+    "label": "Print",
+    "icon": "Newspaper",
+    "to": "",
+    "isMobile": false,
+    "isDesktop": true,
+    "sections": [
+      {
+        "title": "Pages",
+        "to": "/pages_list",
+        "items": []
+      },
+      {
+        "title": "Pages editions",
+        "to": "/pageeditions_list",
+        "items": []
+      },
+      {
+        "title": "Pages editions",
+        "to": "/pageeditions_list",
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "label": "Settings",
+    "icon": "Settings",
+    "to": "",
+    "sections": [
+      {
+        "title": "Administrator",
+        "to": "/admin_page",
+        "items": []
+      }
+    ],
+    "isMobile": false,
+    "isDesktop": true
+  }
+]

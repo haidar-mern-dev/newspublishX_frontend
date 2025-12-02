@@ -1,0 +1,325 @@
+@use 'assets/scss/Palette.scss';
+.leftAnchorLinks {
+  margin-bottom: Palette.base-spacing(6);
+  padding: Palette.base-spacing(6);
+  background-color: Palette.palette(white);
+  border-radius: Palette.base-spacing(2);
+  position: fixed;
+  width: calc(25% - 20px);
+  h6 {
+    font-weight: bold;
+  }
+  .MuiMenuItem-root {
+    padding: Palette.base-spacing(3);
+    border-radius: Palette.base-spacing(1);
+    font-size: 1rem;
+    color: Palette.palette(neutral, 900);
+    margin: Palette.base-spacing(1) 0;
+    &.Mui-selected,
+    &:hover,
+    &.active {
+      background-color: Palette.palette(primary, 200);
+      color: Palette.palette(primary, 700);
+    }
+    &.active {
+      font-weight: bold;
+    }
+  }
+}
+.formPad {
+  padding: Palette.base-spacing(9);
+  background-color: Palette.palette(white);
+  &.noBg {
+    background-color: transparent;
+  }
+  &.separatedSections {
+    > div > div {
+      scroll-margin-top: 100px;
+    }
+    .initialSection {
+      margin-bottom: Palette.base-spacing(6);
+      padding: Palette.base-spacing(6);
+      background-color: Palette.palette(white);
+      border-radius: Palette.base-spacing(2);
+      &.noPad {
+        padding: 0;
+        margin-bottom: 0;
+      }      
+    }
+    .subGreySection {
+      background-color: Palette.palette(neutral, 50);
+      .MuiFormControl-root {
+        margin-bottom: 0;
+      }
+    }
+    &.extractor-page {
+      .initialSection {
+        .initialSection {
+          margin-bottom: 0px;
+          padding-left: 0px;
+          padding-right: 0px;
+          padding-bottom: 0px;
+          border-top: 1px solid Palette.palette(neutral, 200);
+          border-radius: 0px;
+          background-color: transparent;
+        }
+      }
+    }
+  }  
+  &.noPad {
+    padding: 0;
+  }
+  &.smallerPad {
+    padding: Palette.base-spacing(3);
+  }
+  .whiteBg {
+    background-color: #fff;
+  }
+  .MuiFormHelperText-root {
+    margin-left: 0;
+  }
+  .MuiFormLabel-root {
+    margin-bottom: Palette.base-spacing(1);
+    &:empty {
+      display: none;
+    }
+  }
+  .radiosTitle {
+    .MuiButtonBase-root {
+      padding-top: 0;
+      padding-bottom: 0;
+    }
+  }
+  .radiosFieldSelection {
+    .MuiFormControl-root {
+      margin-top: 0;
+    }
+  }
+  .addedMt {
+    .MuiFormControlLabel-root {
+      margin-top: Palette.base-spacing(6);
+    }
+  }
+  .MuiFormLabel-root,
+  input,
+  textarea,
+  .MuiSelect-select,
+  .normalLabelSize {
+    font-size: 0.875rem;
+  }
+  input,
+  textarea,
+  .MuiSelect-select {
+    background-color: #fff;
+  }
+  .MuiFormControl-root {
+    margin-bottom: Palette.base-spacing(5);
+    &.dynamicFormInput_select {
+      .MuiInputBase-root {
+        background-color: #fff;
+        line-height: 1;
+      }
+    }
+    &.noBottomMargin {
+      margin-bottom: 0;
+    }
+    .MuiFormControl-root {
+      margin-bottom: 0;
+    }
+  }
+  .MuiInputBase-multiline {
+    padding: Palette.base-spacing(0);
+  }
+  input,
+  textarea,
+  .MuiSelect-select {
+    padding: Palette.base-spacing(3) Palette.base-spacing(4);
+    color: Palette.palette(neutral, 900);
+    border-radius: Palette.base-spacing(1);
+  }
+  .MuiInputBase-root {
+    fieldset {
+      top: 0;
+      legend {
+        display: none;
+      }
+    }
+  }
+  fieldset {
+    border-color: Palette.palette(neutral, 200);
+  }
+  .formSectionTitle {
+    font-weight: bold;
+    margin-bottom: Palette.base-spacing(3);
+    padding-bottom: Palette.base-spacing(3);
+    border-bottom: 1px solid Palette.palette(neutral, 200);
+    margin-top: 0;
+    .MuiTypography-root {
+      font-weight: bold;
+      margin-bottom: 0;
+      padding-bottom: 0;
+      margin-top: 0;
+    }
+    button {
+      padding: 0;
+    }
+    &:empty {
+      display: none;
+    }
+    &.mainSectionTitle {
+      border-bottom: 0 none;
+    }
+    &.normalLabelSize {
+      color: Palette.palette(neutral, 700);
+      font-weight: normal;
+      margin-bottom: Palette.base-spacing(1);
+      padding-bottom: 0;
+      border-bottom: 0 none;
+      line-height: 1.4375em;
+    }
+  }
+}
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: Palette.base-spacing(2);
+  align-items: center;
+  .actionGroup {
+    display: flex;
+    justify-content: flex-end;
+    gap: Palette.base-spacing(2);
+    &.default {
+      flex-grow: 1;
+    }
+  }
+  button {
+    width: auto;
+    max-width: max-content;
+  }
+  .leftButtonsGroup {
+    .MuiButton-root {
+      margin-right: Palette.base-spacing(6);
+      &:last-child {
+        margin-right: 0;
+      }
+    }
+  }
+  .rightButtonsGroup {
+    .MuiButton-root {
+      margin-left: Palette.base-spacing(6);
+      &:first-child {
+        margin-left: 0;
+      }
+    }
+  }
+}
+.articleItem,
+.pollQuestion {
+  padding: Palette.base-spacing(4);
+  background-color: Palette.palette(primary, 50);
+  border: 1px solid Palette.palette(neutral, 200);
+  border-radius: Palette.base-spacing(1);
+  margin-bottom: Palette.base-spacing(3);
+  .MuiBox-root {
+    margin: 0;
+  }
+  .MuiFormControl-root {
+    margin: 0 0 Palette.base-spacing(2) 0;
+  }
+}
+.base-Popper-root * {
+  font-size: 0.75rem;
+}
+.formSelect {
+  padding: Palette.base-spacing(3) Palette.base-spacing(3);
+  &.noPad {
+    padding: 0;
+  }
+  .MuiInputBase-root {
+    .MuiSelect-icon {
+      top: 50%;
+      transform: translateY(-50%);
+      &.MuiSelect-iconOpen {
+        transform: translateY(-50%) rotate(180deg);
+      }
+    }
+    .MuiSelect-select {
+      padding: Palette.base-spacing(2) Palette.base-spacing(4);
+      font-size: 0.875rem;
+    }
+    fieldset {
+      top: 0;
+      border-color: Palette.palette(neutral, 200);
+      border-radius: Palette.base-spacing(1);
+      legend {
+        display: none;
+      }
+    }
+  }
+}
+.dynamicFormInput_select {
+  .MuiSelect-select {
+    line-height: 1.3;
+  }
+  .MuiSelect-icon {
+    top: 50%;
+    transform: translateY(-50%);
+    &.MuiSelect-iconOpen {
+      transform: translateY(-50%) rotate(180deg);
+    }
+  }
+}
+.leftBarHeader + .formSelect {
+  padding-top: 0;
+}
+
+.filterDrawer {
+  min-width: 400px;
+}
+
+.filter-scroll {
+  height: calc(100vh - 161px);
+  overflow: auto;
+  padding: 30px 32px;
+}
+
+.filter-top-event {
+  padding: 25px 32px;
+  position: relative;
+  border-bottom: none;
+  border-bottom: 1px solid Palette.palette(neutral, 200);
+}
+
+.filter-bottom-btn {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #fff;
+  z-index: 2;
+  padding: 16px 32px;
+  &:before {
+    content: '';
+    border-top: 1px solid Palette.palette(neutral, 200);
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0px;
+  }
+}
+
+
+@media(max-width: 1499px) {
+  .filter-top-event {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+  .filter-scroll {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+  .filter-bottom-btn {
+    padding-left: 25px;
+    padding-right: 25px;
+  }
+}

@@ -1,0 +1,1 @@
+export const MENU_ITEMS = ['Extractor', 'Authors List', 'Payments', 'Articles'];

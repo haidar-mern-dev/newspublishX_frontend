@@ -1,0 +1,680 @@
+{
+  "title": "Article Details",
+  "sections": [
+    {
+      "id": "main_block",
+      "title": "Main Block",
+      "fields": [],
+      "sections": [
+        {
+          "id": "main_block_sub1",
+          "title": "",
+          "fields": [
+            {
+              "id": "ad_title",
+              "type": "text",
+              "name": "ad_title",
+              "label": "Ad Title",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "ad_page",
+              "type": "select",
+              "name": "ad_page",
+              "label": "Ad Page",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Option 1",
+                    "value": "option_1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ad_type_selection",
+              "type": "section",
+              "name": "dates",
+              "label": "",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "fields": [
+                {
+                  "id": "ad_type",
+                  "type": "radio",
+                  "name": "ad_type",
+                  "label": "",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 12,
+                  "required": false,
+                  "inputProps": {
+                    "options": [
+                      {
+                        "label": "Choose Ad",
+                        "value": "choose_ad"
+                      },
+                      {
+                        "label": "Browse Ad",
+                        "value": "browse_ad"
+                      }
+                    ],
+                    "additionalFieldClass": "radiosTitle"
+                  },
+                  "value": "choose_ad"
+                },
+                {
+                  "id": "ad_type_file",
+                  "type": "file",
+                  "name": "ad_type_file",
+                  "label": "",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 12,
+                  "required": false,
+                  "inputProps": {
+                    "options": [],
+                    "additionalFieldClass": "radiosFieldSelection"
+                  },
+                  "visibility_condition": {
+                    "field": "ad_type",
+                    "value": "choose_ad"
+                  }
+                }
+              ]
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        },
+        {
+          "id": "main_block_sub2",
+          "title": "",
+          "fields": [
+            {
+              "id": "publication",
+              "type": "select",
+              "name": "publication",
+              "label": "Publication",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "1",
+                    "value": "1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ad_type",
+              "type": "select",
+              "name": "ad_type",
+              "label": "Ad Type",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Type 1",
+                    "value": "type_1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "page",
+              "type": "select",
+              "name": "page",
+              "label": "Page",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 2,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "1",
+                    "value": "1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "follow_plan",
+              "type": "checkbox",
+              "name": "follow_plan",
+              "label": "Follow plan",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 2,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Follow plan",
+                    "value": "follow_plan"
+                  }
+                ],
+                "additionalFieldClass": "addedMt"
+              }
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        },
+        {
+          "id": "main_block_sub3",
+          "title": "",
+          "fields": [
+            {
+              "id": "category",
+              "type": "text",
+              "name": "category",
+              "label": "Category",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Category 1",
+                    "value": "category_1"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "ad_size",
+              "type": "section",
+              "name": "ad_size",
+              "label": "",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "fields": [
+                {
+                  "id": "ad_size_selection",
+                  "type": "select",
+                  "name": "ad_size_selection",
+                  "label": "Ad Size",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 12,
+                  "required": false,
+                  "inputProps": {
+                    "options": [
+                      {
+                        "label": "Custom",
+                        "value": "custom"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "width",
+                  "type": "section",
+                  "name": "width",
+                  "label": "Width",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 12,
+                  "required": false,
+                  "options": [],
+                  "inputProps": {
+                    "titleClass": "normalLabelSize"
+                  },
+                  "fields": [
+                    {
+                      "id": "width_cm",
+                      "type": "text",
+                      "name": "width_cm",
+                      "label": "",
+                      "variant": "outlined",
+                      "fullWidth": true,
+                      "gridSize": 6,
+                      "required": false,
+                      "options": [],
+                      "inputProps": {}
+                    },
+                    {
+                      "id": "width_selection",
+                      "type": "select",
+                      "name": "width_selection",
+                      "label": "",
+                      "variant": "outlined",
+                      "fullWidth": true,
+                      "gridSize": 6,
+                      "required": false,
+                      "options": [],
+                      "inputProps": {
+                        "options": [
+                          {
+                            "label": "Option 1",
+                            "value": "option_1"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "height_cm",
+                  "type": "text",
+                  "name": "height_cm",
+                  "label": "Height (cm)",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 6,
+                  "required": false,
+                  "options": [],
+                  "inputProps": {}
+                },
+                {
+                  "id": "position",
+                  "type": "select",
+                  "name": "position",
+                  "label": "Position",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 6,
+                  "required": false,
+                  "inputProps": {
+                    "options": [
+                      {
+                        "label": "Option 1",
+                        "value": "option_1"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "dates",
+              "type": "section",
+              "name": "dates",
+              "label": "",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "fields": [
+                {
+                  "id": "from",
+                  "type": "date",
+                  "name": "from",
+                  "label": "From",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 12,
+                  "required": false,
+                  "inputProps": {
+                    "options": []
+                  }
+                },
+                {
+                  "id": "to",
+                  "type": "date",
+                  "name": "to",
+                  "label": "To",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 12,
+                  "required": false,
+                  "inputProps": {
+                    "options": []
+                  }
+                }
+              ]
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        },
+        {
+          "id": "main_block_sub4",
+          "title": "",
+          "fields": [
+            {
+              "id": "ad_number",
+              "type": "number",
+              "name": "ad_number",
+              "label": "Ad Number",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "price_$_(not_discounted)",
+              "type": "number",
+              "name": "price_$_(not_discounted)",
+              "label": "Price $ (Not Discounted)",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "company_name",
+              "type": "text",
+              "name": "company_name",
+              "label": "Company Name",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        },
+        {
+          "id": "main_block_sub5",
+          "title": "",
+          "fields": [
+            {
+              "id": "agency_name",
+              "type": "repeater",
+              "name": "agency_name",
+              "label": "Agency Name",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              },
+              "fields": [
+                {
+                  "id": "agency_name",
+                  "type": "text",
+                  "name": "agency_name",
+                  "label": "",
+                  "variant": "outlined",
+                  "fullWidth": true,
+                  "gridSize": 12,
+                  "required": false,
+                  "options": [],
+                  "inputProps": {}
+                }
+              ]
+            },
+            {
+              "id": "color",
+              "type": "color",
+              "name": "color",
+              "label": "Color",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "section",
+              "type": "select",
+              "name": "section",
+              "label": "Section",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Option 1",
+                    "value": "option_1"
+                  }
+                ]
+              }
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        },
+        {
+          "id": "main_block_sub6",
+          "title": "",
+          "fields": [
+            {
+              "id": "description",
+              "type": "text",
+              "name": "description",
+              "label": "Description",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "reserved_by",
+              "type": "text",
+              "name": "reserved_by",
+              "label": "Reserved By",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            },
+            {
+              "id": "agency_name",
+              "type": "text",
+              "name": "agency_name",
+              "label": "Agency Name",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            }
+          ],
+          "sections": [],
+          "parent": "main_block",
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        }
+      ],
+      "inputProps": {
+        "titleClass": "mainSectionTitle",
+        "mainSectionClass": "mainSection"
+      }
+    },
+    {
+      "id": "company_block",
+      "title": "Company Block",
+      "fields": [],
+      "sections": [
+        {
+          "id": "company_block_sub1",
+          "title": "",
+          "fields": [
+            {
+              "id": "company_discount",
+              "type": "text",
+              "name": "company_discount",
+              "label": "Company Discount (%)",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            }
+          ],
+          "sections": [],
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        }
+      ],
+      "inputProps": {
+        "titleClass": "mainSectionTitle",
+        "mainSectionClass": "mainSection"
+      }
+    },
+    {
+      "id": "agency_block",
+      "title": "Agency Block",
+      "fields": [],
+      "sections": [
+        {
+          "id": "agency_block_sub1",
+          "title": "",
+          "fields": [
+            {
+              "id": "agency_discount",
+              "type": "text",
+              "name": "agency_discount",
+              "label": "Agency Discount (%)",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": []
+              }
+            }
+          ],
+          "sections": [],
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        }
+      ],
+      "inputProps": {
+        "titleClass": "mainSectionTitle",
+        "mainSectionClass": "mainSection"
+      }
+    },
+    {
+      "id": "other_info",
+      "title": "Other Info",
+      "fields": [],
+      "sections": [
+        {
+          "id": "other_info_sub1",
+          "title": "",
+          "fields": [
+            {
+              "id": "status",
+              "type": "select",
+              "name": "status",
+              "label": "Status",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "1",
+                    "value": "1"
+                  },
+                  {
+                    "label": "2",
+                    "value": "2"
+                  },
+                  {
+                    "label": "3",
+                    "value": "3"
+                  },
+                  {
+                    "label": "4",
+                    "value": "4"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "product",
+              "type": "select",
+              "name": "product",
+              "label": "Product",
+              "variant": "outlined",
+              "fullWidth": true,
+              "gridSize": 4,
+              "required": false,
+              "inputProps": {
+                "options": [
+                  {
+                    "label": "Product 1",
+                    "value": "product_1"
+                  },
+                  {
+                    "label": "Product 2",
+                    "value": "product_2"
+                  }
+                ]
+              }
+            }
+          ],
+          "sections": [],
+          "inputProps": {
+            "mainSectionClass": "subGreySection"
+          }
+        }
+      ],
+      "inputProps": {
+        "titleClass": "mainSectionTitle",
+        "mainSectionClass": "mainSection"
+      }
+    }
+  ]
+}

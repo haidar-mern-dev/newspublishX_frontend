@@ -1,0 +1,136 @@
+@use './Palette.scss';
+.sidePanelListItem {
+  padding: Palette.base-spacing(1) 0;
+  .MuiListItemText-root {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    > * {
+      width: 50%;
+      flex-basis: 50%;
+      font-size: Palette.base-spacing(3.75);
+      white-space: nowrap;
+      text-overflow: ellipsis;
+      overflow: hidden;
+      padding-right: 10px;
+    }
+  }
+}
+
+.sidePanelListItemFull {
+  padding: Palette.base-spacing(1) 0;
+  .MuiListItemText-root {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    > * {
+      width: 50%;
+      flex-basis: 50%;
+      font-size: Palette.base-spacing(3.75);
+      padding-right: 10px;
+    }
+  }
+}
+
+.new-TopBar {
+  .side-panel-right {
+    top: 76px;
+    height: calc(100vh - 76px);
+  }
+}
+.blue-stripe {
+  .side-panel-right {
+    top: 60px;
+    height: calc(100vh - 60px);
+  }
+}
+.side-panel-right {
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  transform: translateX(110%); /* Initially hidden (off-screen) */
+  opacity: 0;
+  position: sticky;
+  top: 100px;
+  right: 0;
+  height: calc(100vh - 100px);
+  background-color: #fff;
+  border-radius: 8px 0 0 8px;
+  &.ai-recommedation-pannel {
+    border-radius: 0px;
+    top: 83px;
+    bottom: 0px;
+    height: auto;
+    border: 1px solid #b3cbdf;
+    width: 480px;
+  }
+}
+
+.side-panel-right.open {
+  transform: translateX(0); /* Slide into view */
+  opacity: 1;
+}
+
+.side-panel-right.closed {
+  transform: translateX(110%);
+  opacity: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.side-panel-right.open + div {
+  margin-right: 0;
+}
+
+.ai-right-box {
+  min-width: 400px;
+  .side-panel-right {
+    &.ai-recommedation-pannel {
+      width: 395px;
+      position: fixed;
+    }
+  }
+}
+
+@media (max-width: 1699px) {
+  .side-panel-right {
+    &.ai-recommedation-pannel {
+      width: 380px;
+    }
+  }
+
+  .ai-right-box {
+    min-width: 350px;
+    .side-panel-right {
+      &.ai-recommedation-pannel {
+        width: 345px;
+      }
+    }
+  }
+}
+
+@media (max-width: 1365px) {
+  .ai-right-box {
+    min-width: 345px;
+    .side-panel-right {
+      &.ai-recommedation-pannel {
+        width: 340px;
+      }
+    }
+  }
+}
+
+@media (max-width: 1339px) {
+  .side-panel-right {
+    &.ai-recommedation-pannel {
+      width: 320px;
+    }
+  }
+
+  .ai-right-box {
+    min-width: 315px;
+    .side-panel-right {
+      &.ai-recommedation-pannel {
+        width: 310px;
+      }
+    }
+  }
+}

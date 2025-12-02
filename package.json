@@ -63,7 +63,7 @@
     "@tiptap/starter-kit": "^2.11.5",
     "@types/sortablejs": "^1.15.8",
     "ace-builds": "^1.37.1",
-    "axios": "^1.7.7",
+    "axios": "^1.12.0",
     "chartjs-plugin-datalabels": "^2.2.0",
     "dayjs": "^1.11.13",
     "editorjs-text-color-plugin": "^2.0.4",

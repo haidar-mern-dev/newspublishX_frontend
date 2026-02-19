@@ -69,7 +69,7 @@
     "editorjs-text-color-plugin": "^2.0.4",
     "editorjs-undo": "^2.0.28",
     "event-source-polyfill": "^1.0.31",
-    "fabric": "^6.6.1",
+    "fabric": "^7.2.0",
     "fabricjs-react": "^1.2.2",
     "filerobot-image-editor": "^4.8.1",
     "formik": "^2.4.6",
